@@ -1,3 +1,4 @@
+import * as NodeCrypto from "@effect/platform-node/NodeCrypto";
 import { assert, it } from "@effect/vitest";
 import {
   CommandId,
@@ -51,7 +52,7 @@ const layerThreads = Layer.unwrap(
 const layerTest = Layer.mergeAll(
   layerDatabase,
   layerOrchestrator,
-  ProjectionStore.layer.pipe(Layer.provide(layerDatabase)),
+  ProjectionStore.layer.pipe(Layer.provide(layerDatabase), Layer.provide(NodeCrypto.layerDigest)),
   EffectOutbox.layer.pipe(Layer.provide(layerDatabase)),
   ChildThreadArchive.layer.pipe(Layer.provide(Layer.merge(layerThreads, layerDatabase))),
 );

@@ -1,3 +1,4 @@
+import * as NodeCrypto from "@effect/platform-node/NodeCrypto";
 import * as NodeServices from "@effect/platform-node/NodeServices";
 import { assert, it, vi } from "@effect/vitest";
 import {
@@ -81,7 +82,7 @@ function makeHarness(scratchRoot: string, baseDir: string) {
   });
   const layerReceipts = CommandReceiptStore.layer.pipe(Layer.provide(layerDatabase));
   const layerStores = Layer.mergeAll(
-    ProjectionStore.layer,
+    ProjectionStore.layer.pipe(Layer.provide(NodeCrypto.layerDigest)),
     ProjectStore.layer,
     EffectOutbox.layer,
   ).pipe(Layer.provideMerge(layerDatabase));

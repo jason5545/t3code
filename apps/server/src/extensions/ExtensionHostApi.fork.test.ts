@@ -1,3 +1,4 @@
+import * as NodeCrypto from "@effect/platform-node/NodeCrypto";
 import { assert, it } from "@effect/vitest";
 import {
   EventId,
@@ -154,7 +155,7 @@ const events: ReadonlyArray<OrchestrationV2DomainEvent> = [
 
 const layer = ExtensionHostApi.layer.pipe(
   Layer.provideMerge(ProjectStore.layer),
-  Layer.provideMerge(ProjectionStore.layer),
+  Layer.provideMerge(ProjectionStore.layer.pipe(Layer.provide(NodeCrypto.layerDigest))),
   Layer.provideMerge(SqlitePersistence.layerMemory),
 );
 

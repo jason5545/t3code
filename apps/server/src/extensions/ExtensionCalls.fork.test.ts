@@ -1,3 +1,4 @@
+import * as PlatformNodeCrypto from "@effect/platform-node/NodeCrypto";
 // @effect-diagnostics nodeBuiltinImport:off - hashes the fixtures the way the marketplace does.
 import * as NodeCrypto from "node:crypto";
 
@@ -77,7 +78,12 @@ const layerTest = (files: ReadonlyMap<string, string>) =>
   ExtensionCalls.layerWith(builtIns).pipe(
     Layer.provide(ExtensionHostApi.layer),
     Layer.provideMerge(ExtensionStore.layer),
-    Layer.provide(ProjectionStore.layer.pipe(Layer.provideMerge(SqlitePersistence.layerMemory))),
+    Layer.provide(
+      ProjectionStore.layer.pipe(
+        Layer.provide(PlatformNodeCrypto.layerDigest),
+        Layer.provideMerge(SqlitePersistence.layerMemory),
+      ),
+    ),
     Layer.provide(
       Layer.succeed(
         HttpClient.HttpClient,

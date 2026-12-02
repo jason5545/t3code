@@ -61,9 +61,7 @@ export const layer = Layer.effect(
     ): Effect.Effect<A, E | ThreadManagement.ThreadManagementThreadNotFoundError, R> =>
       isHidden(input.threadId).pipe(
         Effect.flatMap(
-          (
-            hidden,
-          ): Effect.Effect<A, E | ThreadManagement.ThreadManagementThreadNotFoundError, R> =>
+          (hidden): Effect.Effect<A, E | ThreadManagement.ThreadManagementThreadNotFoundError, R> =>
             hidden
               ? Effect.fail(
                   new ThreadManagement.ThreadManagementThreadNotFoundError({

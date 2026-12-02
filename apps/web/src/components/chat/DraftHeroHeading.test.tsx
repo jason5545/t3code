@@ -1,5 +1,6 @@
+import { initializeGT } from "gt-react/testing";
 import { renderToStaticMarkup } from "react-dom/server";
-import { describe, expect, it, vi } from "vite-plus/test";
+import { afterAll, beforeAll, describe, expect, it, vi } from "vite-plus/test";
 
 const locale = vi.hoisted(() => ({ chinese: false }));
 vi.mock("~/locale/autoTranslateRuntime", () => ({
@@ -19,6 +20,10 @@ function renderHeading(chinese: boolean, projectSelector = <button type="button"
 }
 
 describe("localized draft hero heading", () => {
+  // Upstream's English heading reads gt-react, which needs a configured runtime since GT v12.
+  beforeAll(() => initializeGT({ defaultLocale: "en", locale: "en" }));
+  afterAll(() => initializeGT());
+
   it("puts the Voco question around the picker without replacing it", () => {
     const html = renderHeading(true);
     expect(html).not.toContain("aria-label");

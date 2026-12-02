@@ -1,3 +1,4 @@
+import * as NodeCrypto from "@effect/platform-node/NodeCrypto";
 import * as NodeServices from "@effect/platform-node/NodeServices";
 import { assert, it } from "@effect/vitest";
 import {
@@ -75,7 +76,7 @@ const makeLayer = <DatabaseError, DatabaseRequirements>(input: {
   readonly deletes: Deferred.Deferred<ThreadId>;
 }) => {
   const layerStores = Layer.mergeAll(
-    ProjectionStore.layer,
+    ProjectionStore.layer.pipe(Layer.provide(NodeCrypto.layerDigest)),
     ProjectStore.layer,
     EffectOutbox.layer,
     ThreadSearch.layer,

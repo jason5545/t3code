@@ -1693,6 +1693,26 @@
       }
     ]
   ],
+  "dd8b416b3a186089": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Called other machines ", ["count"], " time"],
+        "other": ["Called other machines ", ["count"], " times"]
+      }
+    ]
+  ],
+  "dfbc68d681d45388": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to call other machines ", ["count"], " time"],
+        "other": ["Tried to call other machines ", ["count"], " times"]
+      }
+    ]
+  ],
   "d0318fa3dbd215cf": [
     [
       "attachments",
@@ -2181,6 +2201,26 @@
       "plural",
       {
         "other": ["尝试审查 ", ["count"], " 个 PR"]
+      }
+    ]
+  ],
+  "7823f6be2ef9d3e1": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Checked provider usage ", ["count"], " time"],
+        "other": ["Checked provider usage ", ["count"], " times"]
+      }
+    ]
+  ],
+  "0c2b7ec1882814d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to check provider usage ", ["count"], " time"],
+        "other": ["Tried to check provider usage ", ["count"], " times"]
       }
     ]
   ],
@@ -4673,7 +4713,20 @@
       }
     ]
   ],
-  "01d2894ebf92041c": "{status, select, inProgress {Calling another machine} completed {Called another machine} failed {Failed to call another machine} declined {Declined to call another machine} stopped {Stopped calling another machine} other {Calling another machine}}",
+  "b53482a38ff06e30": [
+    [
+      "status",
+      "select",
+      {
+        "completed": "Called another machine",
+        "declined": "Declined to call another machine",
+        "failed": "Failed to call another machine",
+        "inProgress": "Calling another machine",
+        "other": "Calling another machine",
+        "stopped": "Stopped calling another machine"
+      }
+    ]
+  ],
   "35b40dd99a4a2512": [
     [
       "status",
