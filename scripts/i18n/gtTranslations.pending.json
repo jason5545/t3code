@@ -1,0 +1,1478 @@
+{
+  "Stopped by user": "已被使用者停止",
+  "Stopped by the provider": "已被供應商停止",
+  "Accepted": "已接受",
+  "[\"Accepted for \",[\"machine\"]]": [
+    "已接受，移至 ",
+    [
+      "machine"
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"=1\":\"Searched pull requests\",\"other\":[\"Searched pull requests \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "=1": "已搜尋 PR",
+        "other": [
+          "已搜尋 PR ",
+          [
+            "count"
+          ],
+          " 次"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"=1\":\"Tried to search pull requests\",\"other\":[\"Tried to search pull requests \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "=1": "已嘗試搜尋 PR",
+        "other": [
+          "已嘗試搜尋 PR ",
+          [
+            "count"
+          ],
+          " 次"
+        ]
+      }
+    ]
+  ],
+  "Branch and worktree": "分支和worktree",
+  "Running terminals": "執行中的終端機",
+  "Running subagents": "執行中的子代理",
+  "Time and status": "時間和狀態",
+  "Spacer": "間隔",
+  "[\"Its CPU is overloaded (load \",[\"load\"],\" on \",[\"cpuCount\",\"plural\",{\"one\":[[\"cpuCount\"],\" core\"],\"other\":[[\"cpuCount\"],\" cores\"]}],\").\"]": [
+    "其 CPU 過載（",
+    [
+      "cpuCount"
+    ],
+    " 核負載 ",
+    [
+      "load"
+    ],
+    "）。"
+  ],
+  "T3 Connect environments cannot be renamed here.": "無法在此處重新命名 T3 Connect 環境。",
+  "Not connected. Add your personal API key to list its issues.": "未連線。新增你的個人 API 金鑰即可列出其 issue。",
+  "Not connected. Add your API token to list its issues.": "未連線。新增你的 API 令牌即可列出其 issue。",
+  "[\"Connected as \",[\"account\"],\" · no projects linked yet. Link one to a Linear team to list its issues.\"]": [
+    "已連線為 ",
+    [
+      "account"
+    ],
+    " · 尚未關聯專案。將專案關聯到 Linear 團隊即可列出其 issue。"
+  ],
+  "[\"Connected as \",[\"account\"],\" · no projects linked yet. Link one to a Jira project to list its issues.\"]": [
+    "已連線為 ",
+    [
+      "account"
+    ],
+    " · 尚未關聯專案。將專案關聯到 Jira 專案即可列出其 issue。"
+  ],
+  "Indefinitely": "無限期",
+  "[[\"total\",\"plural\",{\"one\":[[\"live\"],\" of \",[\"total\"],\" agent working\"],\"other\":[[\"live\"],\" of \",[\"total\"],\" agents working\"]}]]": [
+    [
+      "total"
+    ],
+    " 個代理程式中有 ",
+    [
+      "live"
+    ],
+    " 個正在工作"
+  ],
+  "Session history and sign-in": "對話歷史和登入資訊",
+  "Usage database and Go key": "用量資料庫和 Go 金鑰",
+  "Conversation history": "對話歷史",
+  "Account usage from Cursor": "來自 Cursor 的帳號用量",
+  "Session history": "對話歷史",
+  "[[\"status\",\"select\",{\"completed\":\"Searched pull requests\",\"declined\":\"Declined to search pull requests\",\"failed\":\"Failed to search pull requests\",\"inProgress\":\"Searching pull requests\",\"other\":\"Searching pull requests\",\"stopped\":\"Stopped searching pull requests\"}]]": [
+    [
+      "status",
+      "select",
+      {
+        "completed": "已搜尋 PR",
+        "declined": "已拒絕搜尋 PR",
+        "failed": "搜尋 PR 失敗",
+        "inProgress": "正在搜尋 PR",
+        "other": "正在搜尋 PR",
+        "stopped": "已停止搜尋 PR"
+      }
+    ]
+  ],
+  "This file requires a password.": "此檔案需要密碼。",
+  "Incorrect password. Try again.": "密碼錯誤，請重試。",
+  "This file uses encryption that the preview cannot open.": "預覽無法開啟使用此加密方式的檔案。",
+  "Allow usage access to show this agent's limits.": "允許用量存取以顯示此代理的限額。",
+  "The environment it was for isn't available on this device.": "目標環境在此裝置上無法使用。",
+  "Password": "密碼",
+  "Close selected tabs": "關閉選取的分頁",
+  "[\"Worktree: \",[\"path\"],\" (\",[\"branch\"],\")\"]": [
+    "worktree：",
+    [
+      "path"
+    ],
+    "（",
+    [
+      "branch"
+    ],
+    "）"
+  ],
+  "[\"Worktree: \",[\"path\"]]": [
+    "worktree：",
+    [
+      "path"
+    ]
+  ],
+  "Continue on another machine…": "在另一台機器上繼續…",
+  "[[\"organization\"],\" turned off product usage data.\"]": [
+    [
+      "organization"
+    ],
+    " 已關閉產品使用資料。"
+  ],
+  "Couldn't open the folder picker": "無法開啟資料夾選擇器",
+  "Attach files or a folder": "新增檔案或資料夾",
+  "Files…": "檔案…",
+  "Folder…": "資料夾…",
+  "Cancel drawing": "取消繪製",
+  "Draw on image": "在圖片上繪製",
+  "Move this thread": "移動此對話",
+  "Machine to continue on": "要繼續的機器",
+  "Asking linked machines…": "正在詢問已關聯的機器…",
+  "[[\"machine\"],\" (not linked yet)\"]": [
+    [
+      "machine"
+    ],
+    "（尚未關聯）"
+  ],
+  "[\"This machine is not linked to \",[\"machine\"],\" yet. Moving the thread links them first, with a code this device creates there. Choose what agents here may do there.\"]": [
+    "這台機器尚未與 ",
+    [
+      "machine"
+    ],
+    " 關聯。移動對話時會先用本裝置在那邊建立的配對碼關聯兩者。請選擇這裡的代理程式在那邊可以做什麼。"
+  ],
+  "No project is available on this machine.": "此機器上沒有可用專案。",
+  "Add project and move": "新增專案並移動",
+  "Move this thread to another machine?": "將此對話移動到另一台機器？",
+  "It moves with its conversation and its code, uncommitted changes included. This copy becomes read-only.": "它會連同對話和程式碼一起移動，包括未提交的更改。此副本將變為唯讀。",
+  "Only someone who can run agents on this machine can move it or decline.": "只有能在這台機器上執行代理程式的人，才能移動此對話或拒絕。",
+  "Move": "移動",
+  "Link and move": "關聯並移動",
+  "Theme color": "主題色",
+  "White": "白色",
+  "Black": "黑色",
+  "[\"Draw on \",[\"name\"]]": [
+    "在 ",
+    [
+      "name"
+    ],
+    " 上繪製"
+  ],
+  "Text label": "文字標籤",
+  "Drawing tool": "繪圖工具",
+  "Draw freehand (D)": "自由繪製 (D)",
+  "Draw": "繪製",
+  "Draw an arrow (A)": "畫箭頭 (A)",
+  "Arrow": "箭頭",
+  "Add a text label (T)": "新增文字標籤 (T)",
+  "Erase a stroke (E)": "擦除筆畫 (E)",
+  "Erase": "擦除",
+  "Stroke color": "筆畫顏色",
+  "The drawing could not be saved. Try again or cancel.": "無法儲存繪圖。請重試或取消。",
+  "Copy for chat apps": "複製用於聊天應用",
+  "Loading skipped turns…": "正在載入跳過的輪次…",
+  "Load skipped turns": "載入跳過的輪次",
+  "[\"Restore panel size (\",[\"shortcut\"],\")\"]": [
+    "恢復面板大小 (",
+    [
+      "shortcut"
+    ],
+    ")"
+  ],
+  "[\"Maximize panel (\",[\"shortcut\"],\")\"]": [
+    "最大化面板 (",
+    [
+      "shortcut"
+    ],
+    ")"
+  ],
+  "To pick up a block, press Space or Enter. Use the arrow keys to move it, Space or Enter to drop it, and Escape to cancel.": "要拿起區塊，請按空格鍵或Enter鍵。用方向鍵移動，按空格鍵或Enter鍵放下，按 Esc 取消。",
+  "[\"Picked up \",[\"item\"],\".\"]": [
+    "已拿起",
+    [
+      "item"
+    ],
+    "。"
+  ],
+  "[[\"item\"],\" is back in its place.\"]": [
+    [
+      "item"
+    ],
+    " 已回到原位。"
+  ],
+  "[[\"item\"],\" is over \",[\"target\"],\".\"]": [
+    [
+      "item"
+    ],
+    " 位於 ",
+    [
+      "target"
+    ],
+    " 上方。"
+  ],
+  "[\"Put \",[\"item\"],\" back.\"]": [
+    "已將",
+    [
+      "item"
+    ],
+    "放回原處。"
+  ],
+  "[\"Dropped \",[\"item\"],\" at \",[\"target\"],\".\"]": [
+    "已將 ",
+    [
+      "item"
+    ],
+    " 放到 ",
+    [
+      "target"
+    ],
+    "。"
+  ],
+  "[\"Move \",[\"name\"]]": [
+    "移動",
+    [
+      "name"
+    ]
+  ],
+  "[\"Assignees: \",[\"names\"]]": [
+    "受理人：",
+    [
+      "names"
+    ]
+  ],
+  "Machine load": "機器負載",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" CPU\"],\"other\":[[\"count\"],\" CPUs\"]}]]": [
+    [
+      "count"
+    ],
+    " 個 CPU"
+  ],
+  "Work waits for a free CPU or for the disk, so agents run slowly.": "工作在等待閒置的 CPU 或磁碟，因此代理程式執行緩慢。",
+  "[[\"available\"],\" available\"]": [
+    "可用 ",
+    [
+      "available"
+    ]
+  ],
+  "Agents keep waiting while the system frees up memory.": "系統釋放記憶體時代理程式會反覆等待。",
+  "Disk": "磁碟",
+  "[[\"free\"],\" free\"]": [
+    "可用 ",
+    [
+      "free"
+    ]
+  ],
+  "Where T3 Code keeps its data and worktrees": "T3 Code 存放資料和worktree的位置",
+  "All done": "全部完成",
+  "[\"Collapse tasks, \",[\"done\"],\" of \",[\"total\"],\" completed\"]": [
+    "摺疊工作，已完成 ",
+    [
+      "done"
+    ],
+    " 項，共 ",
+    [
+      "total"
+    ],
+    " 項"
+  ],
+  "[\"Expand tasks, \",[\"done\"],\" of \",[\"total\"],\" completed\"]": [
+    "展開工作，已完成 ",
+    [
+      "done"
+    ],
+    " 項，共 ",
+    [
+      "total"
+    ],
+    " 項"
+  ],
+  "[\"Moving to \",[\"machine\"]]": [
+    "正在移至 ",
+    [
+      "machine"
+    ]
+  ],
+  "[\"Continues on \",[\"machine\"]]": [
+    "已在 ",
+    [
+      "machine"
+    ],
+    " 上繼續"
+  ],
+  "This thread was moved here over a limited link": "此對話是通過受限關聯移到這裡的",
+  "[\"Its agent can change only what \",[\"origin\"],\" started here and cannot use this machine's links, until you make it a normal thread.\"]": [
+    "在你將其設為普通對話之前，它的代理程式只能更改 ",
+    [
+      "origin"
+    ],
+    " 在這裡啟動的內容，且不能使用這台機器的關聯。"
+  ],
+  "Could not make it a normal thread": "無法將其設為普通對話",
+  "Make it a normal thread": "設為普通對話",
+  "[\"Moving to \",[\"machine\"],\" when this turn ends\"]": [
+    "本輪結束後將移至 ",
+    [
+      "machine"
+    ]
+  ],
+  "Sending a message keeps it here instead.": "傳送訊息會讓它留在這裡。",
+  "Could not cancel the move": "無法取消移動",
+  "Keep it here": "留在這裡",
+  "[\"Moving to \",[\"machine\"],\"…\"]": [
+    "正在移至 ",
+    [
+      "machine"
+    ],
+    "…"
+  ],
+  "[\"This thread continues on \",[\"machine\"]]": [
+    "此對話已在 ",
+    [
+      "machine"
+    ],
+    " 上繼續"
+  ],
+  "This copy is read-only.": "此副本為唯讀。",
+  "[\"Open on \",[\"machine\"]]": [
+    "在 ",
+    [
+      "machine"
+    ],
+    " 上開啟"
+  ],
+  "[\"Could not move to \",[\"machine\"]]": [
+    "無法移至 ",
+    [
+      "machine"
+    ]
+  ],
+  "[\"Could not move the thread to \",[\"machine\"]]": [
+    "無法將對話移至 ",
+    [
+      "machine"
+    ]
+  ],
+  "This machine has no linked machines.": "這台機器沒有已關聯的機器。",
+  "Link one in Settings": "在設定中關聯一台",
+  "Move thread": "移動對話",
+  "[\"Move to \",[\"machine\"]]": [
+    "移至 ",
+    [
+      "machine"
+    ]
+  ],
+  "Continue on another machine": "在另一台機器上繼續",
+  "The thread moves with its conversation and its code, including commits you have not pushed and uncommitted changes. This copy becomes read-only.": "對話會連同對話和程式碼一起移動，包括尚未推送的提交和未提交的更改。此副本將變為唯讀。",
+  "Thread moved from": "對話移自",
+  "Thread moved": "對話已移動",
+  "from another machine": "來自另一台機器",
+  "Agent tasks": "代理程式工作",
+  "Lineage and side chats": "譜系和側邊聊天",
+  "Retry or remove failed file uploads before stashing this prompt": "暫存此提示詞前，請重試或移除上傳失敗的檔案",
+  "Could not move the queued message to the stash": "無法將佇列的訊息移到暫存區",
+  "The message is still queued.": "該訊息仍在佇列中。",
+  "[[\"title\"],\" fork\"]": [
+    [
+      "title"
+    ],
+    " 的分叉"
+  ],
+  "iOS Devices": "iOS 裝置",
+  "Physical": "實體",
+  "Audio preview": "音訊預覽",
+  "Pause narration": "暫停朗讀",
+  "Read aloud": "朗讀",
+  "Could not play narration.": "無法播放朗讀音訊。",
+  "Open preview": "開啟預覽",
+  "File password": "檔案密碼",
+  "Unlock": "解鎖",
+  "File ready to copy. Press Copy again.": "檔案已準備好，可以複製。請再次執行復制操作。",
+  "This EPUB has no readable chapters or image pages.": "此 EPUB 沒有可讀取的章節或圖片頁面。",
+  "This document requires too much work to decrypt in the preview.": "解密此文件所需的計算量過大，無法預覽。",
+  "This file is damaged or is not a valid Office document.": "此檔案已損壞或不是有效的 Office 文件。",
+  "This ebook requires a reader that supports its DRM.": "此電子書需要支援其 DRM 的閱讀器。",
+  "This is not a valid Office Open XML file.": "此檔案不是有效的 Office Open XML 檔案。",
+  "Could not download file": "無法下載檔案",
+  "Internal note": "內部備註",
+  "Reply to customer": "回覆客戶",
+  "Comments could not be loaded.": "無法載入留言。",
+  "Could not save usage access": "無法儲存用量存取設定",
+  "[\"T3 Code collects pseudonymous product usage data to improve the app. To opt out, see the\",\" \",{\"t\":\"a\",\"i\":1,\"c\":\"privacy policy\"},\".\"]": [
+    "T3 Code 會收集假名化產品使用資料以改進應用。如需退出，請參閱",
+    " ",
+    {
+      "t": "a",
+      "i": 1,
+      "c": "隱私政策"
+    },
+    "。"
+  ],
+  "Bring in your projects": "匯入你的專案",
+  "[\"T3 Code can read your \",{\"i\":1,\"v\":\"v\"},\" session history to find the folders you worked in, and their git remotes.\"]": [
+    "T3 Code 可以讀取你的 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 對話歷史，以找到你工作過的資料夾及其 git 遠端存放庫。"
+  ],
+  "Find my projects": "查詢我的專案",
+  "Also show my usage stats from these agents, which can read their sign-in to check limits": "同時顯示這些代理的用量統計（可能會讀取其登入資訊以查詢限額）",
+  "Open the chat this capture came from and try again.": "請開啟此捕獲所屬的聊天，然後重試。",
+  "Attach to chat": "附加到聊天",
+  "[\"Copy\",\" \",{\"t\":\"Select\",\"i\":1,\"d\":{\"b\":{\"mr\":\"MR\",\"cr\":\"change request\",\"other\":\"PR\"},\"t\":\"s\"}},\" \",\"number\"]": [
+    "複製",
+    " ",
+    {
+      "t": "Select",
+      "i": 1,
+      "d": {
+        "b": {
+          "mr": "MR",
+          "cr": "change request",
+          "other": "PR"
+        },
+        "t": "s"
+      }
+    },
+    " ",
+    "編號"
+  ],
+  "[\"Reopen\",\" \",{\"t\":\"Select\",\"i\":1,\"d\":{\"b\":{\"mr\":\"merge request\",\"cr\":\"change request\",\"other\":\"pull request\"},\"t\":\"s\"}}]": [
+    "重新開啟",
+    " ",
+    {
+      "t": "Select",
+      "i": 1,
+      "d": {
+        "b": {
+          "mr": "MR",
+          "cr": "change request",
+          "other": "PR"
+        },
+        "t": "s"
+      }
+    }
+  ],
+  "[\"Could not load\",\" \",{\"t\":\"Select\",\"i\":1,\"d\":{\"b\":{\"mr\":\"merge request\",\"cr\":\"change request\",\"other\":\"pull request\"},\"t\":\"s\"}},\" \",\"activity\"]": [
+    "無法載入",
+    " ",
+    {
+      "t": "Select",
+      "i": 1,
+      "d": {
+        "b": {
+          "mr": "MR",
+          "cr": "change request",
+          "other": "PR"
+        },
+        "t": "s"
+      }
+    },
+    " ",
+    "活動"
+  ],
+  "[\"Check out this\",\" \",{\"t\":\"Select\",\"i\":1,\"d\":{\"b\":{\"mr\":\"merge request\",\"cr\":\"change request\",\"other\":\"pull request\"},\"t\":\"s\"}}]": [
+    "checkout此",
+    " ",
+    {
+      "t": "Select",
+      "i": 1,
+      "d": {
+        "b": {
+          "mr": "MR",
+          "cr": "change request",
+          "other": "PR"
+        },
+        "t": "s"
+      }
+    }
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Merge stack through #\",[\"number\"],\" into \",[\"base\"],\" (\",[\"count\"],\" \",[\"term\",\"select\",{\"cr\":\"change request\",\"mr\":\"merge request\",\"other\":\"pull request\"}],\")\"],\"other\":[\"Merge stack through #\",[\"number\"],\" into \",[\"base\"],\" (\",[\"count\"],\" \",[\"term\",\"select\",{\"cr\":\"change requests\",\"mr\":\"merge requests\",\"other\":\"pull requests\"}],\")\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          "將堆疊合併至 #",
+          [
+            "number"
+          ],
+          " 並併入 ",
+          [
+            "base"
+          ],
+          "（",
+          [
+            "count"
+          ],
+          " 個 ",
+          [
+            "term",
+            "select",
+            {
+              "cr": "change request",
+              "mr": "MR",
+              "other": "PR"
+            }
+          ],
+          "）"
+        ]
+      }
+    ]
+  ],
+  "[\"Link\",\" \",{\"t\":\"Select\",\"i\":1,\"d\":{\"b\":{\"mr\":\"merge request\",\"cr\":\"change request\",\"other\":\"pull request\"},\"t\":\"s\"}},\" \",\"to a thread\"]": [
+    "將",
+    " ",
+    {
+      "t": "Select",
+      "i": 1,
+      "d": {
+        "b": {
+          "mr": "MR",
+          "cr": "change request",
+          "other": "PR"
+        },
+        "t": "s"
+      }
+    },
+    " ",
+    "關聯到對話"
+  ],
+  "[[\"count\",\"plural\",{\"one\":[0,\" match\"],\"other\":[0,\" matches\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          0,
+          " 個符合項"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[0,\" selected\"],\"other\":[0,\" selected\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          "已選擇 ",
+          0,
+          " 台"
+        ]
+      }
+    ]
+  ],
+  "[[\"machines\",\"plural\",{\"one\":[0,\" machine\"],\"other\":[0,\" machines\"]}]]": [
+    [
+      "machines",
+      "plural",
+      {
+        "other": [
+          0,
+          " 台機器"
+        ]
+      }
+    ]
+  ],
+  "[[\"reachable\",\"plural\",{\"=0\":\"None reachable\",\"other\":[0,\" reachable\"]}]]": [
+    [
+      "reachable",
+      "plural",
+      {
+        "=0": "均無法存取",
+        "other": [
+          0,
+          " 台可存取"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[0,\" link in\"],\"other\":[0,\" links in\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          0,
+          " 個傳入連結"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[0,\" machine needs a pairing code\"],\"other\":[0,\" machines each need a pairing code\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          0,
+          " 台機器各需要一個配對碼"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"=0\":\"No links out\",\"one\":[0,\" link out\"],\"other\":[0,\" links out\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "=0": "沒有向外的關聯",
+        "other": [
+          0,
+          " 個向外的關聯"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Link to \",0,\" machine\"],\"other\":[\"Link to \",0,\" machines\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          "關聯到 ",
+          0,
+          " 台機器"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[0,\" needs attention\"],\"other\":[0,\" need attention\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          0,
+          " 個需要處理"
+        ]
+      }
+    ]
+  ],
+  "[[\"machines\",\"plural\",{\"one\":[0,\" machine\"],\"other\":[0,\" machines\"]}],\", \",[\"links\",\"plural\",{\"=0\":\"no links\",\"one\":[0,\" link\"],\"other\":[0,\" links\"]}]]": [
+    [
+      "machines",
+      "plural",
+      {
+        "other": [
+          0,
+          " 台機器"
+        ]
+      }
+    ],
+    "，",
+    [
+      "links",
+      "plural",
+      {
+        "=0": "沒有關聯",
+        "other": [
+          0,
+          " 個關聯"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[0,\" environment\"],\"other\":[0,\" environments\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          0,
+          " 個環境"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"=0\":\"No known machine links here\",\"one\":[\"Linked from \",0,\" machine\"],\"other\":[\"Linked from \",0,\" machines\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "=0": "沒有已知機器關聯到這裡",
+        "other": [
+          "被 ",
+          0,
+          " 台機器關聯"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"=0\":\"Links to no one\",\"one\":[\"Links to \",0,\" machine\"],\"other\":[\"Links to \",0,\" machines\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "=0": "未關聯任何機器",
+        "other": [
+          "關聯到 ",
+          0,
+          " 台機器"
+        ]
+      }
+    ]
+  ],
+  "Show the floating preview when an agent opens a browser or device unless the agent says otherwise, and when you close the right panel.": "代理程式開啟瀏覽器或裝置時（除非代理程式另有要求）以及你關閉右側面板時顯示浮動預覽。",
+  "[\"Enter the \",[\"field\"],\" first.\"]": [
+    "請先輸入",
+    [
+      "field"
+    ],
+    "。"
+  ],
+  "Show folder threads on two lines: the title, then the items you place on the sidebar thread card in Appearance.": "將資料夾中的執行緒顯示為兩行：標題，以及你在「外觀」中放到側邊欄執行緒卡片上的專案。",
+  "[[\"count\",\"plural\",{\"one\":[0,\" machine needs a pairing code, so it is not listed.\"],\"other\":[0,\" machines need a pairing code, so they are not listed.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          0,
+          " 台機器需要配對碼，因此未列出。"
+        ]
+      }
+    ]
+  ],
+  "[[\"linked\",\"plural\",{\"one\":[\"Linked \",0,\" machine.\"],\"other\":[\"Linked \",0,\" machines.\"]}]]": [
+    [
+      "linked",
+      "plural",
+      {
+        "other": [
+          "已關聯 ",
+          0,
+          " 台機器。"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[0,\" machine could not link back.\"],\"other\":[0,\" machines could not link back.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          0,
+          " 台機器無法反向關聯。"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[0,\" machine stays one-way.\"],\"other\":[0,\" machines stay one-way.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          0,
+          " 台機器保持單向關聯。"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Link \",0,\" machine\"],\"other\":[\"Link \",0,\" machines\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          "關聯 ",
+          0,
+          " 台機器"
+        ]
+      }
+    ]
+  ],
+  "Reinstall": "重新安裝",
+  "Reinstall needed": "需要重新安裝",
+  "This installation is missing files it needs to start. Reinstall it to fix it.": "此安裝缺少啟動所需的檔案。請重新安裝以解決問題。",
+  "Usage access": "用量存取",
+  "[\"Usage access for \",[\"provider\"]]": [
+    [
+      "provider"
+    ],
+    " 的用量存取"
+  ],
+  "Grok Build account": "Grok Build 帳號",
+  "Could not rename environment": "無法重新命名環境",
+  "The label was not saved.": "標籤未儲存。",
+  "Rename environment": "重新命名環境",
+  "[[\"processStarts\",\"plural\",{\"one\":[[\"processStarts\"],\" start\"],\"other\":[[\"processStarts\"],\" starts\"]}],\" · \",[\"processExits\",\"plural\",{\"one\":[[\"processExits\"],\" exit\"],\"other\":[[\"processExits\"],\" exits\"]}]]": [
+    "啟動 ",
+    [
+      "processStarts"
+    ],
+    " 次 · 退出 ",
+    [
+      "processExits"
+    ],
+    " 次"
+  ],
+  "[\"Tunnel connected. Give this URL to a hosted agent, such as ChatGPT: \",[\"url\"]]": [
+    "隧道已連線。請將此 URL 提供給 ChatGPT 等託管代理：",
+    [
+      "url"
+    ]
+  ],
+  "[\"T3 Connect is unreachable right now, so a hosted agent can use this URL after the tunnel recovers: \",[\"url\"]]": [
+    "T3 Connect 目前無法存取。隧道恢復後，託管代理即可使用此 URL：",
+    [
+      "url"
+    ]
+  ],
+  "[\"Give this URL to a hosted agent, such as ChatGPT: \",[\"url\"]]": [
+    "請將此 URL 提供給 ChatGPT 等託管代理：",
+    [
+      "url"
+    ]
+  ],
+  "[\"Give this URL to an agent running on this machine: \",[\"url\"]]": [
+    "請將此 URL 提供給在本機上執行的代理：",
+    [
+      "url"
+    ]
+  ],
+  "[\"Give this URL to an agent that can reach this environment: \",[\"url\"]]": [
+    "請將此 URL 提供給能夠存取此環境的代理：",
+    [
+      "url"
+    ]
+  ],
+  "Rename…": "重新命名…",
+  "How we handle your data, including the pseudonymous product usage data T3 Code collects.": "我們如何處理你的資料，包括 T3 Code 收集的假名化產品使用資料。",
+  "Choose what sidebar thread cards show, and where.": "選擇側邊欄執行緒卡片顯示的內容及位置。",
+  "Reset sidebar thread rows to default": "將側邊欄執行緒行重設為預設值",
+  "[\"Removed \",[\"item\"],\".\"]": [
+    "已移除",
+    [
+      "item"
+    ],
+    "。"
+  ],
+  "[[\"item\"],\" moved to \",[\"line\"],\", position \",[\"position\"],\" of \",[\"count\"],\".\"]": [
+    "已將",
+    [
+      "item"
+    ],
+    "移到",
+    [
+      "line"
+    ],
+    "，第 ",
+    [
+      "position"
+    ],
+    " 個，共 ",
+    [
+      "count"
+    ],
+    " 個。"
+  ],
+  "Top": "頂部",
+  "Middle": "中間",
+  "Bottom": "底部",
+  "Use the arrow keys to move this item: left and right within its line, up and down to another line.": "使用方向鍵移動此專案：左右在同一行內移動，上下移到另一行。",
+  "[\"Dropped \",[\"item\"],\".\"]": [
+    "已放下",
+    [
+      "item"
+    ],
+    "。"
+  ],
+  "[\"Move \",[\"item\"]]": [
+    "移動",
+    [
+      "item"
+    ]
+  ],
+  "Icon only": "僅圖示",
+  "Icon and name": "圖示和名稱",
+  "One line": "一行",
+  "Wrap to two lines": "換行至兩行",
+  "[\"Show \",[\"item\"],\" as\"]": [
+    [
+      "item"
+    ],
+    " 顯示方式"
+  ],
+  "Preview width": "預覽寬度",
+  "Multiple environments": "多個環境",
+  "One environment": "一個環境",
+  "Studio Mac": "工作室 Mac",
+  "Same height": "相同高度",
+  "Fit each thread": "適應每個執行緒",
+  "Customize": "自訂",
+  "Sidebar thread rows": "側邊欄執行緒行",
+  "Choose what each thread row shows, and where.": "選擇每個執行緒行顯示的內容及位置。",
+  "Layout · drag items to move them": "佈局 · 拖動專案即可移動",
+  "A thread's status, such as Working or Done, shows in place of its time. With the time hidden, the status stays at the end of the top line.": "執行緒的狀態（例如「工作中」或「完成」）顯示在時間的位置。隱藏時間後，狀態會留在第一行末尾。",
+  "Drop an item here to hide it.": "將項放到此處即可隱藏。",
+  "space": "間隔",
+  "Randomize": "隨機",
+  "Row height": "行高",
+  "[\"Toggle source control account visibility: \",[\"account\"]]": [
+    "顯示或隱藏版本控制帳號：",
+    [
+      "account"
+    ]
+  ],
+  "[[\"label\"],\" availability\"]": [
+    [
+      "label"
+    ],
+    " 可用性"
+  ],
+  "[[\"count\",\"plural\",{\"one\":[[\"formatted\"],\" download\"],\"other\":[[\"formatted\"],\" downloads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          [
+            "formatted"
+          ],
+          " 次下載"
+        ]
+      }
+    ]
+  ],
+  "[[\"label\"],\" copy\"]": [
+    [
+      "label"
+    ],
+    " 副本"
+  ],
+  "Choose what the thread details card shows. On the card, right-click for this list or drag an item to move it.": "選擇執行緒詳細資料卡片顯示的內容。在卡片上右鍵可開啟此清單，拖動某項即可移動它。",
+  "customize layout sidebar thread row card line branch worktree environment machine project pull request issues terminals agents hide move": "自訂 佈局 側邊欄 執行緒 行 卡片 分支 worktree 環境 機器 專案 拉取請求 議題 終端機 代理程式 隱藏 移動",
+  "MCP URL": "MCP URL",
+  "outside agents chatgpt claude codex hosted bot oauth server address copy": "外部 代理 chatgpt claude codex 託管 機器人 oauth 伺服器 位址 複製",
+  "Add dynamic workflows to mobile": "為移動端新增動態工作流程",
+  "Quick question about the sidebar": "關於側邊欄的簡短問題",
+  "Fix the flaky deploy check": "修復不穩定的部署檢查",
+  "Rename the settings sections": "重新命名設定分割槽",
+  "Speed up the build cache": "加快構建快取",
+  "Review the onboarding copy": "審閱新手引導文案",
+  "Upgrade the editor to the new API": "將編輯器升級到新 API",
+  "Find out why the sidebar jumps when the window is resized in split view": "找出在分屏檢視中調整視窗大小時側邊欄跳動的原因",
+  "Dismiss notice": "關閉通知",
+  "[[\"agent\"],\" (shared)\"]": [
+    [
+      "agent"
+    ],
+    "（共用）"
+  ],
+  "[[\"count\"],\" machines need attention\"]": [
+    [
+      "count"
+    ],
+    " 台機器需要處理"
+  ],
+  "[\"Memory is slowing agents on \",[\"count\"],\" machines\"]": [
+    "記憶體正在拖慢 ",
+    [
+      "count"
+    ],
+    " 台機器上的代理程式"
+  ],
+  "[[\"count\"],\" machines are almost out of disk space\"]": [
+    [
+      "count"
+    ],
+    " 台機器的磁碟空間快用完了"
+  ],
+  "[[\"count\"],\" machines are overloaded\"]": [
+    [
+      "count"
+    ],
+    " 台機器負載過高"
+  ],
+  "Memory is slowing agents down": "記憶體正在拖慢代理程式",
+  "[\"Memory is slowing agents on \",[\"name\"]]": [
+    "記憶體正在拖慢 ",
+    [
+      "name"
+    ],
+    " 上的代理程式"
+  ],
+  "Almost out of disk space": "磁碟空間即將用盡",
+  "[[\"name\"],\" is almost out of disk space\"]": [
+    [
+      "name"
+    ],
+    " 的磁碟空間即將用盡"
+  ],
+  "Machine overloaded": "機器負載過高",
+  "[[\"name\"],\" is overloaded\"]": [
+    [
+      "name"
+    ],
+    " 負載過高"
+  ],
+  "Agents keep waiting while the system frees up memory, so they may stop responding. Stopping the largest agent helps the rest.": "系統釋放記憶體時代理程式會反覆等待，因此可能停止回應。停止佔用最多的代理程式可以幫助其餘代理程式。",
+  "Agents fail once the disk is full. Remove worktrees you no longer need.": "磁碟滿後代理程式會失敗。請刪除不再需要的worktree。",
+  "[[\"free\"],\" left where T3 Code keeps its data and worktrees. Agents fail once it is full. Remove worktrees you no longer need.\"]": [
+    "T3 Code 存放資料和worktree的位置還剩 ",
+    [
+      "free"
+    ],
+    "。空間用盡後代理程式會失敗。請刪除不再需要的worktree。"
+  ],
+  "Work waits for a free CPU most of the time, so agents and builds run slowly.": "大部分時間工作都在等待閒置的 CPU，因此代理程式和構建執行緩慢。",
+  "Work waits on disk reads and writes most of the time, so agents run slowly.": "大部分時間工作都在等待磁碟讀寫，因此代理程式執行緩慢。",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" core\"],\"other\":[[\"count\"],\" cores\"]}]]": [
+    [
+      "count"
+    ],
+    " 個核心"
+  ],
+  "Until it clears": "直到恢復正常",
+  "For 1 hour": "1 小時",
+  "Until tomorrow": "直到明天",
+  "[\"Using \",[\"usage\"],\" while memory is slowing agents down. Stopping it helps the rest.\"]": [
+    "記憶體正在拖慢代理程式，而它佔用了 ",
+    [
+      "usage"
+    ],
+    "。停止它可以幫助其餘代理程式。"
+  ],
+  "[\"Using \",[\"usage\"],\" while this machine is overloaded. Stopping it helps the rest.\"]": [
+    "這台機器負載過高，而它佔用了 ",
+    [
+      "usage"
+    ],
+    "。停止它可以幫助其餘代理程式。"
+  ],
+  "[[\"count\",\"plural\",{\"one\":[0,\" subagent running\"],\"other\":[0,\" subagents running\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          0,
+          " 個子代理正在執行"
+        ]
+      }
+    ]
+  ],
+  "Nothing to update": "沒有可更新的內容",
+  "Show agent usage?": "顯示代理程式用量嗎？",
+  "T3 Code reads these from each agent, system-wide. Pick which agents to allow.": "T3 Code 會在整個系統範圍內讀取每個代理程式的這些內容。請選擇允許哪些代理程式。",
+  "Don't allow": "不允許",
+  "Reads its session history, and its sign-in to match limits to your account and ask Anthropic for your reset credits.": "讀取其對話歷史，以及其登入資訊，用於將限額關聯到你的帳號並向 Anthropic 查詢你的重設額度。",
+  "Reads its usage database, and its Go key to ask OpenCode for your Go limits.": "讀取其用量資料庫，以及其 Go 金鑰，用於向 OpenCode 查詢你的 Go 限額。",
+  "Reads its conversation history.": "讀取其對話歷史。",
+  "Asks Grok Build for your account's usage, using the API key you gave T3 Code.": "使用你提供給 T3 Code 的 API 金鑰，向 Grok Build 查詢你帳號的用量。",
+  "Reads its session history.": "讀取其對話歷史。",
+  "[[\"n\",\"plural\",{\"one\":[[\"tokens\"],\" token has no known price\"],\"other\":[[\"tokens\"],\" tokens have no known price\"]}]]": [
+    [
+      "tokens"
+    ],
+    " token 沒有已知價格"
+  ],
+  "[[\"share\"],\" of cost · \",[\"tokens\"],\" \",[\"n\",\"plural\",{\"one\":\"token\",\"other\":\"tokens\"}]]": [
+    "佔費用的 ",
+    [
+      "share"
+    ],
+    " · ",
+    [
+      "tokens"
+    ],
+    " token"
+  ],
+  "Workflow run": "工作流程執行",
+  "Select a run first": "請先選擇一次執行",
+  "[[\"total\",\"plural\",{\"one\":[\"removed code, showing \",[\"shown\"],\" of \",[\"total\"],\" diff line\"],\"other\":[\"removed code, showing \",[\"shown\"],\" of \",[\"total\"],\" diff lines\"]}]]": [
+    [
+      "total",
+      "plural",
+      {
+        "other": [
+          "已移除程式碼，顯示 ",
+          [
+            "total"
+          ],
+          " 行差異中的 ",
+          [
+            "shown"
+          ],
+          " 行"
+        ]
+      }
+    ]
+  ],
+  "[[\"total\",\"plural\",{\"one\":[\"showing \",[\"shown\"],\" of \",[\"total\"],\" diff line\"],\"other\":[\"showing \",[\"shown\"],\" of \",[\"total\"],\" diff lines\"]}]]": [
+    [
+      "total",
+      "plural",
+      {
+        "other": [
+          "顯示 ",
+          [
+            "total"
+          ],
+          " 行差異中的 ",
+          [
+            "shown"
+          ],
+          " 行"
+        ]
+      }
+    ]
+  ],
+  "Thread rows": "執行緒行",
+  "The PDF could not be rendered. It may be damaged.": "無法顯示 PDF。檔案可能已損壞。",
+  "{\"t\":\"Select\",\"i\":1,\"d\":{\"b\":{\"singular\":\"One tab open\",\"other\":[{\"i\":2,\"v\":\"v\"},\" tabs open\"]},\"t\":\"s\"}}": {
+    "t": "Select",
+    "i": 1,
+    "d": {
+      "b": {
+        "singular": "已開啟 1 個分頁",
+        "other": [
+          "已開啟 ",
+          {
+            "i": 2,
+            "v": "v"
+          },
+          " 個分頁"
+        ]
+      },
+      "t": "s"
+    }
+  },
+  "{\"t\":\"Select\",\"i\":1,\"d\":{\"b\":{\"singular\":\"One device open\",\"other\":[{\"i\":2,\"v\":\"v\"},\" devices open\"]},\"t\":\"s\"}}": {
+    "t": "Select",
+    "i": 1,
+    "d": {
+      "b": {
+        "singular": "已開啟 1 台裝置",
+        "other": [
+          "已開啟 ",
+          {
+            "i": 2,
+            "v": "v"
+          },
+          " 台裝置"
+        ]
+      },
+      "t": "s"
+    }
+  },
+  "[[\"minutes\",\"plural\",{\"one\":[\"About \",[\"minutes\"],\" minute left\"],\"other\":[\"About \",[\"minutes\"],\" minutes left\"]}]]": [
+    [
+      "minutes",
+      "plural",
+      {
+        "other": [
+          "大約還剩 ",
+          [
+            "minutes"
+          ],
+          " 分鐘"
+        ]
+      }
+    ]
+  ],
+  "1 hour": "1 小時",
+  "[\"Force stop \",[\"name\"]]": [
+    "強制停止 ",
+    [
+      "name"
+    ]
+  ],
+  "[\"Force stop kills \",[\"name\"],\"'s processes and ends its turn.\"]": [
+    "強制停止會結束 ",
+    [
+      "name"
+    ],
+    " 的處理程序並終止其目前輪次。"
+  ],
+  "Comment audience": "留言可見範圍",
+  "A message is still waiting to send from this device. Send or discard it first.": "此裝置上還有一條訊息等待傳送。請先傳送或丟棄它。",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" viewed file hidden\"],\"other\":[[\"count\"],\" viewed files hidden\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          "已隱藏 ",
+          [
+            "count"
+          ],
+          " 個已檢視的檔案"
+        ]
+      }
+    ]
+  ],
+  "[\"View diff for \",[\"path\"],\", \",[\"additions\",\"plural\",{\"one\":[[\"additions\"],\" addition\"],\"other\":[[\"additions\"],\" additions\"]}],\", \",[\"deletions\",\"plural\",{\"one\":[[\"deletions\"],\" deletion\"],\"other\":[[\"deletions\"],\" deletions\"]}],\", viewed\"]": [
+    "檢視 ",
+    [
+      "path"
+    ],
+    " 的差異，新增 ",
+    [
+      "additions"
+    ],
+    " 行，刪除 ",
+    [
+      "deletions"
+    ],
+    " 行，已檢視"
+  ],
+  "[\"View diff for \",[\"path\"],\", \",[\"additions\",\"plural\",{\"one\":[[\"additions\"],\" addition\"],\"other\":[[\"additions\"],\" additions\"]}],\", \",[\"deletions\",\"plural\",{\"one\":[[\"deletions\"],\" deletion\"],\"other\":[[\"deletions\"],\" deletions\"]}]]": [
+    "檢視 ",
+    [
+      "path"
+    ],
+    " 的差異，新增 ",
+    [
+      "additions"
+    ],
+    " 行，刪除 ",
+    [
+      "deletions"
+    ],
+    " 行"
+  ],
+  "Hide viewed files": "隱藏已檢視的檔案",
+  "No unviewed files loaded yet": "尚未載入未檢視的檔案",
+  "All files are hidden": "所有檔案均已隱藏",
+  "Viewed files are hidden from this review.": "已檢視的檔案已在此審查中隱藏。",
+  "Show viewed files": "顯示已檢視的檔案",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" viewed hidden\"],\"other\":[[\"count\"],\" viewed hidden\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          "已隱藏 ",
+          [
+            "count"
+          ],
+          " 個已檢視"
+        ]
+      }
+    ]
+  ],
+  "[[\"additions\",\"plural\",{\"one\":[[\"additions\"],\" addition\"],\"other\":[[\"additions\"],\" additions\"]}],\", \",[\"deletions\",\"plural\",{\"one\":[[\"deletions\"],\" deletion\"],\"other\":[[\"deletions\"],\" deletions\"]}]]": [
+    [
+      "additions"
+    ],
+    " 處新增，",
+    [
+      "deletions"
+    ],
+    " 處刪除"
+  ],
+  "[[\"count\",\"plural\",{\"one\":[[\"label\"],\", \",[\"count\"],\" stack layer through #\",[\"number\"]],\"other\":[[\"label\"],\", \",[\"count\"],\" stack layers through #\",[\"number\"]]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          [
+            "label"
+          ],
+          "，到 #",
+          [
+            "number"
+          ],
+          " 為止的 ",
+          [
+            "count"
+          ],
+          " 個堆疊層"
+        ]
+      }
+    ]
+  ],
+  "Sample threads": "示例執行緒",
+  "Layout": "佈局",
+  "Add spacer": "新增間隔",
+  "Touch and hold an item to drag it to another line, or to Hidden to hide it. Tap the title, Branch or Environment to change how it shows.": "按住一個專案可將其拖到另一行，或拖到「隱藏」以隱藏它。點按標題、分支或環境可更改其顯示方式。",
+  "[\"Hide \",[\"item\"]]": [
+    "隱藏",
+    [
+      "item"
+    ]
+  ],
+  "Drag an item here to hide it.": "將項拖到此處即可隱藏。",
+  "Drag an item here.": "將項拖到此處。",
+  "[\"Move \",[\"item\"],\" earlier\"]": [
+    "將 ",
+    [
+      "item"
+    ],
+    " 前移"
+  ],
+  "[\"Move \",[\"item\"],\" later\"]": [
+    "將 ",
+    [
+      "item"
+    ],
+    " 後移"
+  ],
+  "[\"Move \",[\"item\"],\" to \",[\"line\"]]": [
+    "將",
+    [
+      "item"
+    ],
+    "移到",
+    [
+      "line"
+    ]
+  ],
+  "[\"Remove \",[\"item\"]]": [
+    "移除",
+    [
+      "item"
+    ]
+  ],
+  "thread list": "執行緒清單",
+  "layout": "佈局",
+  "branch": "分支",
+  "row height": "行高",
+  "pin": "釘選",
+  "pinned projects": "釘選專案",
+  "Not linked yet": "尚未關聯",
+  "[\"This device may not create a link on \",[\"machine\"],\". Link it from Settings on a device that can.\"]": [
+    "本裝置無法在 ",
+    [
+      "machine"
+    ],
+    " 上建立關聯。請在有權限的裝置上通過設定進行關聯。"
+  ],
+  "{\"t\":\"Plural\",\"i\":1,\"d\":{\"b\":{\"one\":{\"t\":\"C2\",\"i\":2,\"c\":[{\"i\":3,\"v\":\"v\"},\" question\"]},\"other\":[{\"i\":2,\"v\":\"v\"},\" questions\"]},\"t\":\"p\"}}": {
+    "t": "Plural",
+    "i": 1,
+    "d": {
+      "b": {
+        "other": [
+          {
+            "i": 2,
+            "v": "v"
+          },
+          " 個問題"
+        ]
+      },
+      "t": "p"
+    }
+  },
+  "Share response": "分享回覆",
+  "Loading skipped activity…": "正在載入跳過的活動…",
+  "Load skipped activity": "載入跳過的活動",
+  "[\"Connecting to \",[\"machine\"],\"…\"]": [
+    "正在連線 ",
+    [
+      "machine"
+    ],
+    "…"
+  ],
+  "Could not move the thread.": "無法移動對話。",
+  "This machine has no linked machines. Link one in Settings on desktop or web.": "這台機器沒有已關聯的機器。請在桌面端或網頁端的設定中關聯一台。",
+  "Environment not added": "未新增環境",
+  "Add it to open this thread.": "新增後即可開啟此對話。",
+  "[[\"environment\"],\" is switched off\"]": [
+    [
+      "environment"
+    ],
+    " 已關閉"
+  ],
+  "Thread not found": "未找到對話",
+  "Turn it on to open this thread.": "開啟後即可開啟此對話。",
+  "[\"It may be deleted or not on \",[\"environment\"],\".\"]": [
+    "它可能已被刪除，或不在 ",
+    [
+      "environment"
+    ],
+    " 上。"
+  ],
+  "[\"Connecting to \",[\"environment\"]]": [
+    "正在連線到 ",
+    [
+      "environment"
+    ]
+  ],
+  "[\"Can't reach \",[\"environment\"]]": [
+    "無法連線到 ",
+    [
+      "environment"
+    ]
+  ],
+  "The thread opens once it connects.": "連線成功後將開啟該對話。",
+  "[[\"count\",\"plural\",{\"one\":[\"Open queue, \",[\"count\"],\" message\"],\"other\":[\"Open queue, \",[\"count\"],\" messages\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          "開啟佇列，",
+          [
+            "count"
+          ],
+          " 條訊息"
+        ]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Show \",[\"count\"],\" more settled thread\"],\"other\":[\"Show \",[\"count\"],\" more settled threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          "再顯示 ",
+          [
+            "count"
+          ],
+          " 個已結束的對話"
+        ]
+      }
+    ]
+  ],
+  "You can change this for each agent in web or desktop Settings → Providers.": "你可以在網頁版或桌面版的「設定」→「供應商」中為每個代理更改此項。",
+  "[[\"environment\"],\" · \",[\"detail\"]]": [
+    [
+      "environment"
+    ],
+    " · ",
+    [
+      "detail"
+    ]
+  ],
+  "[[\"n\",\"plural\",{\"one\":[[\"tokens\"],\" token written to cache\"],\"other\":[[\"tokens\"],\" tokens written to cache\"]}]]": [
+    [
+      "tokens"
+    ],
+    " token 寫入快取"
+  ],
+  "[\"no known rates · \",[\"tokens\"],\" \",[\"n\",\"plural\",{\"one\":\"token\",\"other\":\"tokens\"}]]": [
+    "無已知費率 · ",
+    [
+      "tokens"
+    ],
+    " token"
+  ],
+  "DM Sans": "DM Sans",
+  "MesloLGS NF": "MesloLGS NF",
+  "Includes Nerd Font symbols": "包含 Nerd Font 符號",
+  "Font": "字型"
+}

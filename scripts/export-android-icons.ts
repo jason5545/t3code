@@ -17,10 +17,8 @@ const ADAPTIVE_CANVAS = 432;
 const SPLASH_CANVAS = 1152;
 const TEXT = { x: 15.53, y: 37, width: 94.5, height: 57 };
 const WORDMARK_FRACTION = 0.48;
-// The themed-icon mark and the notification icon frame the wordmark larger than the launcher
-// foreground; these match production's hand-made android-icon-mark.png and
-// android-notification-icon.png, which dev and nightly replace with their own wordmark.
-const MONOCHROME_WORDMARK_FRACTION = 0.645;
+// The notification icon frames the wordmark larger than the launcher foreground, matching
+// production's hand-made android-notification-icon.png, which dev and nightly replace with their own.
 const NOTIFICATION_CANVAS = 96;
 const NOTIFICATION_WORDMARK_FRACTION = 0.66;
 const COMPOSER_CANVAS_PT = 1024;
@@ -196,32 +194,16 @@ const exportAndroidIcons = Effect.gen(function* () {
   const fs = yield* FileSystem.FileSystem;
   const path = yield* Path.Path;
   const repositoryRoot = path.resolve(import.meta.dirname, "..");
+  const wordmark = yield* renderForeground(repositoryRoot, "prod", ADAPTIVE_CANVAS);
+  const devWordmark = yield* renderForeground(repositoryRoot, "dev", ADAPTIVE_CANVAS);
+  const nightlyWordmark = yield* renderForeground(repositoryRoot, "nightly", ADAPTIVE_CANVAS);
   const outputs = [
-    [
-      "android-icon-foreground.png",
-      yield* renderForeground(repositoryRoot, "prod", ADAPTIVE_CANVAS),
-    ],
-    [
-      "android-icon-foreground-dev.png",
-      yield* renderForeground(repositoryRoot, "dev", ADAPTIVE_CANVAS),
-    ],
-    [
-      "android-icon-foreground-nightly.png",
-      yield* renderForeground(repositoryRoot, "nightly", ADAPTIVE_CANVAS),
-    ],
-    [
-      "android-icon-mark-dev.png",
-      yield* renderForeground(repositoryRoot, "dev", ADAPTIVE_CANVAS, MONOCHROME_WORDMARK_FRACTION),
-    ],
-    [
-      "android-icon-mark-nightly.png",
-      yield* renderForeground(
-        repositoryRoot,
-        "nightly",
-        ADAPTIVE_CANVAS,
-        MONOCHROME_WORDMARK_FRACTION,
-      ),
-    ],
+    ["android-icon-foreground.png", wordmark],
+    ["android-icon-mark.png", wordmark],
+    ["android-icon-foreground-dev.png", devWordmark],
+    ["android-icon-foreground-nightly.png", nightlyWordmark],
+    ["android-icon-mark-dev.png", devWordmark],
+    ["android-icon-mark-nightly.png", nightlyWordmark],
     [
       "android-notification-icon-dev.png",
       yield* renderForeground(
