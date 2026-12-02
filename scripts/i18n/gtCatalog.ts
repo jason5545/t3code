@@ -127,10 +127,33 @@ type JsxElement = {
   readonly d?: { readonly b?: Readonly<Record<string, unknown>> };
 };
 
+/**
+ * A message variable since GT v12: `["name"]`, or `["name", "plural" | "select", branches]`
+ * with each branch a message of its own. The name and kind are code, not text.
+ */
+type MessageVariable =
+  | readonly [string]
+  | readonly [string, string, Readonly<Record<string, unknown>>];
+const BRANCHING_KINDS = new Set(["plural", "select", "selectordinal"]);
+function isMessageVariable(entry: unknown): entry is MessageVariable {
+  if (!Array.isArray(entry) || typeof entry[0] !== "string") return false;
+  if (entry.length === 1) return true;
+  return (
+    entry.length === 3 &&
+    BRANCHING_KINDS.has(entry[1]) &&
+    entry[2] !== null &&
+    typeof entry[2] === "object" &&
+    !Array.isArray(entry[2])
+  );
+}
+
 /** Plural and branch elements keep their text in `d.b`, other elements in `c`. */
 export function collectStrings(entry: unknown, into: string[]): void {
   if (typeof entry === "string") into.push(entry);
-  else if (Array.isArray(entry)) for (const part of entry) collectStrings(part, into);
+  else if (isMessageVariable(entry)) {
+    if (entry.length === 3)
+      for (const branch of Object.values(entry[2])) collectStrings(branch, into);
+  } else if (Array.isArray(entry)) for (const part of entry) collectStrings(part, into);
   else if (entry !== null && typeof entry === "object") {
     const { c, d } = entry as JsxElement;
     for (const branch of Object.values(d?.b ?? {})) collectStrings(branch, into);
@@ -140,6 +163,17 @@ export function collectStrings(entry: unknown, into: string[]): void {
 
 function replaceStrings(entry: unknown, next: () => string): unknown {
   if (typeof entry === "string") return next();
+  if (isMessageVariable(entry)) {
+    if (entry.length === 1) return entry;
+    const [name, kind, branches] = entry;
+    return [
+      name,
+      kind,
+      Object.fromEntries(
+        Object.entries(branches).map(([branch, text]) => [branch, replaceStrings(text, next)]),
+      ),
+    ];
+  }
   if (Array.isArray(entry)) return entry.map((part) => replaceStrings(part, next));
   if (entry !== null && typeof entry === "object") {
     const element = entry as JsxElement;

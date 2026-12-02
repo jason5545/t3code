@@ -415,7 +415,8 @@
       "alert",
       "work-live",
       "work-toggle",
-      "stop"
+      "stop",
+      "computer"
     ],
     "apps/mobile/src/state/use-thread-outbox-drain.ts": [
       "failed",
@@ -524,7 +525,9 @@
       "mixed",
       "dynamic-tool",
       "agent-tool",
-      "tone-tool"
+      "tone-tool",
+      "{globLabel} in",
+      "file-search"
     ],
     "apps/mobile/src/features/settings/scheduledTaskPresentation.ts": [
       "week",
@@ -567,7 +570,10 @@
       "Expands",
       "Opens the thread",
       "Opens the thread. Swipe left to {0}.",
-      "Opens the thread. Swipe left for {0} and snooze actions."
+      "Opens the thread. Swipe left for {0} and snooze actions.",
+      "top",
+      "middle",
+      "bottom"
     ],
     "apps/mobile/src/features/threads/thread-work-log.tsx": [
       "robot",
@@ -604,7 +610,13 @@
     "apps/mobile/src/lib/threadActivityInspector.ts": [
       "Attempt {attempt.attemptOrdinal} · {attempt.status} · {0}"
     ],
-    "packages/client-runtime/src/state/shell.ts": ["empty", "cached", "3 seconds", "250 millis"],
+    "packages/client-runtime/src/state/shell.ts": [
+      "empty",
+      "cached",
+      "3 seconds",
+      "250 millis",
+      "30 millis"
+    ],
     "packages/client-runtime/src/state/threads.ts": [
       "empty",
       "cached",
@@ -632,7 +644,10 @@
       "What should we build{0}{1}"
     ],
     "apps/web/src/components/pullRequest/PullRequestSummaryTab.tsx": ["is", "s are"],
-    "apps/web/src/components/settings/providerStatus.ts": ["neutral"],
+    "apps/web/src/components/settings/providerStatus.ts": [
+      "neutral",
+      "Missing optional dependency"
+    ],
     "apps/mobile/src/features/home/ThreadUndoNotice.tsx": ["{notice.action} thread"],
     "apps/web/src/components/chat/ComposerPrimaryActions.tsx": [
       "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-message-action font-medium text-base text-message-action-foreground shadow-xs shadow-message-action/24 outline-none hover:bg-message-action-hover focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-64 disabled:shadow-none sm:text-sm"

@@ -6,11 +6,16 @@ import * as Schema from "effect/Schema";
  * watches, so an agent on another machine can split work without asking.
  */
 export const MachineState = Schema.Struct({
-  runningThreads: Schema.Array(
-    Schema.Struct({ threadId: ThreadId, title: Schema.String, status: Schema.String }),
+  /** Absent when this server cannot list its threads. */
+  runningThreads: Schema.optionalKey(
+    Schema.Array(
+      Schema.Struct({ threadId: ThreadId, title: Schema.String, status: Schema.String }),
+    ),
   ),
-  watchedPullRequests: Schema.Array(
-    Schema.Struct({ url: Schema.String, threadId: ThreadId, threadTitle: Schema.String }),
+  watchedPullRequests: Schema.optionalKey(
+    Schema.Array(
+      Schema.Struct({ url: Schema.String, threadId: ThreadId, threadTitle: Schema.String }),
+    ),
   ),
 });
 
