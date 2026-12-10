@@ -21,6 +21,7 @@ function queuedRun(id: string, text: string): QueuedRun {
     attachments: [],
     messageId: MessageId.make(id),
     stopBlocksPromotion: false,
+    startsOwnTurn: false,
   };
 }
 

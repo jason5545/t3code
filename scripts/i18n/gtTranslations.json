@@ -33772,5 +33772,1841 @@
         "other": ["嘗試檢視供應商用量 ", ["count"], " 次"]
       }
     ]
-  ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Checked MCP servers \",[\"count\"],\" time\"],\"other\":[\"Checked MCP servers \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已檢查 MCP 伺服器 ", ["count"], " 次"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Tried to check MCP servers \",[\"count\"],\" time\"],\"other\":[\"Tried to check MCP servers \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["嘗試檢查 MCP 伺服器 ", ["count"], " 次"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Set up \",[\"count\"],\" MCP server\"],\"other\":[\"Set up \",[\"count\"],\" MCP servers\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已設定 ", ["count"], " 個 MCP 伺服器"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Tried to set up \",[\"count\"],\" MCP server\"],\"other\":[\"Tried to set up \",[\"count\"],\" MCP servers\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["嘗試設定 ", ["count"], " 個 MCP 伺服器"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Removed \",[\"count\"],\" MCP server\"],\"other\":[\"Removed \",[\"count\"],\" MCP servers\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已移除 ", ["count"], " 個 MCP 伺服器"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Tried to remove \",[\"count\"],\" MCP server\"],\"other\":[\"Tried to remove \",[\"count\"],\" MCP servers\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["嘗試移除 ", ["count"], " 個 MCP 伺服器"]
+      }
+    ]
+  ],
+  "This device is no longer available. Open it again to continue.": "此裝置已無法使用。請重新開啟以繼續。",
+  "[[\"status\",\"select\",{\"completed\":\"Listed MCP servers\",\"declined\":\"Declined to list MCP servers\",\"failed\":\"Failed to list MCP servers\",\"inProgress\":\"Listing MCP servers\",\"other\":\"Listing MCP servers\",\"stopped\":\"Stopped listing MCP servers\"}]]": [
+    [
+      "status",
+      "select",
+      {
+        "completed": "已列出 MCP 伺服器",
+        "declined": "已拒絕列出 MCP 伺服器",
+        "failed": "無法列出 MCP 伺服器",
+        "inProgress": "正在列出 MCP 伺服器",
+        "other": "正在列出 MCP 伺服器",
+        "stopped": "已停止列出 MCP 伺服器"
+      }
+    ]
+  ],
+  "[[\"status\",\"select\",{\"completed\":\"Set up an MCP server\",\"declined\":\"Declined to set up an MCP server\",\"failed\":\"Failed to set up an MCP server\",\"inProgress\":\"Setting up an MCP server\",\"other\":\"Setting up an MCP server\",\"stopped\":\"Stopped setting up an MCP server\"}]]": [
+    [
+      "status",
+      "select",
+      {
+        "completed": "已設定 MCP 伺服器",
+        "declined": "已拒絕設定 MCP 伺服器",
+        "failed": "無法設定 MCP 伺服器",
+        "inProgress": "正在設定 MCP 伺服器",
+        "other": "正在設定 MCP 伺服器",
+        "stopped": "已停止設定 MCP 伺服器"
+      }
+    ]
+  ],
+  "[[\"status\",\"select\",{\"completed\":\"Removed an MCP server\",\"declined\":\"Declined to remove an MCP server\",\"failed\":\"Failed to remove an MCP server\",\"inProgress\":\"Removing an MCP server\",\"other\":\"Removing an MCP server\",\"stopped\":\"Stopped removing an MCP server\"}]]": [
+    [
+      "status",
+      "select",
+      {
+        "completed": "已移除 MCP 伺服器",
+        "declined": "已拒絕移除 MCP 伺服器",
+        "failed": "無法移除 MCP 伺服器",
+        "inProgress": "正在移除 MCP 伺服器",
+        "other": "正在移除 MCP 伺服器",
+        "stopped": "已停止移除 MCP 伺服器"
+      }
+    ]
+  ],
+  "List MCP servers": "列出 MCP 伺服器",
+  "Set up an MCP server": "設定 MCP 伺服器",
+  "Remove an MCP server": "移除 MCP 伺服器",
+  "Workspace folder missing": "找不到工作區資料夾",
+  "Could not change the workspace.": "無法變更工作區。",
+  "Project folder updated": "已更新專案資料夾",
+  "Thread workspace updated": "已更新對話工作區",
+  "Choose a workspace folder": "選擇工作區資料夾",
+  "Use folder": "使用此資料夾",
+  "Choose a folder on the thread's machine.": "請選擇這個對話所在電腦上的資料夾。",
+  "[\"New device signed in to \",[\"count\",\"plural\",{\"one\":[[\"count\"],\" environment\"],\"other\":[[\"count\"],\" environments\"]}]]": [
+    "有新裝置登入了 ",
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個環境"]
+      }
+    ]
+  ],
+  "Keep open": "保持開啟",
+  "Add to group…": "加入群組…",
+  "Remove from group": "從群組中移除",
+  "Some threads could not be updated": "部分對話無法更新",
+  "Failed to update the thread group": "無法更新對話群組",
+  "Rename group": "重新命名群組",
+  "Ungroup threads": "取消群組",
+  "Add to group": "加入群組",
+  "Group name": "群組名稱",
+  "[\"No active threads on \",{\"i\":1,\"v\":\"v\"},\". Threads on other environments can't be linked here.\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 上沒有作用中的對話。其他環境的對話無法連結到這裡。"
+  ],
+  "[\"No matching active threads on \",{\"i\":1,\"v\":\"v\"},\". Threads on other environments can't be linked here.\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 上沒有符合的作用中對話。其他環境的對話無法連結到這裡。"
+  ],
+  "Could not load this thread": "無法載入這個對話",
+  "Update ready to install": "更新已就緒，可以安裝",
+  "Move to group…": "移至群組…",
+  "Move to group": "移至群組",
+  "New group…": "新增群組…",
+  "Move to project…": "移至專案…",
+  "[\"Unpin group \\\"\",[\"name\"],\"\\\"?\"]": ["取消釘選群組「", ["name"], "」？"],
+  "This will move the group's threads out of your pinned section.": "這會將群組中的對話移出釘選區域。",
+  "Use bundled frontend": "使用內建前端",
+  "Discard your comment?": "捨棄你的留言？",
+  "Ask in side chat": "在側邊對話中提問",
+  "The pasted image has not finished copying. Paste again in a moment.": "貼上的圖片尚未複製完成。請稍後再貼上一次。",
+  "[\"Don't ask to sign in to \",[\"server\"],\" again\"]": ["不再詢問是否登入 ", ["server"]],
+  "Don't ask again": "不再詢問",
+  "[[\"server\"],\" needs a sign-in in T3 Code\"]": [["server"], " 需要在 T3 Code 中登入"],
+  "The agent needs this sign-in to use the server. You'll finish it in your browser.": "代理程式需要此登入才能使用該伺服器。你將在瀏覽器中完成登入。",
+  "Create group": "建立群組",
+  "Threads stay in their current lists.": "對話會保留在目前清單中。",
+  "[[\"provider\"],\" is not set up on \",[\"computer\"]]": [
+    ["provider"],
+    " 尚未在 ",
+    ["computer"],
+    " 上設定"
+  ],
+  "[[\"provider\"],\" is not signed in on \",[\"computer\"]]": [
+    ["provider"],
+    " 尚未在 ",
+    ["computer"],
+    " 上登入"
+  ],
+  "Install it and sign in. It takes about a minute.": "安裝並登入，大約需要一分鐘。",
+  "Sign in to use it here.": "登入後即可在此使用。",
+  "[\"Dismiss \",[\"provider\"],\" setup\"]": ["關閉 ", ["provider"], " 設定提示"],
+  "Destination project": "目標專案",
+  "Change project folder": "變更專案資料夾",
+  "Choose folder": "選擇資料夾",
+  "Continue without project": "不使用專案繼續",
+  "Move thread to project": "將對話移至專案",
+  "This thread will continue in an empty folder. Its conversation stays here.": "此對話將在空資料夾中繼續，對話內容會保留在這裡。",
+  "The conversation stays with the thread. Files stay in their current folder.": "對話內容跟著這個對話，檔案留在原本的資料夾。",
+  "Current folder": "目前資料夾",
+  "Stashed thread mentions belong to another environment": "已 stash 的對話提及屬於另一個環境",
+  "Restore this prompt in an environment that can read those threads.": "請在讀得到這些對話的環境中還原這則提示。",
+  "Restore this prompt once its images are saved.": "請在圖片儲存完成後再還原這則提示。",
+  "[[\"shortcut\"],\" to send\"]": ["按 ", ["shortcut"], " 傳送"],
+  "This sheet has values beyond the previewed columns.": "此工作表在預覽的欄位之外還有值。",
+  "Find in file": "在檔案中尋找",
+  "Load anyway": "仍要載入",
+  "This disk image is damaged.": "此磁碟映像已損壞。",
+  "Previews support disk images with an HFS+ volume.": "預覽支援含 HFS+ 磁碟區的磁碟映像。",
+  "This disk image uses APFS, which cannot be previewed yet.": "此磁碟映像使用 APFS，目前還無法預覽。",
+  "This disk image is encrypted.": "此磁碟映像已加密。",
+  "Listing this disk image needs more than 128 MB of data.": "列出此磁碟映像需要超過 128 MB 的資料。",
+  "This disk image contains more than 100,000 entries.": "此磁碟映像包含超過 100,000 個項目。",
+  "This disk image uses a compression format that cannot be previewed. Zlib and ADC images are supported.": "此磁碟映像使用了無法預覽的壓縮格式。支援 zlib 和 ADC 映像。",
+  "This file is stored compressed and cannot be previewed.": "此檔案以壓縮形式儲存，無法預覽。",
+  "This file is not UTF-8 text. Open it in another app to view its contents.": "此檔案不是 UTF-8 文字。請用其他 App 開啟以檢視內容。",
+  "Clipboard API is unavailable while copying the sign-in code.": "複製登入代碼時剪貼簿 API 無法使用。",
+  "Failed to copy the sign-in code to the clipboard.": "無法將登入代碼複製到剪貼簿。",
+  "[\"Could not start sign-in to \",[\"agent\"],\".\"]": ["無法開始登入 ", ["agent"], "。"],
+  "Installed · up next": "已安裝 · 接下來",
+  "Up next": "接下來",
+  "Not set up": "未設定",
+  "[\"Set up \",[\"agent\"]]": ["設定 ", ["agent"]],
+  "[\"Installing · \",[\"downloaded\"],\" of \",[\"total\"],\" MB\"]": [
+    "正在安裝 · ",
+    ["downloaded"],
+    " / ",
+    ["total"],
+    " MB"
+  ],
+  "[\"Step \",[\"step\"],\" of \",[\"total\"]]": ["第 ", ["step"], " 步，共 ", ["total"], " 步"],
+  "[\"Cancel setup: \",[\"agent\"]]": ["取消設定：", ["agent"]],
+  "Could not sign in. Try again.": "無法登入，請重試。",
+  "[\"Installed · \",[\"version\"]]": ["已安裝 · ", ["version"]],
+  "Could not install.": "無法安裝。",
+  "Starting the official installer…": "正在啟動官方安裝程式…",
+  "Installs with the official installer.": "使用官方安裝程式安裝。",
+  "Hide command": "隱藏指令",
+  "Show command": "顯示指令",
+  "[\"Sign in to \",[\"agent\"]]": ["登入 ", ["agent"]],
+  "Could not sign in.": "無法登入。",
+  "Checking your sign-in…": "正在檢查登入狀態…",
+  "Sign-in stopped.": "登入已停止。",
+  "Getting the sign-in page ready…": "正在準備登入頁面…",
+  "the sign-in page": "登入頁面",
+  "[[\"host\"],\" opened\"]": ["已開啟 ", ["host"]],
+  "[\"Sign in at \",[\"host\"]]": ["在 ", ["host"], " 登入"],
+  "[\"Finish signing in at \",[\"host\"],\". This page updates when you are done.\"]": [
+    "請在 ",
+    ["host"],
+    " 完成登入。完成後此頁面會更新。"
+  ],
+  "[\"This opens \",[\"host\"],\" in a new tab. Sign in with your account, then come back here.\"]": [
+    "將在新分頁開啟 ",
+    ["host"],
+    "。用你的帳號登入後再回到這裡。"
+  ],
+  "[[\"host\"],\" shows a code when you finish. Paste it here.\"]": [
+    "完成後 ",
+    ["host"],
+    " 會顯示一組代碼，請貼到這裡。"
+  ],
+  "Finish": "完成",
+  "[\"Code from \",[\"host\"]]": ["來自 ", ["host"], " 的代碼"],
+  "[\"Enter it at \",[\"host\"]]": ["在 ", ["host"], " 輸入"],
+  "[\"Finish at \",[\"host\"],\". This page updates when you are done.\"]": [
+    "請在 ",
+    ["host"],
+    " 完成。完成後此頁面會更新。"
+  ],
+  "[\"This opens \",[\"host\"],\" in a new tab. Paste your code there.\"]": [
+    "將在新分頁開啟 ",
+    ["host"],
+    "，請在那裡貼上你的代碼。"
+  ],
+  "Your code": "你的代碼",
+  "Copy your code": "複製你的代碼",
+  "This server cannot install it for you. Install it in a terminal here.": "此伺服器無法為你安裝。請在這裡的終端機中安裝。",
+  "Sign in from a terminal here. This page updates when you are done.": "請在這裡的終端機中登入。完成後此頁面會更新。",
+  "Start again": "重新開始",
+  "Open again": "再次開啟",
+  "First time? Turn on device code sign-in in ChatGPT security settings.": "第一次使用？請在 ChatGPT 安全設定中開啟裝置代碼登入。",
+  "Other ways to sign in": "其他登入方式",
+  "Use a terminal": "使用終端機",
+  "Projects · after your first agent is ready": "專案 · 第一個代理程式就緒後",
+  "You're set.": "一切就緒。",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" agent ready.\"],\"other\":[[\"count\"],\" agents ready.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個代理程式已就緒。"]
+      }
+    ]
+  ],
+  "Set up your agents.": "設定你的代理程式。",
+  "[\"Set up your agents on \",[\"computer\"],\".\"]": [
+    "在 ",
+    ["computer"],
+    " 上設定你的代理程式。"
+  ],
+  "Install, sign in, paste a code.": "安裝、登入、貼上代碼。",
+  "[[\"count\",\"plural\",{\"one\":[\"Import \",[\"count\"],\" project and its threads\"],\"other\":[\"Import \",[\"count\"],\" projects and their threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["匯入 ", ["count"], " 個專案及其對話"]
+      }
+    ]
+  ],
+  "Set up all": "全部設定",
+  "[[\"total\",\"plural\",{\"one\":[\"Closed \",[\"closed\"],\" of \",[\"total\"],\" pull request\"],\"other\":[\"Closed \",[\"closed\"],\" of \",[\"total\"],\" pull requests\"]}]]": [
+    [
+      "total",
+      "plural",
+      {
+        "other": ["已關閉 ", ["total"], " 個 pull request 中的 ", ["closed"], " 個"]
+      }
+    ]
+  ],
+  "[[\"results\"],\"+ results in \",[\"files\"],\" \",[\"fileCount\",\"plural\",{\"one\":\"file\",\"other\":\"files\"}]]": [
+    "在 ",
+    ["files"],
+    " 個檔案中找到 ",
+    ["results"],
+    "+ 個結果"
+  ],
+  "[[\"results\"],\" \",[\"resultCount\",\"plural\",{\"one\":\"result\",\"other\":\"results\"}],\" in \",[\"files\"],\" \",[\"fileCount\",\"plural\",{\"one\":\"file\",\"other\":\"files\"}]]": [
+    "在 ",
+    ["files"],
+    " 個檔案中找到 ",
+    ["results"],
+    " 個結果"
+  ],
+  "Sign in to Codex": "登入 Codex",
+  "Connect a ChatGPT account instead": "改為連結 ChatGPT 帳號",
+  "[\"Archived\",\" \",{\"i\":1,\"v\":\"v\"},\" · Created \",{\"i\":2,\"v\":\"v\"}]": [
+    "封存於 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " · 建立於 ",
+    {
+      "i": 2,
+      "v": "v"
+    }
+  ],
+  "This device host no longer exists.": "此裝置主機已不存在。",
+  "[[\"label\"],\" details\"]": [["label"], " 詳細資料"],
+  "Composer: Send and Go to Next Thread": "輸入區：傳送並前往下一個對話",
+  "Keep this machine's related threads together in the sidebar, with threads from other projects and machines. Its agents can read and change groups. Turn it on for each machine. While off, its threads keep their groups but nothing shows them.": "把這台電腦上相關的對話集中在側邊欄，連同其他專案和其他電腦的對話。這台電腦上的代理程式可以讀取和變更群組。每台電腦要各自開啟。關閉時對話仍保留群組，只是不會顯示。",
+  "Thread groups": "對話群組",
+  "beta group related threads sidebar machines": "測試版 群組 相關 對話 側邊欄 電腦",
+  "Agents reach HTTP MCP servers through T3 Code, which signs them in and keeps the sign-in out of the agent's config. Servers signed in elsewhere sign in again here. Open threads switch over when their agent restarts.": "代理程式透過 T3 Code 連到 HTTP MCP 伺服器，由 T3 Code 負責登入，登入資訊不會寫進代理程式的設定。在別處登入過的伺服器要在這裡重新登入。已開啟的對話會在代理程式重新啟動後切換過來。",
+  "MCP gateway": "MCP 閘道器",
+  "[\"Saved \",[\"server\"]]": ["已儲存 ", ["server"]],
+  "[\"Added \",[\"server\"]]": ["已新增 ", ["server"]],
+  "Add an MCP server": "新增 MCP 伺服器",
+  "[\"Edit \",[\"server\"]]": ["編輯 ", ["server"]],
+  "[\"Add \",[\"server\"],\" to T3 Code\"]": ["將 ", ["server"], " 新增到 T3 Code"],
+  "How T3 Code reaches it": "T3 Code 的連線方式",
+  "Client registration": "用戶端註冊",
+  "Saved. Type to replace it.": "已儲存。輸入新值即可取代。",
+  "Only if the client has one": "僅限用戶端有 secret 時",
+  "[\"T3 Code doesn't keep these settings: \",[\"settings\"],\".\"]": [
+    "T3 Code 不會保留這些設定：",
+    ["settings"],
+    "。"
+  ],
+  "Header name": "標頭名稱",
+  "Variable name": "變數名稱",
+  "[\"Value of header \",[\"name\"]]": ["標頭 ", ["name"], " 的值"],
+  "[\"Value of \",[\"name\"]]": [["name"], " 的值"],
+  "Remove header": "移除標頭",
+  "Remove variable": "移除變數",
+  "Every agent gets it from T3 Code. The agent's own config stays as it is.": "每個代理程式都從 T3 Code 取得這個伺服器，代理程式自己的設定維持不變。",
+  "Every agent in this environment gets it.": "此環境中的每個代理程式都會取得這個伺服器。",
+  "Arguments, one per line": "引數，每行一個",
+  "Environment variables": "環境變數",
+  "Add header": "新增標頭",
+  "[\"Write \",{\"t\":\"code\",\"i\":1,\"c\":\"${NAME}\"},\" to read a value from the environment's variables instead of saving it here.\"]": [
+    "寫入 ",
+    {
+      "t": "code",
+      "i": 1,
+      "c": "${NAME}"
+    },
+    " 即可從環境變數讀取值，而不是儲存在這裡。"
+  ],
+  "Use a client you registered with the server, for servers such as Google's that don't let T3 Code register one.": "有些伺服器（例如 Google 的）不讓 T3 Code 註冊用戶端，這時請使用你自己在該伺服器註冊的用戶端。",
+  "T3 Code registers a client itself when the server signs in with OAuth and allows it.": "伺服器以 OAuth 登入且允許時，T3 Code 會自行註冊用戶端。",
+  "Client ID": "用戶端 ID",
+  "Client secret": "用戶端 secret",
+  "Issuer, if not the server's own": "簽發者（不是伺服器本身時填寫）",
+  "Token endpoint, if not on the issuer's address": "Token 端點（不在簽發者的位址時填寫）",
+  "This MCP server no longer exists.": "此 MCP 伺服器已不存在。",
+  "Add server": "新增伺服器",
+  "T3 Code already has a server with this name.": "T3 Code 已有同名伺服器。",
+  "Use lowercase letters, digits, - and _, starting with a letter.": "請使用小寫字母、數字、- 和 _，並以字母開頭。",
+  "Enter the command that starts the server.": "請輸入啟動伺服器的指令。",
+  "Enter the server's URL.": "請輸入伺服器的 URL。",
+  "Enter an http:// or https:// URL.": "請輸入 http:// 或 https:// URL。",
+  "Enter the client ID you registered.": "請輸入你註冊的用戶端 ID。",
+  "Give it a name without spaces.": "請取一個不含空格的名稱。",
+  "This name is already used above.": "此名稱已在上方使用。",
+  "Enter a value, or remove it.": "請輸入值，或將它移除。",
+  "[[\"name\"],\" setup\"]": [["name"], " 設定"],
+  "[\"Update this environment to manage \",[\"name\"],\".\"]": [
+    "請更新此環境以管理 ",
+    ["name"],
+    "。"
+  ],
+  "[\"Checking \",[\"name\"],\".\"]": ["正在檢查 ", ["name"], "。"],
+  "[\"Extracting \",[\"name\"],\".\"]": ["正在解壓縮 ", ["name"], "。"],
+  "[\"The configured \",[\"name\"],\" binary is unavailable.\"]": [
+    "設定的 ",
+    ["name"],
+    " 執行檔無法使用。"
+  ],
+  "[\"The configured \",[\"name\"],\" binary has not been checked.\"]": [
+    "設定的 ",
+    ["name"],
+    " 執行檔尚未檢查。"
+  ],
+  "[\"Install and manage \",[\"name\"],\".\"]": ["安裝和管理 ", ["name"], "。"],
+  "[[\"name\"],\" download\"]": [["name"], " 下載"],
+  "[\"Reinstall \",[\"name\"]]": ["重新安裝 ", ["name"]],
+  "Connect to this environment to rename it.": "連線到此環境後才能重新命名它。",
+  "Update T3 Code on this environment to rename it.": "在此環境中更新 T3 Code 後才能重新命名它。",
+  "Machine name": "電腦名稱",
+  "Navigation entries": "導覽項目",
+  "Show all navigation entries": "顯示所有導覽項目",
+  "[\"Navigation entries: \",[\"enabled\"],\" of \",[\"total\"],\" on\"]": [
+    "導覽項：已啟用 ",
+    ["enabled"],
+    "/",
+    ["total"],
+    " 項"
+  ],
+  "Choose which links appear in the sidebar. Settings always stays visible. Saved on this device.": "選擇側邊欄要顯示哪些連結。「設定」一律顯示。只儲存在此裝置上。",
+  "This text generator no longer exists.": "這個文字產生器已不存在。",
+  "e.g. Rosewood": "例如 Rosewood",
+  "MCP servers": "MCP 伺服器",
+  "MCP servers apply to the whole environment. Select All projects to change them.": "MCP 伺服器套用到整個環境。選擇「所有專案」才能變更。",
+  "[\"Couldn't sign out of \",[\"server\"]]": ["無法登出：", ["server"]],
+  "[\"Signed out of \",[\"server\"]]": ["已登出：", ["server"]],
+  "[\"Couldn't remove \",[\"server\"]]": ["無法移除 ", ["server"]],
+  "[\"Removed \",[\"server\"]]": ["已移除 ", ["server"]],
+  "[\"Sign out of \",[\"server\"]]": ["登出：", ["server"]],
+  "[\"Check \",[\"server\"],\" again\"]": ["重新檢查 ", ["server"]],
+  "[\"More for \",[\"server\"]]": [["server"], " 的更多動作"],
+  "[\"Remove \",[\"server\"],\"?\"]": ["移除 ", ["server"], "？"],
+  "Found in your agents": "在你的代理程式中找到",
+  "Show servers from": "顯示來自以下來源的伺服器",
+  "Already in T3 Code.": "已在 T3 Code 中。",
+  "Uses SSE, which T3 Code doesn't support.": "使用 SSE，T3 Code 不支援。",
+  "Turned off in settings. T3 Code still holds its sign-in.": "已在設定中關閉。T3 Code 仍保留它的登入資訊。",
+  "Runs on this machine. T3 Code still holds its sign-in.": "在這台電腦上執行。T3 Code 仍保留它的登入資訊。",
+  "Plain HTTP": "未加密的 HTTP",
+  "Plain HTTP to another machine; T3 Code won't send it a sign-in. T3 Code still holds its sign-in.": "以未加密的 HTTP 連到其他電腦，T3 Code 不會傳送登入資訊給它。T3 Code 仍保留它的登入資訊。",
+  "Couldn't reach it to check for a sign-in.": "連不到它，無法檢查是否需要登入。",
+  "Uses headers": "使用標頭",
+  "Uses the headers set here. Every agent gets it.": "使用這裡設定的標頭。每個代理程式都會取得它。",
+  "No sign-in": "不需登入",
+  "Needs no sign-in. Every agent gets it.": "不需登入。每個代理程式都會取得它。",
+  "Runs on this machine; agents start it themselves.": "在這台電腦上執行，由代理程式自行啟動。",
+  "Plain HTTP to another machine; T3 Code won't send it a sign-in.": "以未加密的 HTTP 連到其他電腦，T3 Code 不會傳送登入資訊給它。",
+  "Turned off in settings.": "已在設定中關閉。",
+  "Checking your MCP servers…": "正在檢查你的 MCP 伺服器…",
+  "Couldn't check your MCP servers": "無法檢查你的 MCP 伺服器",
+  "No MCP servers": "沒有 MCP 伺服器",
+  "Add one here, or from the servers your agents use below.": "在這裡新增，或從下方代理程式使用的伺服器中新增。",
+  "No MCP servers configured on this environment.": "此環境尚未設定 MCP 伺服器。",
+  "Address or command": "位址或指令",
+  "The MCP gateway is off, so you can't sign in here.": "MCP 閘道器已關閉，因此無法在此登入。",
+  "The MCP gateway is off, so agents don't use these sign-ins.": "MCP 閘道器已關閉，因此代理程式不會使用這些登入資訊。",
+  "The MCP gateway is off. Turn it on in Labs to use sign-ins here.": "MCP 閘道器已關閉。到「實驗功能」開啟後才能在這裡使用登入資訊。",
+  "Open Labs": "開啟實驗功能",
+  "Needs sign-in": "需要登入",
+  "Other servers": "其他伺服器",
+  "Signing out…": "正在登出…",
+  "Agents stop getting it from T3 Code, and T3 Code signs out of it.": "代理程式不再從 T3 Code 取得它，T3 Code 也會登出。",
+  "Agents stop getting it from T3 Code.": "代理程式不再從 T3 Code 取得它。",
+  "Servers from your agents' own configs. Adding one copies it to T3 Code without changing their files.": "來自代理程式自己設定檔的伺服器。新增時會複製到 T3 Code，不會修改它們的檔案。",
+  "Reading your agents' configs…": "正在讀取代理程式的設定…",
+  "Couldn't read your agents' configs": "無法讀取代理程式的設定",
+  "No MCP servers found": "找不到 MCP 伺服器",
+  "None of Claude, Codex, Grok Build, Kiro, Antigravity or fx names one in its config.": "Claude、Codex、Grok Build、Kiro、Antigravity 和 fx 的設定裡都沒有 MCP 伺服器。",
+  "All agents": "所有代理程式",
+  "SSE transport": "SSE 傳輸",
+  "The speech engine is busy.": "語音引擎忙碌中。",
+  "No speech model is loaded.": "尚未載入語音模型。",
+  "Model memory status is unavailable.": "無法取得模型的記憶體狀態。",
+  "The model reloads the next time you transcribe.": "下次轉錄時會重新載入模型。",
+  "Model memory": "模型記憶體",
+  "Could not unload the model": "無法卸除模型",
+  "Unload now": "立即卸除",
+  "hide show sidebar tabs pull requests issues usage": "隱藏 顯示 側邊欄 分頁 pull request issue 用量",
+  "beta mcp server gateway sign in oauth token claude codex connector proxy": "測試版 mcp 伺服器 閘道器 gateway 登入 oauth token claude codex 連接器 proxy",
+  "tools mcp server add edit remove sign in sign out oauth gateway connector token revoke": "工具 tools mcp 伺服器 新增 編輯 移除 登入 登出 oauth 閘道器 gateway 連接器 token 撤銷",
+  "import mcp servers claude codex grok cursor kiro antigravity config": "匯入 mcp 伺服器 claude codex grok cursor kiro antigravity 設定",
+  "[[\"count\"],\" machines are low on memory\"]": [["count"], " 台電腦記憶體不足"],
+  "Low on memory": "記憶體不足",
+  "[[\"name\"],\" is low on memory\"]": [["name"], " 記憶體不足"],
+  "[\"Group actions for \",[\"name\"]]": ["群組「", ["name"], "」的動作"],
+  "Unpin group": "取消釘選群組",
+  "Pin group": "釘選群組",
+  "Reopen group": "重新開啟群組",
+  "Settle group": "將群組結案",
+  "Wake group": "喚醒群組",
+  "Snooze group": "延後群組",
+  "New thread in group": "在群組中新增對話",
+  "[\"In group \",[\"name\"]]": ["群組：", ["name"]],
+  "Recent searches": "最近搜尋",
+  "Clear search history": "清除搜尋紀錄",
+  "[\"Using \",[\"usage\"],\" while this machine is low on memory. Stopping it helps the rest.\"]": [
+    "這台電腦記憶體不足，這個代理程式正在使用 ",
+    ["usage"],
+    "。停止它可以讓其他代理程式好過一點。"
+  ],
+  "[\"Servers to\",\" \",{\"t\":\"span\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}}]": [
+    "伺服器更新至",
+    " ",
+    {
+      "t": "span",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    }
+  ],
+  "Reads its conversation history, and its sign-in to ask Google for your limits.": "讀取它的對話歷史，以及它的登入資訊，用來向 Google 查詢你的限額。",
+  "T3 Code cannot show limits for ChatGPT connections. View your usage in ChatGPT, or use a Codex CLI subscription login to see limits here.": "T3 Code 無法顯示 ChatGPT 連線的限額。請到 ChatGPT 檢視用量，或改用 Codex CLI 的訂閱登入，才能在這裡看到限額。",
+  "[\"API estimate excludes \",{\"i\":1,\"v\":\"v\"},\" unpriced records.\"]": [
+    "API 估算未計入 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 筆未定價紀錄。"
+  ],
+  "This link does not say which run this is from.": "這個連結沒有說明它來自哪一次執行。",
+  "Questions waiting on you": "等待你回答的問題",
+  "Filter runs": "篩選執行",
+  "Filter questions": "篩選問題",
+  "Order": "排序",
+  "Loading workflow runs": "正在載入工作流程執行",
+  "No run matches the filter.": "沒有符合篩選條件的執行。",
+  "No question matches the filter.": "沒有符合篩選條件的問題。",
+  "Questions": "問題",
+  "Closed elsewhere": "已在別處關閉",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" run\"],\"other\":[[\"count\"],\" runs\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個執行"]
+      }
+    ]
+  ],
+  "[[\"count\"],\" waiting on you\"]": [["count"], " 個等你處理"],
+  "[[\"count\"],\" waiting\"]": [["count"], " 個等待中"],
+  "[[\"count\"],\" answered\"]": [["count"], " 個已回答"],
+  "The picked run": "選取的執行",
+  "The picked question": "選取的問題",
+  "Back to the list": "返回清單",
+  "Reason (r). Goes with whichever answer you pick.": "理由 (r)。不論你選哪個答案都會一併送出。",
+  "The run": "執行",
+  "Open on the web": "在網頁中開啟",
+  "Linked item": "關聯項目",
+  "Nothing here waits on you.": "這裡沒有等你處理的事。",
+  "Queue clear.": "佇列已清空。",
+  "[[\"count\"],\" answered in this session. \"]": ["這個工作階段已回答 ", ["count"], " 個。 "],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" more waits outside this filter.\"],\"other\":[[\"count\"],\" more wait outside this filter.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["此篩選之外還有 ", ["count"], " 個在等待。"]
+      }
+    ]
+  ],
+  "Keyboard shortcuts": "鍵盤快速鍵",
+  "This question was closed somewhere else, so nothing here can answer it. Press J for the next one.": "這個問題已在別處關閉，這裡無法回答。按 J 前往下一個。",
+  "[\"Answered \",{\"i\":1,\"v\":\"v\"},\". The run goes on without you.\"]": [
+    "已回答 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "。執行將繼續進行。"
+  ],
+  "[\"Sending \",{\"i\":1,\"v\":\"v\"},\"…\"]": [
+    "正在傳送 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "…"
+  ],
+  "[\"Not answered: \",{\"i\":1,\"v\":\"v\"},\". Nothing changed; try again.\"]": [
+    "未回答：",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "。未做任何變更，請重試。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" needs a reason. Write it, then press\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 需要填寫理由。填寫後按"
+  ],
+  "[\"Answer \",{\"i\":1,\"v\":\"v\"},\"? Press\"]": [
+    "回答 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "？按"
+  ],
+  "You can read this question but not answer it here.": "你可以檢視此問題，但無法在這裡回答。",
+  "Pick with a number, then confirm with Enter, or click a choice.": "按數字選擇，再按 Enter 確認，或按一下選項。",
+  "Click a choice, or press Esc and pick with a number.": "按一下選項，或按 Esc 後用數字選擇。",
+  "Back to decision": "返回決策",
+  "Back to run": "返回執行",
+  "Back to question": "返回問題",
+  "What the run did": "這次執行做了什麼",
+  "back to the decision": "返回決策",
+  "back to the run": "返回執行",
+  "back to the list": "返回清單",
+  "scroll": "捲動",
+  "its controls": "它的控制項",
+  "move": "移動",
+  "move between controls": "在控制項之間移動",
+  "press": "按下",
+  "pick a choice": "選擇選項",
+  "confirm": "確認",
+  "cancel": "取消",
+  "open linked item": "開啟關聯項目",
+  "reason": "理由",
+  "open run": "開啟執行",
+  "read the run": "閱讀執行內容",
+  "filter": "篩選",
+  "Go to decision": "前往決策",
+  "may be stalled": "可能已停滯",
+  "How to show workflows": "工作流程顯示方式",
+  "All runs": "全部執行",
+  "This machine's key changed. Refresh and compare the code again.": "這台電腦的金鑰已變更。請重新整理並再次核對代碼。",
+  "[\"Relay rejected the machine request (\",[\"reason\"],\").\"]": [
+    "中繼拒絕了電腦的請求（",
+    ["reason"],
+    "）。"
+  ],
+  "This machine request no longer exists.": "這個電腦請求已不存在。",
+  "This machine request was already handled.": "這個電腦請求已處理過。",
+  "Too many machines are waiting for this address.": "等待這個位址的電腦太多。",
+  "Loading machine requests timed out.": "載入電腦請求逾時。",
+  "Adding the machine timed out.": "新增電腦逾時。",
+  "Rejecting the machine timed out.": "拒絕電腦逾時。",
+  "Could not load machine requests.": "無法載入電腦請求。",
+  "Could not load machine requests:": "無法載入電腦請求：",
+  "Could not add the machine.": "無法新增這台電腦。",
+  "Could not add the machine:": "無法新增這台電腦：",
+  "Could not reject the machine.": "無法拒絕這台電腦。",
+  "Could not reject the machine:": "無法拒絕這台電腦：",
+  "Sign in to T3 Connect before adding or rejecting a machine.": "新增或拒絕電腦前，請先登入 T3 Connect。",
+  "Could not add machine": "無法新增電腦",
+  "Could not reject machine": "無法拒絕電腦",
+  "Machines waiting to join": "等待加入的電腦",
+  "[\"Reported: \",{\"i\":1,\"v\":\"v\"},\" \",{\"i\":2,\"v\":\"v\"},\", T3 Code\",\" \",{\"i\":3,\"v\":\"v\"}]": [
+    "回報：",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    "，T3 Code ",
+    {
+      "i": 3,
+      "v": "v"
+    }
+  ],
+  "[\"Seen from \",{\"i\":1,\"v\":\"v\"}]": [
+    "來源：",
+    {
+      "i": 1,
+      "v": "v"
+    }
+  ],
+  "[\"Requested \",{\"i\":1,\"v\":\"v\"}]": [
+    "請求於 ",
+    {
+      "i": 1,
+      "v": "v"
+    }
+  ],
+  "Reject": "拒絕",
+  "Add machine": "新增電腦",
+  "This request's key does not match. Reject it.": "這個請求的金鑰不符，請拒絕它。",
+  "Add it only if the machine shows this code.": "只有在那台電腦顯示這組代碼時才新增。",
+  "Waiting for the machine to connect": "正在等待電腦連線",
+  "[\"Could not list pinned targets: \",[\"cause\"]]": ["無法列出已釘選的目標：", ["cause"]],
+  "[\"Could not set connection pinned: \",[\"cause\"]]": ["無法設定連線釘選狀態：", ["cause"]],
+  "Could not pin environment": "無法釘選環境",
+  "Could not unpin environment": "無法取消釘選環境",
+  "Failed to pin the environment.": "釘選環境失敗。",
+  "Failed to unpin the environment.": "取消釘選環境失敗。",
+  "Other environments": "其他環境",
+  "[\"Unpin \",[\"label\"]]": ["取消釘選 ", ["label"]],
+  "[\"Pin \",[\"label\"]]": ["釘選 ", ["label"]],
+  "[\"This device's session on \",[\"host\"],\" expired\"]": [
+    "此裝置在 ",
+    ["host"],
+    " 的工作階段已過期"
+  ],
+  "[\"This device's access to \",[\"host\"],\" was revoked\"]": [
+    "此裝置對 ",
+    ["host"],
+    " 的存取權已被撤銷"
+  ],
+  "[\"T3 Code on \",[\"host\"],\" did not receive this device's sign-in\"]": [
+    ["host"],
+    " 上的 T3 Code 未收到此裝置的登入資訊"
+  ],
+  "T3 Connect rejected this device's sign-in proof": "T3 Connect 拒絕了此裝置的登入證明",
+  "[\"T3 Code on \",[\"host\"],\" rejected this device's sign-in proof\"]": [
+    ["host"],
+    " 上的 T3 Code 拒絕了此裝置的登入證明"
+  ],
+  "[\"This device does not have permission to access \",[\"host\"]]": [
+    "此裝置沒有存取 ",
+    ["host"],
+    " 的權限"
+  ],
+  "[\"This device's session on \",[\"host\"],\" expired. Retry, or sign out of T3 Connect and sign in again.\"]": [
+    "此裝置在 ",
+    ["host"],
+    " 的工作階段已過期。請重試，或登出 T3 Connect 後重新登入。"
+  ],
+  "[\"This device's session on \",[\"host\"],\" expired. Pair it again with a new pairing link from \",[\"host\"],\".\"]": [
+    "此裝置在 ",
+    ["host"],
+    " 的工作階段已過期。請用 ",
+    ["host"],
+    " 的新配對連結重新配對。"
+  ],
+  "[\"This device's access to \",[\"host\"],\" was revoked. Retry, or approve this device again on \",[\"host\"],\".\"]": [
+    "此裝置對 ",
+    ["host"],
+    " 的存取權已被撤銷。請重試，或在 ",
+    ["host"],
+    " 重新核准此裝置。"
+  ],
+  "[\"This device's access to \",[\"host\"],\" was revoked. Pair it again with a new pairing link from \",[\"host\"],\".\"]": [
+    "此裝置對 ",
+    ["host"],
+    " 的存取權已被撤銷。請用 ",
+    ["host"],
+    " 的新配對連結重新配對。"
+  ],
+  "[\"Check whether a reverse proxy in front of \",[\"host\"],\" is stripping the Authorization header, or pair this device again with a new pairing link from \",[\"host\"],\".\"]": [
+    "請檢查 ",
+    ["host"],
+    " 前面的反向 proxy 是否拿掉了 Authorization 標頭，或用 ",
+    ["host"],
+    " 的新配對連結重新配對此裝置。"
+  ],
+  "Retry. If it keeps failing, sign out of T3 Connect and sign in again.": "請重試。如果仍然失敗，請退出 T3 Connect 後重新登入。",
+  "[\"Retry. If it keeps failing, check any proxy between this device and \",[\"host\"],\", or pair this device again.\"]": [
+    "請重試。如果一直失敗，請檢查此裝置與 ",
+    ["host"],
+    " 之間的 proxy，或重新配對此裝置。"
+  ],
+  "[\"This device's sign-in to \",[\"host\"],\" does not grant the required access. Retry, or sign out of T3 Connect and sign in again.\"]": [
+    "此裝置在 ",
+    ["host"],
+    " 上的登入未授予所需的存取權限。請重試，或退出 T3 Connect 後重新登入。"
+  ],
+  "[\"This device's sign-in to \",[\"host\"],\" does not grant the required access. Pair it again with a pairing link from \",[\"host\"],\" that grants the needed permissions.\"]": [
+    "此裝置在 ",
+    ["host"],
+    " 的登入沒有所需的存取權限。請用 ",
+    ["host"],
+    " 提供、含所需權限的配對連結重新配對。"
+  ],
+  "[\"T3 Code on \",[\"host\"],\" did not accept this device's sign-in. Retry, or sign out of T3 Connect and sign in again.\"]": [
+    ["host"],
+    " 上的 T3 Code 未接受此裝置的登入。請重試，或退出 T3 Connect 後重新登入。"
+  ],
+  "The environment did not receive credentials for this request.": "環境未收到此請求的憑證。",
+  "The environment session has expired.": "環境工作階段已過期。",
+  "The environment session was revoked.": "環境工作階段已被撤銷。",
+  "This environment session has expired. Refresh the page or pair this device again.": "此環境工作階段已過期。請重新整理頁面，或重新配對此裝置。",
+  "This environment session was revoked. Pair this device again to restore access.": "此環境工作階段已被撤銷。請重新配對此裝置以重新取得存取權。",
+  "[\"Could not load \",[\"term\",\"select\",{\"cr\":\"change request\",\"mr\":\"merge request\",\"other\":\"pull request\"}],\" activity\"]": [
+    "無法載入",
+    [
+      "term",
+      "select",
+      {
+        "cr": "變更要求",
+        "mr": " merge request ",
+        "other": " pull request "
+      }
+    ],
+    "活動"
+  ],
+  "[\"Almost out of disk space · \",[\"free\"],\" free\"]": ["磁碟空間即將用盡 · 剩餘 ", ["free"]],
+  "Agents fail once the disk is full. Free space or remove unused worktrees.": "磁碟滿了代理程式就會失敗。請釋出空間或移除不用的 worktree。",
+  "[\"Running low on disk space · \",[\"free\"],\" free\"]": ["磁碟空間不足 · 剩餘 ", ["free"]],
+  "[[\"percent\"],\"% used · 1 disk · \",[\"name\"]]": [
+    "已用 ",
+    ["percent"],
+    "% · 1 個磁碟 · ",
+    ["name"]
+  ],
+  "[[\"free\"],\" free across \",[\"count\",\"plural\",{\"one\":[[\"count\"],\" disk\"],\"other\":[[\"count\"],\" disks\"]}]]": [
+    ["count"],
+    " 個磁碟共剩餘 ",
+    ["free"]
+  ],
+  "[[\"used\"],\" / \",[\"total\"],\" used (\",[\"percent\"],\"%)\"]": [
+    "已用 ",
+    ["used"],
+    " / ",
+    ["total"],
+    " (",
+    ["percent"],
+    "%)"
+  ],
+  "[[\"free\"],\" free of \",[\"total\"]]": ["剩餘 ", ["free"], "（共 ", ["total"], "）"],
+  "[[\"percent\"],\"% used\"]": ["已用 ", ["percent"], "%"],
+  "[[\"used\"],\" of \",[\"total\"],\" used, \",[\"free\"],\" free\"]": [
+    "已用 ",
+    ["used"],
+    " / ",
+    ["total"],
+    "，剩餘 ",
+    ["free"]
+  ],
+  "Running low on disk space": "磁碟空間不足",
+  "Could not read this response.": "無法朗讀這則回覆。",
+  "Could not resume speech.": "無法繼續朗讀。",
+  "Selection actions": "選取範圍動作",
+  "Read from here": "從這裡朗讀",
+  "Could not read aloud": "無法朗讀",
+  "Resume reading": "繼續朗讀",
+  "Pause reading": "暫停朗讀",
+  "Preparing to read": "正在準備朗讀",
+  "Reading aloud": "正在朗讀",
+  "Jump to current": "跳到目前位置",
+  "Read-aloud speed": "朗讀語速",
+  "Stop reading": "停止朗讀",
+  "Cancel speech generation": "取消產生語音",
+  "Couldn’t start signing in with OpenRouter. Try again.": "無法開始使用 OpenRouter 登入。請重試。",
+  "OpenRouter didn’t accept this sign-in. Sign in again.": "OpenRouter 未接受此次登入。請重新登入。",
+  "Couldn’t reach OpenRouter. Try again.": "無法連線到 OpenRouter。請重試。",
+  "This OpenRouter sign-in expired. Sign in again.": "此次 OpenRouter 登入已過期。請重新登入。",
+  "OpenRouter didn’t accept this code. Sign in again.": "OpenRouter 不接受這組代碼。請重新登入。",
+  "Code from OpenRouter": "OpenRouter 的代碼",
+  "Sign in again": "重新登入",
+  "Sign in with OpenRouter": "使用 OpenRouter 登入",
+  "Finish signing in on OpenRouter, then come back here.": "在 OpenRouter 上完成登入，然後回到這裡。",
+  "or paste an API key": "或貼上 API 金鑰",
+  "[\"Read replies aloud with \",[\"name\"],\"?\"]": ["使用 ", ["name"], " 朗讀回覆？"],
+  "Updating the key keeps read aloud on.": "更新金鑰後朗讀會維持開啟。",
+  "[\"Everyone using \",{\"i\":1,\"v\":\"v\"},\" for dictation or read aloud on\",\" \",{\"t\":\"strong\",\"i\":2,\"c\":{\"i\":3,\"v\":\"v\"}},\" \",\"will lose access.\"]": [
+    "在 ",
+    {
+      "c": {
+        "i": 3,
+        "v": "v"
+      },
+      "i": 2,
+      "t": "strong"
+    },
+    " 上使用 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 進行聽寫或朗讀的所有人都將失去存取權限。"
+  ],
+  "[\"Replies you play are sent to \",{\"i\":1,\"v\":\"v\"},\" through\",\" \",{\"t\":\"strong\",\"i\":2,\"c\":{\"i\":3,\"v\":\"v\"}},\", which bills its API key. The key is shared with dictation.\"]": [
+    "你播放的回覆會透過 ",
+    {
+      "c": {
+        "i": 3,
+        "v": "v"
+      },
+      "i": 2,
+      "t": "strong"
+    },
+    " 傳送到 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "，費用計入其 API 金鑰。該金鑰與聽寫共用。"
+  ],
+  "[\"Connect to \",{\"i\":1,\"v\":\"v\"},\" to continue.\"]": [
+    "連線到 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 以繼續。"
+  ],
+  "Could not download the model. Check the environment’s connection and disk space.": "無法下載模型。請檢查環境的連線和磁碟空間。",
+  "Could not change the model. Try again.": "無法變更模型，請重試。",
+  "Word timing": "逐字對時",
+  "Follows each spoken word exactly and starts reading right at the word you pick. Without it, the highlight is estimated. The model is for non-commercial use only.": "精準跟著每個念出的字，從你選的字直接開始朗讀。沒有它的話，醒目標示的位置是估算的。這個模型僅限非商業用途。",
+  "Cancel word timing download": "取消下載逐字對時模型",
+  "Delete the word timing model": "刪除逐字對時模型",
+  "[\"Download \",[\"size\"]]": ["下載（", ["size"], "）"],
+  "No speech model file was found at that path.": "在該路徑下未找到語音模型檔案。",
+  "Downloaded once to the selected environment, which reads replies without the text leaving it.": "只要下載一次到選取的環境，朗讀回覆時文字不會離開那個環境。",
+  "Search speech models": "搜尋語音模型",
+  "Read-aloud models": "朗讀模型",
+  "Could not load speech models. Check the selected environment and provider configuration.": "無法載入語音模型。請檢查所選環境和供應商設定。",
+  "Speech provider": "語音供應商",
+  "[[\"environment\"],\" has no \",[\"company\"],\" API key. Add one with the key button.\"]": [
+    ["environment"],
+    " 沒有 ",
+    ["company"],
+    " API 金鑰。請使用金鑰按鈕新增。"
+  ],
+  "[\"This environment has no \",[\"company\"],\" API key. Add one with the key button.\"]": [
+    "此環境沒有 ",
+    ["company"],
+    " API 金鑰。請使用金鑰按鈕新增。"
+  ],
+  "Read completed replies with the play button beside Copy. Hosted providers receive the response text through the selected environment; a local model runs on it.": "使用「複製」旁邊的播放按鈕朗讀已完成的回覆。託管供應商會透過所選環境接收回覆文字；本機模型在該環境上執行。",
+  "Read-aloud provider": "朗讀供應商",
+  "System voices": "系統語音",
+  "Manage read-aloud key": "管理朗讀金鑰",
+  "[\"The \",[\"company\"],\" model that reads replies aloud.\"]": [
+    "朗讀回覆所用的 ",
+    ["company"],
+    " 模型。"
+  ],
+  "Read-aloud model": "朗讀模型",
+  "An empty value uses the provider’s default voice.": "留空則使用供應商的預設聲音。",
+  "Read-aloud voice": "朗讀聲音",
+  "Search voices": "搜尋聲音",
+  "Default voice": "預設聲音",
+  "Playback speed.": "播放速度。",
+  "Skip code blocks": "跳過程式碼區塊",
+  "Read the prose and inline identifiers without narrating fenced code blocks.": "朗讀正文和行內識別碼，略過程式碼區塊。",
+  "Skip code blocks when reading": "朗讀時跳過程式碼區塊",
+  "Play a short sample using the selected speech provider.": "用選取的語音供應商播放一段簡短範例。",
+  "This is T3 Code. Your agent’s response is ready to read aloud.": "這裡是 T3 Code。你的代理程式回覆可以朗讀了。",
+  "Stop preview": "停止試聽",
+  "Play preview": "播放試聽",
+  "[{\"i\":1,\"v\":\"v\"},\" \",{\"t\":\"span\",\"i\":2,\"c\":[\"via\",\" \",{\"i\":3,\"v\":\"v\"}]}]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    {
+      "c": [
+        "（經由 ",
+        {
+          "i": 3,
+          "v": "v"
+        },
+        "）"
+      ],
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "On this device": "在此裝置上",
+  "No speech model matches.": "沒有符合的語音模型。",
+  "No voice matches.": "沒有符合的聲音。",
+  "The OpenRouter model that transcribes your dictation.": "用來轉錄你聽寫內容的 OpenRouter 模型。",
+  "tts text to speech speak read aloud Grok OpenRouter ElevenLabs voice playback": "tts 文字轉語音 朗讀 語音 播放 Grok OpenRouter ElevenLabs",
+  "[\"Watching pull requests \",[\"references\"]]": ["正在監看 pull request ", ["references"]],
+  "Relay is limiting agent activity updates from this environment.": "中繼正在限制來自此環境的代理程式活動更新。",
+  "Only an address T3 Connect found can be paired directly.": "只有 T3 Connect 找到的位址才能直接配對。",
+  "Connect to this environment before pairing directly.": "請先連線到此環境，再進行直接配對。",
+  "Update T3 Code on this environment to pair directly.": "請在此環境中更新 T3 Code 以直接配對。",
+  "[\"The environment could not issue a pairing code: \",[\"cause\"]]": [
+    "環境無法產生配對碼：",
+    ["cause"]
+  ],
+  "This environment is no longer saved.": "這個環境已不再儲存。",
+  "This device could not sign the pairing request.": "此裝置無法簽署配對請求。",
+  "Pair this address so it keeps working without T3 Connect. The host lists this device under Sharing & access.": "配對這個位址，沒有 T3 Connect 也能繼續使用。主機會在「共用與存取」中列出此裝置。",
+  "Pair directly": "直接配對",
+  "Connect to this environment through T3 Connect before pairing directly.": "請先透過 T3 Connect 連線到此環境，再進行直接配對。",
+  "You signed out of T3 Connect while pairing.": "你在配對時登出了 T3 Connect。",
+  "paired directly": "已直接配對",
+  "Removed when you sign out of T3 Connect or switch accounts.": "登出 T3 Connect 或切換帳號時會移除。",
+  "Could not pair directly": "無法直接配對",
+  "This route changed or was removed while pairing.": "配對期間，這個路徑已變更或被移除。",
+  "Pairing…": "正在配對…",
+  "This thread is in its own window": "此對話已在獨立視窗中開啟",
+  "Bring back here": "移回此處",
+  "Show window": "顯示視窗",
+  "Return to main window": "返回主視窗",
+  "Pop out into window": "彈出到獨立視窗",
+  "Right-click a thread to open it in its own window.": "在對話上按右鍵，即可在獨立視窗中開啟。",
+  "Thread pop-out windows": "獨立對話視窗",
+  "beta popout pop out detach floating standalone thread window": "測試版 popout 彈出 獨立 浮動 視窗 對話",
+  "Show subagents": "顯示子代理程式",
+  "This thread has no subagents yet.": "此對話還沒有子代理程式。",
+  "No subagents in this thread yet.": "此對話中還沒有子代理程式。",
+  "Subagents": "子代理程式",
+  "Watch and open subagents running for this thread.": "檢視並開啟此對話正在執行的子代理程式。",
+  "Back to subagents": "返回子代理程式清單",
+  "Open subagents in panel": "在面板中開啟子代理程式",
+  "Needs input": "需要輸入",
+  "Could not load subagents": "無法載入子代理程式",
+  "No subagents yet": "還沒有子代理程式",
+  "Open subagents, pull requests, and changes panels proactively": "主動開啟子代理程式、pull request 和變更面板",
+  "Open active subagents and linked pull requests first. Otherwise, open Changes for edits to at least 3 files or 50 lines.": "優先開啟執行中的子代理程式和關聯的 pull request；否則在至少 3 個檔案或 50 行有變更時開啟「變更」面板。",
+  "proactive automatically open subagents agents diff pull request pr right panel agent completion": "主動 自動開啟 子代理程式 代理程式 差異 pull request pr 右側面板 完成",
+  "Show usage consumed": "顯示已用比例",
+  "Fill usage limit bars from 0% to 100% used instead of draining the remaining allowance.": "用量限制條從已用 0% 填到 100%，而不是隨剩餘額度減少。",
+  "usage limits bars direction used remaining quota percent": "用量 限制 進度條 方向 已用 剩餘 額度 百分比",
+  "used": "已用",
+  "[[\"label\"],\": \",[\"used\"],\"% used, \",[\"resetsIn\"]]": [
+    ["label"],
+    "：已用 ",
+    ["used"],
+    "%，",
+    ["resetsIn"]
+  ],
+  "[[\"label\"],\": \",[\"used\"],\"% used\"]": [["label"], "：已用 ", ["used"], "%"],
+  "[[\"label\"],\": \",[\"used\"],\"% used, \",[\"timeLeft\"],\"% of the window left, \",[\"resetsIn\"]]": [
+    ["label"],
+    "：已用 ",
+    ["used"],
+    "%，視窗剩餘 ",
+    ["timeLeft"],
+    "%，",
+    ["resetsIn"]
+  ],
+  "[[\"label\"],\": \",[\"used\"],\"% used, \",[\"timeLeft\"],\"% of the window left\"]": [
+    ["label"],
+    "：已用 ",
+    ["used"],
+    "%，視窗剩餘 ",
+    ["timeLeft"],
+    "%"
+  ],
+  "[[\"used\"],\"% used · \",[\"timeLeft\"],\"% of the window left\"]": [
+    "已用 ",
+    ["used"],
+    "% · 視窗剩餘 ",
+    ["timeLeft"],
+    "%"
+  ],
+  "[[\"name\"],\": \",[\"used\"],\"% used\"]": [["name"], "：已用 ", ["used"], "%"],
+  "[[\"label\"],\": \",[\"used\"],\"% used across \",[\"accounts\"],\" accounts\"]": [
+    ["label"],
+    "：",
+    ["accounts"],
+    " 個帳號共已用 ",
+    ["used"],
+    "%"
+  ],
+  "Reset usage limit bar direction to default": "將用量限制進度條方向重設為預設值",
+  "Used": "已用",
+  "[[\"elapsed\"],\"% used by now\"]": ["此時應已用 ", ["elapsed"], "%"],
+  "Select a workflow run": "選擇工作流程執行",
+  "Choose a workflow run from the sidebar to inspect it.": "從側邊欄選擇一個工作流程執行以檢視詳細資料。",
+  "Files changed": "已變更的檔案",
+  "[\"#\",[\"number\"],\" changes\"]": ["#", ["number"], " 的變更"],
+  "[\"Stop \",[\"position\"]]": ["第 ", ["position"], " 站"],
+  "Git": "Git",
+  "This server does not support image uploads.": "此伺服器不支援上傳圖片。",
+  "Some images could not be read.": "部分圖片無法讀取。",
+  "The request failed. Try again.": "請求失敗。請重試。",
+  "Choose a project first.": "請先選擇一個專案。",
+  "This project is not loaded yet.": "此專案尚未載入。",
+  "No model is available on this environment.": "此環境上沒有可用的模型。",
+  "The thread could not be started.": "無法啟動對話。",
+  "The pull request could not be checked out.": "無法 checkout 這個 pull request。",
+  "Choosing files for a page is not available in this app yet.": "這個 App 還不支援為頁面選擇檔案。",
+  "[[\"device\"],\" connected through \",[\"product\"],\". If this was not you, remove it in Settings → Access in T3 Code on each computer.\"]": [
+    ["device"],
+    " 已透過 ",
+    ["product"],
+    " 連線。如果不是你本人，請在每台電腦的 T3 Code 中到「設定 → 存取權限」將其移除。"
+  ],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" device\"],\"other\":[[\"count\"],\" devices\"]}],\" connected through \",[\"product\"],\". If this was not you, remove them in Settings → Access in T3 Code on each computer.\"]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 台裝置"]
+      }
+    ],
+    "已透過 ",
+    ["product"],
+    " 連線。如果不是你本人，請在每台電腦的 T3 Code 中到「設定 → 存取權限」將其移除。"
+  ],
+  "Preview not available here": "此處無法預覽",
+  "Open it in Safari or share it to another app.": "請在 Safari 中開啟，或分享到其他 App。",
+  "Couldn't show this file": "無法顯示此檔案",
+  "Preview limited to the first 1 MB of this file.": "僅預覽此檔案的前 1 MB。",
+  "[\"Saved to \",[\"folder\"]]": ["已儲存到 ", ["folder"]],
+  "This file contains binary data and cannot be shown as text.": "此檔案包含二進位資料，無法以文字顯示。",
+  "Couldn't load files": "無法載入檔案",
+  "This folder is empty": "這個資料夾是空的",
+  "No matching files": "沒有符合的檔案",
+  "This folder has more entries than can be listed.": "這個資料夾的項目太多，無法全部列出。",
+  "Showing the first matches. Refine the search to narrow them.": "只顯示前幾個符合項目。請調整搜尋條件以縮小範圍。",
+  "Reactions": "表情回應",
+  "No threads in this environment": "此環境中沒有對話",
+  "The task is being sent.": "正在傳送工作。",
+  "Sends when its environment reconnects.": "將在其環境重新連線後傳送。",
+  "[\"Sends when \",[\"environment\"],\" reconnects.\"]": [
+    "將在 ",
+    ["environment"],
+    " 重新連線後傳送。"
+  ],
+  "Snooze for how many minutes?": "延後多少分鐘？",
+  "Snooze for how many hours?": "延後多少小時？",
+  "Snooze for how many days?": "延後多少天？",
+  "[[\"count\"],\"w\"]": [["count"], " 週"],
+  "[\"Closed \",[\"time\"],\" ago\"]": [["time"], "前關閉"],
+  "[\"Opened \",[\"time\"],\" ago\"]": [["time"], "前開啟"],
+  "Issue details": "Issue 詳細資料",
+  "Toggle sidebar": "切換側邊欄",
+  "Copy Image URLs": "複製圖片 URL",
+  "This connection cannot switch branches.": "此連線無法切換分支。",
+  "Couldn't load branches": "無法載入分支",
+  "Switching…": "正在切換…",
+  "[\"Next reconnect at \",[\"time\"]]": ["下次重新連線時間：", ["time"]],
+  "Still reading the project's branches.": "仍在讀取專案的分支。",
+  "[\"on \",[\"label\"]]": ["在 ", ["label"], " 上"],
+  "Connect an environment in Settings to start a thread.": "請在設定中連線一個環境以開始對話。",
+  "Choose a project to start a new thread.": "選擇專案以開始新對話。",
+  "[[\"environment\"],\" has no projects yet.\"]": [["environment"], " 還沒有專案。"],
+  "Looking up…": "正在查詢…",
+  "Starting clone…": "正在開始複製…",
+  "Work on this in a thread": "在對話中處理這個項目",
+  "Loading linked threads…": "正在載入連結的對話…",
+  "The branch changed": "分支已變更",
+  "Reload the changes before adding line comments.": "新增逐行留言前，請重新載入變更。",
+  "Jump to file": "前往檔案",
+  "Couldn't load changes": "無法載入變更",
+  "No text changes": "沒有文字變更",
+  "Branch changed · Reload to comment": "分支已變更 · 重新載入後留言",
+  "Tap a line to move the draft": "點一下某一行以移動草稿",
+  "You can't reply to this discussion.": "你無法回覆此討論。",
+  "Loading discussion": "正在載入討論",
+  "[\"Renamed from \",[\"path\"]]": ["重新命名自 ", ["path"]],
+  "test files hidden": "已隱藏測試檔案",
+  "Loading labels": "正在載入標籤",
+  "[\"Updated \",[\"time\"],\" ago\"]": [["time"], "前更新"],
+  "[[\"position\"],\" of \",[\"total\"],\" · saved\"]": [
+    "第 ",
+    ["position"],
+    "/",
+    ["total"],
+    " 個 · 已儲存"
+  ],
+  "[\"Base: \",[\"base\"],\". Open a layer to review it or merge the stack through that layer.\"]": [
+    "基準：",
+    ["base"],
+    "。開啟某一層來審查，或透過那一層合併整個堆疊。"
+  ],
+  "Tap someone to request a review. Tap a requested reviewer to remove the request. Changes are sent when you close this screen.": "點一下某人以要求審查。點一下已要求的審查者可取消要求。變更會在你關閉這個畫面時送出。",
+  "Loading reviewers": "正在載入審查者",
+  "Loading activity…": "正在載入活動…",
+  "[\"Search, or \",[\"example\"]]": ["搜尋，或 ", ["example"]],
+  "[[\"title\"],\" · Archived\"]": [["title"], " · 已封存"],
+  "[[\"title\"],\" · Settled\"]": [["title"], " · 已結案"],
+  "Couldn't load the stack.": "無法載入堆疊。",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" more line\"],\"other\":[[\"count\"],\" more lines\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["還有 ", ["count"], " 行"]
+      }
+    ]
+  ],
+  "Loading the thread's folder": "正在載入對話的資料夾",
+  "No uncommitted changes": "沒有未提交的變更",
+  "Expand": "展開",
+  "[[\"product\"],\" for Android, built on NitroUI. It shares \",[\"package\"],\" with the other clients.\"]": [
+    "以 NitroUI 打造的 Android 版 ",
+    ["product"],
+    "，與其他用戶端共用 ",
+    ["package"],
+    "。"
+  ],
+  "[[\"product\"],\" for iOS, built on NitroUI. It shares \",[\"package\"],\" with the other clients.\"]": [
+    "以 NitroUI 打造的 iOS 版 ",
+    ["product"],
+    "，與其他用戶端共用 ",
+    ["package"],
+    "。"
+  ],
+  "JavaScript engine": "JavaScript 引擎",
+  "Cleared.": "已清除。",
+  "Could not clear the cache.": "無法清除快取。",
+  "This device caches each environment's thread list, opened threads and server config in the app cache directory so threads paint before they load. Clearing it keeps your environments, sign-ins and settings; the cache refills as you use the app. Android may also clear it when storage runs low.": "此裝置會把每個環境的對話清單、開過的對話和伺服器設定快取在 App 的快取資料夾，讓對話在載入完成前就能顯示。清除快取會保留你的環境、登入資訊和設定；快取會在你使用 App 時重新累積。儲存空間不足時，Android 也可能自行清除。",
+  "[\"This device caches each environment's thread list, opened threads and server config under \",[\"path\"],\" so threads paint before they load. Clearing it keeps your environments, sign-ins and settings; the cache refills as you use the app. iOS may also clear it when storage runs low.\"]": [
+    "此裝置會把每個環境的對話清單、開過的對話和伺服器設定快取在 ",
+    ["path"],
+    "，讓對話在載入完成前就能顯示。清除快取會保留你的環境、登入資訊和設定；快取會在你使用 App 時重新累積。儲存空間不足時，iOS 也可能自行清除。"
+  ],
+  "Cached environments": "已快取的環境",
+  "No environments are cached.": "沒有已快取的環境。",
+  "[\"Clear \",[\"environment\"]]": ["清除 ", ["environment"]],
+  "[\"Tap again to clear \",[\"environment\"],\"'s cache\"]": [
+    "再點一下以清除 ",
+    ["environment"],
+    " 的快取"
+  ],
+  "Clear all cached data": "清除所有快取資料",
+  "Tap again to clear every environment's cache": "再點一下以清除所有環境的快取",
+  "This app's direct dependencies, bundled native libraries, and fonts. Select any package to read its license notice.": "這個 App 的直接相依套件、內含的原生程式庫和字型。選擇任一套件即可閱讀它的授權聲明。",
+  "Couldn't load the legal documents": "無法載入法律文件",
+  "[\"When the app connects to a computer through \",[\"product\"],\", it records how long each step took, any error type, an ID for this app session, and the app version. Traces never include your threads, prompts, or code.\"]": [
+    "App 透過 ",
+    ["product"],
+    " 連到電腦時，會記錄每個步驟花了多久、錯誤類型、這次 App 工作階段的 ID 和 App 版本。追蹤紀錄不會包含你的對話、提示或程式碼。"
+  ],
+  "Paste or share the report into a GitHub issue. It contains the app version, the JavaScript error message, and the component stack. Error messages can quote values from the app, so read it over before sharing.": "把報告貼上或分享到 GitHub Issue。報告包含 App 版本、JavaScript 錯誤訊息和元件堆疊。錯誤訊息可能引用 App 裡的值，分享前請先看過一遍。",
+  "Share crash report": "分享當機報告",
+  "Preparing report…": "正在準備報告…",
+  "Clear crash log": "清除當機紀錄",
+  "Tap again to clear startup crashes": "再點一下以清除啟動時的當機紀錄",
+  "Frame hitches": "掉格",
+  "Records every frame that misses the display's refresh, with the list rows built during it. Keeps the screen at 120 Hz while on, so turn it off when done.": "記錄每一個趕不上螢幕更新的畫格，以及那段期間建立的清單列。開啟時螢幕會維持 120 Hz，用完請關閉。",
+  "Record frame hitches": "記錄掉格",
+  "Refresh report": "重新整理報告",
+  "Copy report": "複製報告",
+  "Report": "報告",
+  "Text preview": "文字預覽",
+  "Chat messages, headings, and prose scale with this size and typeface.": "聊天訊息、標題和正文會依這個大小和字體縮放。",
+  "Could not connect": "無法連線",
+  "Tried in this order. Add a route by pairing this environment again with a link from another network.": "已依此順序嘗試。用來自其他網路的連結重新配對這個環境，即可新增路徑。",
+  "The desktop app on this machine closes and relaunches to update.": "這台電腦上的桌面 App 會關閉並重新啟動以完成更新。",
+  "Tap again to update and restart. Running threads may be interrupted.": "再點一下以更新並重新啟動。正在執行的對話可能會中斷。",
+  "Tap + to add one.": "點一下 + 新增一個。",
+  "Connect an environment to try its betas.": "連線一個環境以試用它的測試版功能。",
+  "The bottom bar shows the first three enabled sections alongside Settings. Remaining sections appear at the top of Settings. Hidden sections appear only here. Settings always stays last. Saved on this device.": "底部列會在「設定」旁顯示前三個啟用的區段，其餘區段顯示在「設定」頂端。隱藏的區段只會出現在這裡。「設定」一律排在最後。只儲存在此裝置上。",
+  "[\"Notifications require \",[\"product\"],\" so the relay can deliver them to this device.\"]": [
+    "通知需要 ",
+    ["product"],
+    "，中繼才能把通知送到此裝置。"
+  ],
+  "Could not turn off agent activity updates.": "無法關閉代理程式活動更新。",
+  "Show running agents and pending approvals in an ongoing notification": "在常駐通知中顯示執行中的代理程式和待審核項目",
+  "Show running agents and pending approvals on the Lock Screen and Dynamic Island": "在鎖定畫面和動態島顯示執行中的代理程式和待審核項目",
+  "Approvals, questions and finished work, from every environment on your account": "來自你帳號下所有環境的審核、提問和已完成的工作",
+  "[\"Sign in to \",[\"product\"],\" to receive notifications on this device.\"]": [
+    "登入 ",
+    ["product"],
+    " 以在此裝置上接收通知。"
+  ],
+  "Shortcuts": "快速鍵",
+  "Open command palette": "開啟命令面板",
+  "Jump to thread": "前往對話",
+  "Next machine": "下一台電腦",
+  "Used by Settings → Projects.": "用於「設定 → 專案」。",
+  "Long-press on send, which uses the other option once, is not available yet.": "長按傳送以單次改用另一個選項，目前還不支援。",
+  "Clone a repository, open a folder, or start a new one": "複製存放庫、開啟資料夾，或建立新的",
+  "Connect an environment with projects to manage them.": "連線一個包含專案的環境以管理專案。",
+  "Grouped as Settings → General says.": "依「設定 → 一般」的方式分組。",
+  "This project is no longer on a connected environment.": "此專案已不在任何已連線的環境中。",
+  "Could not read the sign-in state.": "無法讀取登入狀態。",
+  "[\"Enter code \",[\"code\"],\" on the sign-in page.\"]": [
+    "請在登入頁面輸入代碼 ",
+    ["code"],
+    "。"
+  ],
+  "Allow and show the sign-in link": "允許並顯示登入連結",
+  "[\"Change account: \",[\"method\"]]": ["更換帳號：", ["method"]],
+  "[\"Sign in with \",[\"method\"]]": ["使用 ", ["method"], " 登入"],
+  "Fetches the base branch and starts the worktree from its remote.": "取得基礎分支，並從它的遠端版本建立 worktree。",
+  "No branches found": "找不到分支",
+  "Continue one thread": "在一個對話中繼續",
+  "Fresh session in one thread": "在一個對話中開始新的工作階段",
+  "The connection dropped before the tasks loaded.": "工作載入完成前連線就中斷了。",
+  "Could not load scheduled tasks.": "無法載入排程工作。",
+  "[\"Last run failed: \",[\"error\"]]": ["上次執行失敗：", ["error"]],
+  "This connection can view scheduled tasks but can't change them.": "這個連線可以檢視排程工作，但無法變更。",
+  "[\"Filter \",[\"number\"]]": ["篩選器 ", ["number"]],
+  "Save prefix": "儲存字首",
+  "Save instructions": "儲存指示",
+  "Connect an environment to change its settings.": "連線一個環境以變更其設定。",
+  "[\"This connection can view \",[\"environment\"],\"'s settings but can't change them.\"]": [
+    "此連線可以檢視 ",
+    ["environment"],
+    " 的設定，但無法變更。"
+  ],
+  "[\"Some settings are managed by \",[\"organizations\"],\" and cannot be changed here.\"]": [
+    "部分設定由 ",
+    ["organizations"],
+    " 管理，無法在這裡變更。"
+  ],
+  "use last project": "使用上次的專案",
+  "tool calls": "工具呼叫",
+  "font": "字型",
+  "code size": "程式碼大小",
+  "terminal size": "終端機大小",
+  "customize": "自訂",
+  "row layout": "列版面配置",
+  "card": "卡片",
+  "issues": "issue",
+  "provider": "供應商",
+  "subagents": "子代理程式",
+  "spacer": "間隔",
+  "hide": "隱藏",
+  "density": "密度",
+  "tab bar": "分頁列",
+  "bottom tabs": "底部分頁",
+  "hide tab": "隱藏分頁",
+  "issues tab": "issue 分頁",
+  "keep awake": "保持喚醒",
+  "crash log": "當機紀錄",
+  "connection traces": "連線追蹤",
+  "Entered. Save to keep it": "已輸入。儲存後才會保留",
+  "Replacing…": "正在替換…",
+  "Move left": "左移",
+  "Move right": "右移",
+  "[\"Move to \",[\"line\"]]": ["移到", ["line"]],
+  "Remove spacer": "移除間隔",
+  "Tap any item to move it between lines, reorder it, or change its style.": "點一下任一項目，可在各行之間移動、調整順序或變更樣式。",
+  "No hidden items": "沒有隱藏的項目",
+  "On-device transcription is not available on this device. Choose a connected environment above to transcribe with a local server model or a cloud provider.": "此裝置不支援裝置上轉錄。請在上方選擇已連線的環境，用伺服器上的本機模型或雲端供應商轉錄。",
+  "Dictation on this device needs iOS 26 or later, a supported device, and a supported language. Choose a connected environment above to transcribe on a server or cloud provider.": "在此裝置上聽寫需要 iOS 26 以上、支援的裝置和支援的語言。請在上方選擇已連線的環境，改在伺服器或雲端供應商轉錄。",
+  "Voice input uses the first connected microphone in this list. Tap a row to reorder it. A wired or Bluetooth microphone is added by name when detected or used; swipe left on a named microphone to forget it.": "語音輸入會使用這份清單中第一個已連接的麥克風。點一下某一列可調整順序。偵測到或使用過的有線或藍牙麥克風會以名稱加入；在有名稱的麥克風上向左滑即可移除。",
+  "Detect connected microphones": "偵測已連接的麥克風",
+  "API key entered · Tap to edit": "已輸入 API 金鑰 · 點一下編輯",
+  "Replace saved API key": "取代已儲存的 API 金鑰",
+  "Use key": "使用金鑰",
+  "Secret reference": "Secret 參照",
+  "This environment is not connected, or this connection can't use its voice models.": "此環境未連線，或此連線無法使用其語音模型。",
+  "This connection can't change this environment's settings.": "此連線無法變更此環境的設定。",
+  "Loading models…": "正在載入模型…",
+  "This environment has no models to list.": "此環境沒有可列出的模型。",
+  "[[\"model\"],\" (in use)\"]": [["model"], "（使用中）"],
+  "[\"Download \",[\"size\"],\" and use it for transcription?\"]": [
+    "要下載 ",
+    ["size"],
+    " 並用來轉錄嗎？"
+  ],
+  "Use this model": "使用此模型",
+  "Not available yet": "目前無法使用",
+  "pinned by the markdown fork": "由 markdown fork 固定",
+  "[\"vendored in \",[\"module\"]]": ["內建於 ", ["module"]],
+  "bundled native library": "內含的原生程式庫",
+  "bundled on Android": "Android 內含",
+  "[[\"branch\"],\" · from origin\"]": [["branch"], " · 來自 origin"],
+  "Add shared content": "新增共用內容",
+  "Enter values securely": "安全輸入值",
+  "Enter securely": "安全輸入",
+  "Quote message": "引用訊息",
+  "Save comment": "儲存留言",
+  "Choose a passage to quote in your reply.": "選擇一段內容以在回覆中引用。",
+  "No quotable text in this message.": "此訊息中沒有可引用的文字。",
+  "Quote in reply": "在回覆中引用",
+  "Could not load linked machines.": "無法載入已連結的電腦。",
+  "Moving…": "正在移動…",
+  "[\"This app has no address for \",[\"label\"],\" that another machine can reach. Enter its https or Tailscale address.\"]": [
+    "這個 App 沒有其他電腦連得到的 ",
+    ["label"],
+    " 位址。請輸入它的 https 或 Tailscale 位址。"
+  ],
+  "[\"This environment is already linked to \",[\"targetName\"],\". The agent can use that link as it is; change its access in Settings → Environments.\"]": [
+    "這個環境已連結到 ",
+    ["targetName"],
+    "。代理程式可以直接使用這個連結；要變更它的存取權限，請到「設定 → 環境」。"
+  ],
+  "[\"Create a link on \",[\"targetName\"],\": Settings → Sharing & access → Authorized clients → Create link, then paste its code here.\"]": [
+    "在 ",
+    ["targetName"],
+    " 建立連結：設定 → 共用與存取 → 已授權的用戶端 → 建立連結，然後把它的代碼貼到這裡。"
+  ],
+  "[\"The \",[\"server\"],\" app is open full screen\"]": [["server"], " App 已全螢幕開啟"],
+  "[\"The \",[\"server\"],\" app was closed\"]": [["server"], " App 已關閉"],
+  "[\"The \",[\"server\"],\" app needs a newer \",[\"product\"],\" server on this environment. Update the server to use it.\"]": [
+    ["server"],
+    " App 需要此環境上較新的 ",
+    ["product"],
+    " 伺服器。請更新伺服器後再使用。"
+  ],
+  "[\"The \",[\"server\"],\" app left its page and was stopped\"]": [
+    ["server"],
+    " App 已離開它的頁面並被停止"
+  ],
+  "[\"Unable to load the \",[\"server\"],\" app\"]": ["無法載入 ", ["server"], " App"],
+  "Could not load subagent work.": "無法載入子代理程式的工作。",
+  "[[\"statusLabel\"],\" · Runs on its own\"]": [["statusLabel"], " · 獨立執行"],
+  "[\"Could not send queued message. \",[\"reason\"]]": ["無法傳送佇列訊息。", ["reason"]],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" question\"],\"other\":[[\"count\"],\" questions\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個問題"]
+      }
+    ]
+  ],
+  "Cancelling…": "正在取消…",
+  "[[\"term\",\"select\",{\"cr\":\"Link change request (URL or #123)\",\"mr\":\"Link merge request (URL or #123)\",\"other\":\"Link pull request (URL or #123)\"}]]": [
+    [
+      "term",
+      "select",
+      {
+        "cr": "連結變更要求（URL 或 #123）",
+        "mr": "連結 merge request（URL 或 #123）",
+        "other": "連結 pull request（URL 或 #123）"
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"other\":[[\"count\"],\" linked\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已連結 ", ["count"], " 個"]
+      }
+    ]
+  ],
+  "Couldn't load output.": "無法載入輸出。",
+  "[[\"label\"],\" · unavailable\"]": [["label"], " · 無法使用"],
+  "[\"Even pace: \",[\"evenPace\"],\"% left by now\"]": [
+    "平均進度：此時應剩餘 ",
+    ["evenPace"],
+    "%"
+  ],
+  "[\"Restores \",[\"percent\"],\"% of the pool\"]": ["補回額度池的 ", ["percent"], "%"],
+  "[[\"labels\"],\" could not refresh limits. Showing the last known values.\"]": [
+    ["labels"],
+    " 無法重新整理用量限制。顯示的是最後已知的值。"
+  ],
+  "[\"Manage usage at \",[\"host\"]]": ["在 ", ["host"], " 管理用量"],
+  "[[\"accounts\"],\". Open ChatGPT with the account you connected.\"]": [
+    ["accounts"],
+    "。請使用你連線的帳號開啟 ChatGPT。"
+  ],
+  "[[\"share\"],\" of cost · \",[\"tokens\"],\" tokens\"]": [
+    "佔成本 ",
+    ["share"],
+    " · ",
+    ["tokens"],
+    " 個 token"
+  ],
+  "[[\"tokens\"],\" cache writes\"]": [["tokens"], " 次快取寫入"],
+  "[\"no known rates · \",[\"tokens\"],\" tokens\"]": ["沒有已知費率 · ", ["tokens"], " 個 token"],
+  "[\"asked \",[\"time\"]]": [["time"], "前提問"],
+  "[[\"choice\"],\" needs a reason.\"]": [["choice"], " 需要提供理由。"],
+  "[[\"workflow\"],\" · started \",[\"time\"]]": [["workflow"], " · ", ["time"], "前開始"],
+  "[\"by you, \",[\"time\"]]": ["由你，", ["time"]],
+  "[\"answered \",[\"time\"]]": [["time"], "前回答"],
+  "[\"by \",[\"who\"],\", \",[\"time\"]]": ["由 ", ["who"], "，", ["time"]],
+  "[\"Started \",[\"time\"]]": [["time"], " 開始"],
+  "[[\"selected\"],\" of \",[\"total\"],\" selected · +\",[\"insertions\"],\" −\",[\"deletions\"]]": [
+    "已選擇 ",
+    ["selected"],
+    "/",
+    ["total"],
+    " · +",
+    ["insertions"],
+    " −",
+    ["deletions"]
+  ],
+  "Couldn't refresh": "無法重新整理",
+  "Couldn't merge back": "無法合併回去",
+  "Saving video…": "正在儲存影片…",
+  "Archived threads can't receive messages. Unarchive the thread to send this.": "已封存的對話無法接收訊息。請取消封存後再傳送。",
+  "Wait for draft changes to finish before saving.": "請等草稿變更完成後再儲存。",
+  "Choose which links appear in navigation. Settings always stays visible. Saved on this device.": "選擇導覽中要顯示哪些連結。「設定」一律顯示。只儲存在此裝置上。",
+  "Touch and hold an item to drag it to another line, or to Hidden to hide it. Tap the title, Branch or Environment to change how it shows. A thread's status, such as Working or Done, shows in place of its time. With the time hidden, the status stays at the end of the top line.": "按住一個項目可拖到另一行，或拖到「隱藏」來隱藏它。點一下標題、分支或環境可變更顯示方式。對話的狀態（例如「進行中」或「完成」）會顯示在時間的位置。隱藏時間後，狀態會留在第一行的結尾。",
+  "Couldn’t load transcription models": "無法載入轉錄模型",
+  "[[\"environment\"],\" didn’t return its model list.\"]": [
+    ["environment"],
+    " 沒有傳回模型清單。"
+  ],
+  "read aloud": "朗讀",
+  "text to speech": "文字轉語音",
+  "speech provider": "語音供應商",
+  "[\"Open issue \",[\"key\"]]": ["開啟 Issue ", ["key"]],
+  "Saved to Photos": "已儲存到照片",
+  "Video is too large to share as a file": "影片過大，無法作為檔案分享",
+  "Videos over 50 MB cannot be shared directly. Save it to Photos instead, or share a temporary link (recipients must be able to reach this server).": "超過 50 MB 的影片無法直接分享。請改存到照片，或分享臨時連結（接收者必須連得到這台伺服器）。",
+  "Videos over 50 MB cannot be shared directly. Save it to your device instead, or share a temporary link (recipients must be able to reach this server).": "超過 50 MB 的影片無法直接分享。請改存到裝置，或分享臨時連結（接收者必須連得到這台伺服器）。",
+  "Streaming haptics": "串流觸覺回饋",
+  "Vibrate while replies stream in.": "回覆串流輸出時震動。",
+  "haptics": "觸覺回饋",
+  "streaming haptics": "串流觸覺回饋",
+  "vibration": "震動",
+  "vibrate": "震動",
+  "[\"Reported: \",[\"platform\"],\" \",[\"arch\"],\", \",[\"product\"],\" \",[\"version\"]]": [
+    "回報：",
+    ["platform"],
+    " ",
+    ["arch"],
+    "，",
+    ["product"],
+    " ",
+    ["version"]
+  ],
+  "[\"Seen from \",[\"observed\"]]": ["來源：", ["observed"]],
+  "[\"Requested \",[\"time\"]]": ["請求於 ", ["time"]],
+  "Keep a machine's related threads together in the thread list, with threads from other projects and machines. Its agents can read and change groups. Turn it on for each machine. Create and edit groups on web or desktop.": "把一台電腦上相關的對話集中在對話清單，連同其他專案和其他電腦的對話。這台電腦上的代理程式可以讀取和變更群組。每台電腦要各自開啟。請在網頁版或桌面版建立和編輯群組。",
+  "boring sidebar": "簡潔側邊欄",
+  "group by project": "依專案分組",
+  "project folders": "專案資料夾",
+  "[[\"project\"],\", needs you\"]": [["project"], "，需要你處理"],
+  "[[\"project\"],\", failed\"]": [["project"], "，失敗"],
+  "[[\"project\"],\", done\"]": [["project"], "，已完成"],
+  "[[\"project\"],\", working\"]": [["project"], "，進行中"],
+  "Pinned environments come first in environment pickers.": "已釘選的環境會排在環境選擇器的最前面。",
+  "[\"Unpin \",[\"environment\"]]": ["取消釘選 ", ["environment"]],
+  "[\"Pin \",[\"environment\"]]": ["釘選 ", ["environment"]],
+  "[\"Unpin \",[\"title\"]]": ["取消釘選 ", ["title"]],
+  "[\"Pin \",[\"title\"]]": ["釘選 ", ["title"]],
+  "[[\"speed\"],\"×\"]": [["speed"], "×"],
+  "Preparing speech": "正在準備語音",
+  "[\"Playback speed: \",[\"speed\"],\"×\"]": ["播放速度：", ["speed"], "×"],
+  "Playback speed": "播放速度",
+  "Could not load speech models. Check the environment connection and speech server setup.": "無法載入語音模型。請檢查環境連線和語音伺服器設定。",
+  "[[\"environment\"],\" has no \",[\"company\"],\" API key. Add one under Speech API key.\"]": [
+    ["environment"],
+    " 沒有 ",
+    ["company"],
+    " API 金鑰。請在「語音 API 金鑰」中新增。"
+  ],
+  "[[\"environment\"],\" has no \",[\"company\"],\" API key. Ask an administrator there to add one.\"]": [
+    ["environment"],
+    " 沒有 ",
+    ["company"],
+    " API 金鑰。請讓該環境的管理員新增一個。"
+  ],
+  "[\"Replies you play are sent to \",[\"company\"],\" through \",[\"environment\"],\", which bills its API key. The key is shared with dictation.\"]": [
+    "你播放的回覆會透過 ",
+    ["environment"],
+    " 傳送到 ",
+    ["company"],
+    "，費用計入其 API 金鑰。該金鑰與聽寫共用。"
+  ],
+  "Could not remove the API key.": "無法移除 API 金鑰。",
+  "Hosted providers receive response text through your selected environment, use API billing, and share keys with dictation. A local model runs on that environment. Playback stops when you leave the thread.": "託管供應商會透過所選環境接收回覆文字，按 API 計費，並與聽寫共用金鑰。本機模型在該環境上執行。離開對話後播放會停止。",
+  "Background playback": "背景播放",
+  "Runs on the selected environment, so replies are read without leaving it.": "在所選環境上執行，朗讀回覆時文字不會離開該環境。",
+  "Download the word timing model": "下載逐詞同步模型",
+  "Speech API key": "語音 API 金鑰",
+  "Leave this empty to keep using the key already saved for dictation.": "留空則繼續使用已為聽寫儲存的金鑰。",
+  "Read-aloud API key": "朗讀 API 金鑰",
+  "Could not save the API key.": "無法儲存 API 金鑰。",
+  "Remove shared API key": "移除共用 API 金鑰",
+  "[\"Everyone using \",[\"company\"],\" for dictation or read aloud on \",[\"environment\"],\" will lose access.\"]": [
+    "在 ",
+    ["environment"],
+    " 上使用 ",
+    ["company"],
+    " 聽寫或朗讀的所有人都將無法繼續使用。"
+  ],
+  "[\"Cloud via \",[\"environment\"]]": ["透過 ", ["environment"], " 使用雲端"],
+  "[[\"count\",\"plural\",{\"one\":[\"Show all \",[\"count\"],\" voices\"],\"other\":[\"Show all \",[\"count\"],\" voices\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["顯示全部 ", ["count"], " 個聲音"]
+      }
+    ]
+  ],
+  "Copy goal": "複製目標",
+  "Shows the goal objective and usage": "顯示目標內容和用量",
+  "Select threads": "選擇對話",
+  "[[\"title\"],\" (selected)\"]": [["title"], "（已選擇）"],
+  "[[\"title\"],\" (not selected)\"]": [["title"], "（未選擇）"],
+  "[\"Un-settle (\",[\"count\"],\")\"]": ["取消結案 (", ["count"], ")"],
+  "[\"Archive (\",[\"count\"],\")\"]": ["封存 (", ["count"], ")"],
+  "[\"Wake (\",[\"count\"],\")\"]": ["喚醒 (", ["count"], ")"],
+  "[\"Pin (\",[\"count\"],\")\"]": ["釘選 (", ["count"], ")"],
+  "Regenerate titles": "重新產生標題",
+  "Cancel selection": "取消選擇",
+  "[[\"count\",\"plural\",{\"one\":[\"Could not settle \",[\"count\"],\" thread\"],\"other\":[\"Could not settle \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["無法將 ", ["count"], " 個對話結案"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Could not un-settle \",[\"count\"],\" thread\"],\"other\":[\"Could not un-settle \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["無法取消結案 ", ["count"], " 個對話"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Could not snooze \",[\"count\"],\" thread\"],\"other\":[\"Could not snooze \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["無法延後 ", ["count"], " 個對話"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Could not wake \",[\"count\"],\" thread\"],\"other\":[\"Could not wake \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["無法喚醒 ", ["count"], " 個對話"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Could not pin \",[\"count\"],\" thread\"],\"other\":[\"Could not pin \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["無法釘選 ", ["count"], " 個對話"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Could not unpin \",[\"count\"],\" thread\"],\"other\":[\"Could not unpin \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["無法取消釘選 ", ["count"], " 個對話"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Could not regenerate \",[\"count\"],\" title\"],\"other\":[\"Could not regenerate \",[\"count\"],\" titles\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["無法重新產生 ", ["count"], " 個標題"]
+      }
+    ]
+  ],
+  "The thread could not be marked unread.": "無法將這個對話標示為未讀。",
+  "Could not mark thread unread": "無法將對話標示為未讀",
+  "[[\"count\",\"plural\",{\"one\":[\"Could not mark \",[\"count\"],\" thread unread\"],\"other\":[\"Could not mark \",[\"count\"],\" threads unread\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["無法將 ", ["count"], " 個對話標示為未讀"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Could not archive \",[\"count\"],\" thread\"],\"other\":[\"Could not archive \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["無法封存 ", ["count"], " 個對話"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"This \",[\"count\"],\" thread will be permanently deleted, including its terminal history.\"],\"other\":[\"These \",[\"count\"],\" threads will be permanently deleted, including their terminal history.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["這 ", ["count"], " 個對話將被永久刪除，包括其終端機歷史紀錄。"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Could not delete \",[\"count\"],\" thread\"],\"other\":[\"Could not delete \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["無法刪除 ", ["count"], " 個對話"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Settled \",[\"count\"],\" thread\"],\"other\":[\"Settled \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已結案 ", ["count"], " 個對話"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Snoozed \",[\"count\"],\" thread\"],\"other\":[\"Snoozed \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已延後 ", ["count"], " 個對話"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Unpinned \",[\"count\"],\" thread\"],\"other\":[\"Unpinned \",[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已取消釘選 ", ["count"], " 個對話"]
+      }
+    ]
+  ],
+  "Deselects this thread.": "取消選擇此對話。",
+  "Selects this thread.": "選擇此對話。",
+  "Take Photo": "拍照",
+  "Could not open the camera.": "無法開啟相機。",
+  "Allow T3 Code to add photos in Settings.": "請在「設定」中允許 T3 Code 新增照片。",
+  "Paired directly": "已直接配對",
+  "[[\"address\"],\" · paired directly\"]": [["address"], " · 已直接配對"],
+  "[{\"t\":\"Text\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"v\"},\"%\"]},\" \",\"used\"]": [
+    "已用 ",
+    {
+      "t": "Text",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "v"
+        },
+        "%"
+      ]
+    }
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\"% used\"]": [
+    "已用 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "%"
+  ],
+  "[\"Segment \",[\"index\"],\", \",[\"account\"],\", \",[\"used\"],\"% used\"]": [
+    "分段 ",
+    ["index"],
+    "，",
+    ["account"],
+    "，已用 ",
+    ["used"],
+    "%"
+  ],
+  "[\"Segment \",[\"index\"],\", \",[\"account\"],\", \",[\"used\"],\"% used, \",[\"timeLeft\"],\"% of the window left\"]": [
+    "分段 ",
+    ["index"],
+    "，",
+    ["account"],
+    "，已用 ",
+    ["used"],
+    "%，視窗剩餘 ",
+    ["timeLeft"],
+    "%"
+  ],
+  "[\"Segment \",[\"index\"],\", \",[\"account\"],\", \",[\"used\"],\"% used, \",[\"resetsIn\"],\", \",[\"credits\",\"plural\",{\"one\":[[\"credits\"],\" reset credit banked\"],\"other\":[[\"credits\"],\" reset credits banked\"]}]]": [
+    "分段 ",
+    ["index"],
+    "，",
+    ["account"],
+    "，已用 ",
+    ["used"],
+    "%，",
+    ["resetsIn"],
+    "，",
+    [
+      "credits",
+      "plural",
+      {
+        "other": ["已存有 ", ["credits"], " 個重設額度"]
+      }
+    ]
+  ],
+  "[\"Segment \",[\"index\"],\", \",[\"account\"],\", \",[\"used\"],\"% used, \",[\"resetsIn\"]]": [
+    "分段 ",
+    ["index"],
+    "，",
+    ["account"],
+    "，已用 ",
+    ["used"],
+    "%，",
+    ["resetsIn"]
+  ],
+  "[\"Segment \",[\"index\"],\", \",[\"account\"],\", \",[\"used\"],\"% used, \",[\"credits\",\"plural\",{\"one\":[[\"credits\"],\" reset credit banked\"],\"other\":[[\"credits\"],\" reset credits banked\"]}]]": [
+    "分段 ",
+    ["index"],
+    "，",
+    ["account"],
+    "，已用 ",
+    ["used"],
+    "%，",
+    [
+      "credits",
+      "plural",
+      {
+        "other": ["已存有 ", ["credits"], " 個重設額度"]
+      }
+    ]
+  ],
+  "show usage consumed": "顯示已用比例",
+  "usage bars": "用量進度條",
+  "bar direction": "進度條方向",
+  "remaining": "剩餘",
+  "quota": "配額",
+  "percent": "百分比",
+  "[\"Even pace: \",[\"elapsed\"],\"% used by now\"]": ["平均進度：此時應已用 ", ["elapsed"], "%"],
+  "[\"Even pace: \",{\"i\":1,\"v\":\"v\"},\"% used by now\"]": [
+    "平均進度：此時應已用 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "%"
+  ],
+  "Enter the root URL of a running T3 Code development server on this device, your LAN or your tailnet.": "請輸入在此裝置、區域網路或 tailnet 上執行的 T3 Code 開發伺服器的根 URL。",
+  "Enter the full path to a build folder containing index.html.": "請輸入含有 index.html 的建置資料夾完整路徑。",
+  "Could not save the frontend preference": "無法儲存前端偏好設定",
+  "Check the dev server, then try again.": "請檢查開發伺服器，然後重試。",
+  "Build the web app into this folder. The window reloads when index.html appears.": "把網頁 App 建置到這個資料夾。index.html 出現後視窗會重新載入。",
+  "Custom frontend unavailable": "自訂前端無法使用",
+  "Leave": "離開",
+  "Stay": "留下",
+  "Leave this page?": "要離開此頁面嗎？",
+  "Changes you made may not be saved.": "你所做的變更可能不會儲存。",
+  "Use Custom Frontend…": "使用自訂前端…",
+  "Saved frontend unavailable": "已儲存的前端無法使用",
+  "Restore Default Frontend": "還原預設前端",
+  "Restore Bundled Frontend": "還原內建前端",
+  "Custom frontend": "自訂前端",
+  "T3 Code will load this frontend at startup. Switch back anytime from View.": "T3 Code 會在啟動時載入這個前端，隨時可以從「檢視」選單切換回來。",
+  "Development server URL or build folder": "開發伺服器 URL 或建置資料夾",
+  "Browse…": "瀏覽…",
+  "Only use code you trust.": "請僅使用你信任的程式碼。",
+  "This frontend and future edits can access your connected environments and run commands with your permissions.": "此前端及其後續修改可以存取已連線的環境，並以你的權限執行指令。",
+  "Use at your own risk. T3 Tools’ liability is limited.": "使用風險由你自行承擔。T3 Tools 的責任有限。",
+  "Terms of Service": "服務條款",
+  "Custom frontend guide": "自訂前端指南",
+  "Trust and Use": "信任並使用",
+  "The frontend server identity has changed": "前端伺服器的身分已變更",
+  "Trust this frontend server?": "信任此前端伺服器？",
+  "Plain HTTP can expose your code and hot reload traffic. Use HTTPS or Tailscale on shared networks.": "未加密的 HTTP 可能洩露你的程式碼和熱重新載入的流量。在共用網路上請使用 HTTPS 或 Tailscale。",
+  "Compare this fingerprint with the one printed in the server terminal. Only continue if they match and you trust the network.": "請將這個指紋與伺服器終端機印出的指紋比對。只有兩者一致、而且你信任這個網路時才繼續。"
 }

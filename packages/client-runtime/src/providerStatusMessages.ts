@@ -287,3 +287,15 @@ export function setChineseProviderOptionLabels(enabled: boolean): void {
 export function localizeProviderOptionLabelForStartup(label: string): string {
   return chineseProviderOptionLabels ? (translateProviderOptionLabel(label) ?? label) : label;
 }
+
+/** For shared client code that shows server-written notices and cannot reach an app's locale. */
+export function localizeServerMessageForStartup(message: string): string {
+  return chineseProviderOptionLabels
+    ? (translateProviderStatusMessage(message) ?? message)
+    : message;
+}
+
+/** For shared client code that shows an agent's fixed English notice (kimi-code's compaction). */
+export function localizeAgentNoticeForStartup(text: string): string {
+  return chineseProviderOptionLabels ? (translateAgentNotice(text) ?? text) : text;
+}

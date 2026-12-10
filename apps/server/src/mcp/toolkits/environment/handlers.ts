@@ -1,6 +1,5 @@
 import {
   type McpServerConfig,
-  type McpServerName,
   type McpServerProjectOverride,
   type McpServerVariable,
   OrchestratorMcpFailure,
@@ -15,6 +14,7 @@ import * as Environment from "../../../environment/ServerEnvironment.ts";
 import * as HostResources from "../../../resourceTelemetry/HostResources.ts";
 import * as ThreadCommandExecutor from "../../../orchestration-v2/ThreadCommandExecutor.ts";
 import * as ThreadManagementService from "../../../orchestration-v2/ThreadManagementService.ts";
+import * as McpSignIn from "../../../mcpApps/McpSignIn.ts";
 import * as Project from "../../../project/ProjectService.ts";
 import * as SecretRequests from "../../../secrets/SecretRequests.ts";
 import * as Settings from "../../../serverSettings.ts";
@@ -374,12 +374,18 @@ export const layer = McpToolAccess.toLayer(
               server === null
                 ? null
                 : yield* mcpServerConfig(server, current.mcpServers[name], caller?.projectId);
-            const patch: { readonly [key in McpServerName]: McpServerConfig | null } = {
-              [name]: config,
-            };
-            const saved = yield* settings
-              .updateSettings({ mcpServers: patch })
-              .pipe(Effect.mapError(unavailable));
+            const saved = yield* (yield* McpSignIn.McpSignIn)
+              .saveServer({ threadId: scope.thread?.threadId, name, config })
+              .pipe(
+                Effect.mapError((error) =>
+                  error._tag === "ProviderMcpSignInError"
+                    ? new OrchestratorMcpFailure({
+                        code: "orchestration_error",
+                        message: error.detail,
+                      })
+                    : unavailable(),
+                ),
+              );
             return mcpServersView(saved.mcpServers);
           });
           return yield* scope.thread === undefined

@@ -615,7 +615,10 @@
       "cached",
       "3 seconds",
       "250 millis",
-      "30 millis"
+      "30 millis",
+      "30 seconds",
+      "Environment shell synchronization timed out.",
+      "Environment shell subscription ended before synchronizing."
     ],
     "packages/client-runtime/src/state/threads.ts": [
       "empty",
@@ -623,7 +626,11 @@
       "conversation",
       "work",
       "250 millis",
-      "Thread subscription failed; resubscribing."
+      "Thread subscription failed; resubscribing.",
+      "2 minutes",
+      "synchronizing",
+      "Thread text delta repeatedly mismatched local state; falling back to full thread events.",
+      "Thread text delta did not match local state; requesting a fresh snapshot."
     ],
     "packages/client-runtime/src/device/duoControl.ts": ["portrait"],
     "packages/client-runtime/src/operations/projects.ts": ["url"],
@@ -715,6 +722,17 @@
       "workflow cancel",
       "workflow answer"
     ],
-    "apps/web/src/components/chat/ApprovalText.tsx": ["complete", "cut", "end"]
+    "apps/web/src/components/chat/ApprovalText.tsx": ["complete", "cut", "end"],
+    "apps/web/src/components/GitHubStarPrompt.tsx": ["dismiss GitHub star prompt"],
+    "apps/web/src/components/chat/ProviderStatusBanner.tsx": ["install"],
+    "apps/web/src/components/settings/McpServerDialog.tsx": ["npx", "Authorization"],
+    "apps/web/src/components/workflows/WorkflowInbox.tsx": [
+      "workflow answer",
+      "⌘ Enter",
+      "Ctrl Enter"
+    ],
+    "apps/web/src/components/workflows/WorkflowRunProgress.tsx": ["text-foreground"],
+    "apps/mobile/src/features/showcase/showcaseEnvironmentRows.ts": ["Studio GPU Pod"],
+    "apps/mobile/src/features/threads/McpSignInSheet.tsx": ["stop MCP sign-in notices"]
   }
 }
