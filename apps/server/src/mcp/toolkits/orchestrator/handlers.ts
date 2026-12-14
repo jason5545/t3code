@@ -11,6 +11,7 @@ import * as ThreadHandoff from "../../../peer/handoff/ThreadHandoff.ts";
 import { readCaller } from "../../threadAccess.ts";
 import * as McpInvocationContext from "../../McpInvocationContext.ts";
 import * as McpToolAccess from "../../McpToolAccess.ts";
+import * as ToolFailures from "../../ToolFailures.ts";
 import * as OrchestratorMcpService from "../../OrchestratorMcpService.ts";
 import * as ProviderUsage from "../../../provider/ProviderUsage.ts";
 import * as ThreadMetadataMcpService from "../../ThreadMetadataMcpService.ts";
@@ -21,6 +22,11 @@ const groupsHidden = Effect.map(
   (scope) => scope.threadGroups !== true,
 );
 const withoutGroup = <T extends { readonly group?: unknown }>({ group: _, ...thread }: T) => thread;
+
+const UNMATCHED_WAIT_CODES = {
+  finished: "task_not_found_finished",
+  never_listed: "task_not_found_never_listed",
+} as const;
 
 const handlers = {
   orchestrator_capabilities: McpToolAccess.reads((input) =>
@@ -97,18 +103,23 @@ const handlers = {
           needsUserAction: input.needsUserAction === true,
         })
         .pipe(
-          Effect.mapError(
-            (cause) =>
-              new OrchestratorMcpFailure({
-                code:
-                  cause.reason === "unmatched"
-                    ? "task_not_found"
-                    : cause.reason === "unsupported" || cause.reason === "user_action_unsupported"
-                      ? "invalid_request"
-                      : "orchestration_error",
-                message: cause.message,
-              }),
-          ),
+          Effect.mapError((cause) => {
+            const failure = new OrchestratorMcpFailure({
+              code:
+                cause.reason === "unmatched"
+                  ? "task_not_found"
+                  : cause.reason === "unsupported" || cause.reason === "user_action_unsupported"
+                    ? "invalid_request"
+                    : "orchestration_error",
+              message: cause.message,
+            });
+            // The agent reads one failure; analytics also learns whether the id was ever a task.
+            return cause.unmatchedKind === undefined
+              ? failure
+              : Object.defineProperty(failure, ToolFailures.FailureCode, {
+                  value: UNMATCHED_WAIT_CODES[cause.unmatchedKind],
+                });
+          }),
         );
     }),
   ),
@@ -132,7 +143,16 @@ const handlers = {
       { refused: "schedule tasks in this environment" },
     ),
     McpToolAccess.writes(
-      ({ scheduledTaskId, prompt, title, schedule, enabled, freshSession, bindToCurrentThread }) =>
+      ({
+        scheduledTaskId,
+        prompt,
+        title,
+        schedule,
+        enabled,
+        freshSession,
+        bindToCurrentThread,
+        sendMode,
+      }) =>
         Effect.gen(function* () {
           if (scheduledTaskId === undefined) return yield* Effect.die("unreachable");
           const scope = yield* McpInvocationContext.McpInvocationContext;
@@ -145,6 +165,7 @@ const handlers = {
             enabled,
             freshSession,
             bindToCurrentThread,
+            sendMode,
           });
         }),
     ),

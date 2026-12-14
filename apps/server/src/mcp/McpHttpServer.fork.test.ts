@@ -1,3 +1,4 @@
+// oxlint-disable t3code/no-mock-soup-in-tests -- Fork test from before the rule; it stubs only the services the fork code reads.
 import { expect, it } from "@effect/vitest";
 import { NodeHttpServer } from "@effect/platform-node";
 import { EnvironmentId, OrchestratorMcpFailure } from "@t3tools/contracts";

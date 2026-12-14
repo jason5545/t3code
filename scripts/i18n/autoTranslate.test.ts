@@ -1,4 +1,4 @@
-// @effect-diagnostics nodeBuiltinImport:off - Writes a temporary catalog and loads the CommonJS Babel plugin through require.
+// oxlint-disable effecttsgo/node-builtin-import -- Writes a temporary catalog and loads the CommonJS Babel plugin through require.
 import * as NodeFS from "node:fs";
 import * as NodeOS from "node:os";
 import * as NodePath from "node:path";

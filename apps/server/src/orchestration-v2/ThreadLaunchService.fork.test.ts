@@ -1,3 +1,4 @@
+// oxlint-disable t3code/no-mock-soup-in-tests -- Fork test from before the rule; it stubs only the services the fork code reads.
 import * as NodeCrypto from "@effect/platform-node/NodeCrypto";
 import * as NodeServices from "@effect/platform-node/NodeServices";
 import { assert, it, vi } from "@effect/vitest";
@@ -33,7 +34,7 @@ import * as ServerSettings from "../serverSettings.ts";
 import * as TerminalManager from "../terminal/Manager.ts";
 import * as TextGeneration from "../textGeneration/TextGeneration.ts";
 import * as TaskFolders from "../workspace/TaskFolders.ts";
-import { CodexProviderCapabilitiesV2 } from "./Adapters/CodexAdapterV2.ts";
+import { CodexProviderCapabilities } from "./Adapters/CodexAdapter.ts";
 import * as CommandReceiptStore from "./CommandReceiptStore.ts";
 import * as EffectOutbox from "./EffectOutbox.ts";
 import * as EphemeralThreads from "./EphemeralThreads.ts";
@@ -42,7 +43,7 @@ import * as ProjectStore from "./ProjectStore.ts";
 import * as ProviderAdapterRegistry from "./ProviderAdapterRegistry.ts";
 import * as ThreadLaunch from "./ThreadLaunchService.ts";
 import * as ThreadManagement from "./ThreadManagementService.ts";
-import * as ProviderReplayHarness from "./testkit/ProviderReplayHarness.ts";
+import * as ProviderReplayHarness from "../../testkit/ProviderReplayHarness.ts";
 
 const projectId = ProjectId.make("project:scratch-launch");
 const ompInstance = ProviderInstanceId.make("omp");
@@ -51,10 +52,10 @@ const localModel = { instanceId: ompInstance, model: "omlx/local-model" } as con
 const ompAdapter = {
   instanceId: ompInstance,
   driver: ProviderDriverKind.make("pi"),
-  getCapabilities: () => Effect.succeed(CodexProviderCapabilitiesV2),
+  getCapabilities: () => Effect.succeed(CodexProviderCapabilities),
   planSelectionTransition: () => Effect.succeed({ type: "apply_on_next_turn" as const }),
   openSession: () => Effect.die("provider execution is disabled in launch tests"),
-} as ProviderAdapter.ProviderAdapterV2["Service"];
+} as ProviderAdapter.ProviderAdapter["Service"];
 
 const fakeInstance = {
   instanceId: ompInstance,
@@ -70,23 +71,28 @@ const fakeInstance = {
 
 function makeHarness(scratchRoot: string, baseDir: string) {
   const layerDatabase = SqlitePersistence.layerMemory;
+  const ompSettings = {
+    [ompInstance]: { driver: "pi", enabled: true, config: { binaryPath: "omp" } },
+  } as const;
   const layerOrchestrator = ProviderReplayHarness.layerWithRegistry(
     { name: "ephemeral-launch" },
     ProviderAdapterRegistry.layerFromAdapters([ompAdapter]),
-    { databaseLayer: layerDatabase, runEffectWorker: false },
-  );
-  const layerSettings = ServerSettings.layerTest({
-    providerInstances: {
-      [ompInstance]: { driver: "pi", enabled: true, config: { binaryPath: "omp" } },
+    {
+      databaseLayer: layerDatabase,
+      runEffectWorker: false,
+      settings: { providerInstances: ompSettings },
     },
-  });
+  );
+  const layerSettings = ServerSettings.layerTest({ providerInstances: ompSettings });
   const layerReceipts = CommandReceiptStore.layer.pipe(Layer.provide(layerDatabase));
   const layerStores = Layer.mergeAll(
     ProjectionStore.layer.pipe(Layer.provide(NodeCrypto.layerDigest)),
     ProjectStore.layer,
     EffectOutbox.layer,
   ).pipe(Layer.provideMerge(layerDatabase));
-  const layerEphemeral = EphemeralThreads.layer.pipe(
+  const layerEphemeral = Layer.fresh(EphemeralThreads.layer).pipe(
+    // Ahead of the harness, which brings its own ServerConfig and so its own Scratch folder.
+    Layer.provide(ServerConfig.layerTest(baseDir, baseDir)),
     Layer.provide(
       Layer.mergeAll(
         layerOrchestrator,
@@ -96,16 +102,16 @@ function makeHarness(scratchRoot: string, baseDir: string) {
           getInstance: (instanceId) =>
             Effect.succeed(instanceId === ompInstance ? fakeInstance : undefined),
         }),
-        ServerConfig.layerTest(baseDir, baseDir),
       ),
     ),
     Layer.provide(NodeServices.layer),
   );
-  const layerThreadManagement = ThreadManagement.layer.pipe(
-    Layer.provide(layerOrchestrator),
-    Layer.provide(layerSettings),
-    Layer.provide(layerReceipts),
+  // The harness builds these layers too, with its own settings and Scratch folder: fresh copies.
+  const layerThreadManagement = Layer.fresh(ThreadManagement.layer).pipe(
     Layer.provide(layerEphemeral),
+    Layer.provide(layerSettings),
+    Layer.provide(layerOrchestrator),
+    Layer.provide(layerReceipts),
   );
   const generateThreadTitle = vi.fn(() => Effect.succeed({ title: "Generated title" }));
   const folderTexts: Array<string> = [];
@@ -148,16 +154,17 @@ function makeHarness(scratchRoot: string, baseDir: string) {
         }),
     }),
   );
-  const layerLaunch = ThreadLaunch.layer.pipe(
+  const layerLaunch = Layer.fresh(ThreadLaunch.layer).pipe(
     Layer.provide(
       Layer.mergeAll(
         layerExternal,
-        layerThreadManagement,
         layerReceipts,
-        IdAllocator.layer,
+        IdAllocator.layer.pipe(Layer.provide(NodeCrypto.layer)),
         layerOrchestrator,
         layerStores,
         NodeServices.layer,
+        // Last, so it wins over the harness's own thread management.
+        layerThreadManagement,
       ),
     ),
   );

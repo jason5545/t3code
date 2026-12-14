@@ -1,4 +1,4 @@
-// @effect-diagnostics nodeBuiltinImport:off globalConsole:off - A command-line generator run with node.
+// oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console -- A command-line generator run with node.
 /**
  * Writes gt-react's zh-TW catalogs from upstream's `en.json` and the fork's translation files.
  * `--fill` drafts missing entries from upstream's `zh` into `gtTranslations.pending.json`, which no

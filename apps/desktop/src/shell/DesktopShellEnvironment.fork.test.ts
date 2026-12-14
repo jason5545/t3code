@@ -1,4 +1,4 @@
-// @effect-diagnostics nodeBuiltinImport:off -- The process fixture mocks the user's login shell.
+// oxlint-disable t3code/no-mock-soup-in-tests -- Fork test from before the rule; it stubs only the services the fork code reads.
 import * as NodeServices from "@effect/platform-node/NodeServices";
 import { assert, describe, it } from "@effect/vitest";
 import * as Effect from "effect/Effect";

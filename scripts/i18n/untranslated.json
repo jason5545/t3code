@@ -364,7 +364,9 @@
       "Diff {checkpoint.status}",
       "none",
       "non-text",
-      "large"
+      "large",
+      "turn",
+      "latest-turn"
     ],
     "apps/web/src/components/pullRequest/pullRequestPresentation.tsx": ["ghost"],
     "apps/web/src/components/chat/useComposerMenuItems.ts": ["all", "default", "server"],
@@ -374,9 +376,16 @@
       "file",
       "image",
       "video",
-      "Failed to remove temporary pasted image"
+      "Failed to remove temporary pasted image",
+      "library"
     ],
-    "apps/mobile/src/lib/attachmentUpload.ts": ["image", "cancel", "continue"],
+    "apps/mobile/src/lib/attachmentUpload.ts": [
+      "image",
+      "cancel",
+      "continue",
+      "transport",
+      "remote-unavailable"
+    ],
     "apps/mobile/src/features/review/nativeReviewDiffAdapter.ts": [
       "none",
       "modified",
@@ -491,7 +500,8 @@
     ],
     "apps/mobile/src/features/settings/SettingsScheduledTasksRouteScreen.tsx": [
       "Could not {0} task",
-      "update"
+      "update",
+      "test -n \"$(git status --porcelain)\""
     ],
     "packages/client-runtime/src/work-log/presentation.ts": [
       "update",
@@ -733,6 +743,9 @@
     ],
     "apps/web/src/components/workflows/WorkflowRunProgress.tsx": ["text-foreground"],
     "apps/mobile/src/features/showcase/showcaseEnvironmentRows.ts": ["Studio GPU Pod"],
-    "apps/mobile/src/features/threads/McpSignInSheet.tsx": ["stop MCP sign-in notices"]
+    "apps/mobile/src/features/threads/McpSignInSheet.tsx": ["stop MCP sign-in notices"],
+    "apps/web/src/components/settings/ScheduledTasksSettings.tsx": [
+      "test -n \"$(git status --porcelain)\""
+    ]
   }
 }

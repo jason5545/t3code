@@ -1,4 +1,4 @@
-// @effect-diagnostics nodeBuiltinImport:off - hashes the fixture the way the marketplace does.
+// oxlint-disable effecttsgo/node-builtin-import -- hashes the fixture the way the marketplace does.
 import * as NodeCrypto from "node:crypto";
 
 import * as NodeServices from "@effect/platform-node/NodeServices";
