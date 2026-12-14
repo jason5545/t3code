@@ -31,7 +31,7 @@ const MemoryTriggerTestParameters = Schema.Struct({
     projects: Schema.optional(Schema.Array(Schema.String)),
     on_start: Schema.optional(Schema.Boolean),
   }),
-  days: Schema.optional(Schema.Number),
+  days: Schema.optional(Schema.Finite),
 });
 
 const MemoryTriggerTestTool = Tool.make("memory_trigger_test", {
