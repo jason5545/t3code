@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    // The vendored harness-memory code is written without it (VENDORED.md).
+    "exactOptionalPropertyTypes": false
+  },
+  "include": ["src"]
+}

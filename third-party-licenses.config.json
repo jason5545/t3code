@@ -28,6 +28,13 @@
       ]
     },
     {
+      "bundles": ["desktop"],
+      "license": "MIT",
+      "name": "harness-memory trigger matcher (fork)",
+      "sourceUrl": "https://github.com/smc2315/harness-memory/tree/5197295f25ef6e4a4817730259a9ef6b6ab24737/src/activation",
+      "noticeFile": "packages/memory-trigger-engine/src/vendor/harness-memory/LICENSE"
+    },
+    {
       "name": "opencode Office viewers",
       "bundles": ["web"],
       "license": "MIT",

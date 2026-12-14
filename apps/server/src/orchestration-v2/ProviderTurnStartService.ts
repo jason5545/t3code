@@ -46,6 +46,7 @@ import {
 } from "./Adapters/ClaudeAdapter.ts";
 import { withTurnStartLease, withTurnStartReservation } from "../workspace/workspaceLease.ts";
 import * as GitWorkflowService from "../git/GitWorkflowService.ts";
+import * as MemoryTriggers from "../memoryTriggers/MemoryTriggers.ts";
 import * as ProjectService from "../project/ProjectService.ts";
 import * as ProjectSetupScriptRunner from "../project/ProjectSetupScriptRunner.ts";
 import * as ProviderAuthService from "../provider/ProviderAuthService.ts";
@@ -1805,6 +1806,18 @@ export const layer: Layer.Layer<
           ? ""
           : restartCancelledBackgroundWorkNote(restartCancelledWork),
         stoppedTasks.length === 0 ? "" : stoppedDelegatedTasksNote(stoppedTasks),
+        // Fork patch 35: saved memories whose triggers match this turn.
+        yield* MemoryTriggers.turnStartNote({
+          thread: projection.thread,
+          run,
+          cwd: resolvedRuntimePolicy.cwd,
+          userText: providerMessage.text,
+          prompted:
+            !manualResume &&
+            !noteContinuation &&
+            !slashCommand &&
+            !compactionMessageIds().has(run.userMessageId),
+        }),
       ]
         .filter((part) => part !== "")
         .join("\n\n");

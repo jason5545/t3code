@@ -111,6 +111,8 @@ import * as McpHttpServer from "./mcp/McpHttpServer.ts";
 import * as HideEphemeralThreads from "./mcp/hideEphemeralThreads.ts";
 import * as MachineRelay from "./mcp/toolkits/environment/machineRelay.ts";
 import * as EphemeralThreadSignals from "./orchestration-v2/EphemeralThreadSignals.ts";
+import * as MemoryTriggers from "./memoryTriggers/MemoryTriggers.ts";
+import * as MemoryTriggerObserver from "./memoryTriggers/observer.ts";
 import * as PeerForwarding from "./peer/PeerForwarding.ts";
 import * as RemoteDelegation from "./peer/RemoteDelegation.ts";
 import * as PeerClientPairing from "./peer/PeerClientPairing.ts";
@@ -834,6 +836,9 @@ const layerRuntimeCoreDependenciesBase = Layer.mergeAll(
     }),
   ).pipe(Layer.provide(OrchestrationMilestones.layer), Layer.provide(ProjectionStoreV2.layer)),
   ProviderUsageLimitsIngestion.layer,
+  // Fork patch 35: other providers' tool steps queue memory hints. The event sink memoizes
+  // by reference, so this is the orchestrator's own.
+  MemoryTriggerObserver.layer.pipe(Layer.provide(RuntimeLayer.layerEventSink)),
   layerProviderInstallationRefresh,
   ProviderInstallation.layer,
   ReplayMarkers.layer,
@@ -897,7 +902,17 @@ const layerRuntimeCoreDependenciesBase = Layer.mergeAll(
   // reference, so the runtime layer shares it.
   // Fork patch 11: EphemeralThreadSignals rides along, below the orchestration layers so the
   // session manager and the ephemeral purge share one queue (the pipe takes 20 arguments).
-  Layer.provideMerge(Layer.merge(ProviderInstallationGate.layer, EphemeralThreadSignals.layer)),
+  Layer.provideMerge(
+    Layer.mergeAll(
+      ProviderInstallationGate.layer,
+      EphemeralThreadSignals.layer,
+      // Fork patch 35: the turn start and the Claude adapter read it as optional.
+      MemoryTriggers.layer.pipe(
+        Layer.provide(ExtensionStore.layer),
+        Layer.provide(layerServerSettings),
+      ),
+    ),
+  ),
   // Provider hydration builds the Claude runner, which reports agents to the same scanner the
   // terminal and preview layers share.
   Layer.provideMerge(layerPortScanner),

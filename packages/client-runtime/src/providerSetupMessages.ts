@@ -18,6 +18,9 @@ const EXACT: Readonly<Record<string, string>> = {
   "Ephemeral thread watcher": "無痕對話監看",
   "Keeps ephemeral threads out of this device's storage and window title.":
     "讓無痕對話不留在這部裝置的儲存空間和視窗標題裡。",
+  "Memory triggers": "記憶觸發",
+  "Sends a one-line hint of a saved memory whose triggers match the message or a tool call, and the memory_trigger_test tool that checks triggers against past conversations.":
+    "訊息或工具呼叫符合已存記憶的觸發條件時，送出那則記憶的一行提示；另附 memory_trigger_test 工具，用過去的對話檢查觸發條件。",
   "Extension manager": "擴充功能管理",
   "This list, and loading the extensions you install.": "這份清單，以及載入你安裝的擴充功能。",
   "The server could not be reached.": "無法連到伺服器。",

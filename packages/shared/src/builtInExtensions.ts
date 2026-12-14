@@ -34,6 +34,12 @@ const BUILT_IN = {
     patch: 11,
     required: true,
   },
+  "memory-triggers": {
+    title: "Memory triggers",
+    description:
+      "Sends a one-line hint of a saved memory whose triggers match the message or a tool call, and the memory_trigger_test tool that checks triggers against past conversations.",
+    patch: 35,
+  },
   "extension-manager": {
     title: "Extension manager",
     description: "This list, and loading the extensions you install.",
