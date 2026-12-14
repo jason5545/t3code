@@ -17,7 +17,7 @@ describe("claudeRateLimitEventToUpdate (fork)", () => {
         {
           id: "seven_day_fable",
           kind: "weekly",
-          label: "Weekly · Fable",
+          label: "Fable",
           usedPercent: 40,
           windowDurationMins: 10080,
           model: "Fable",
@@ -62,7 +62,7 @@ describe("claudeRateLimitEventToUpdate (fork)", () => {
         {
           id: "seven_day_fable",
           kind: "weekly",
-          label: "Weekly · Fable",
+          label: "Fable",
           usedPercent: 0,
           windowDurationMins: 10080,
           model: "Fable",

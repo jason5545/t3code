@@ -1,4 +1,4 @@
-// @effect-diagnostics nodeBuiltinImport:off globalConsole:off - Signing is an electron-builder hook.
+// oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console -- Signing is an electron-builder hook.
 import * as NodeChildProcess from "node:child_process";
 import * as NodeURL from "node:url";
 import { sign as signApplication, type SignOptions } from "@electron/osx-sign";

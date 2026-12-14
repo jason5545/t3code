@@ -1,4 +1,4 @@
-// @effect-diagnostics nodeBuiltinImport:off - hashes downloads and resolves module file URLs.
+// oxlint-disable effecttsgo/node-builtin-import -- hashes downloads and resolves module file URLs.
 import * as NodeCrypto from "node:crypto";
 import * as NodeURL from "node:url";
 

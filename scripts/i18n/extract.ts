@@ -1,4 +1,4 @@
-// @effect-diagnostics nodeBuiltinImport:off globalConsole:off - A command-line report run with node.
+// oxlint-disable effecttsgo/node-builtin-import, effecttsgo/global-console -- A command-line report run with node.
 /**
  * Lists interface text the zh-TW catalog lacks, by the build plugin's rules. Run after syncing
  * upstream: no flag for a summary, `--json out.json` for missing keys with context, `--stale`

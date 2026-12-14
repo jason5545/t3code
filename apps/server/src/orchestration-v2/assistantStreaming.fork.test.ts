@@ -4,7 +4,7 @@ import * as DateTime from "effect/DateTime";
 import { makeAssistantStreamingFilter } from "./assistantStreaming.ts";
 import type * as ProviderAdapter from "@t3tools/provider-core/server/ProviderAdapter";
 
-const reasoning = (text: string, streaming = true): ProviderAdapter.ProviderAdapterV2Event => ({
+const reasoning = (text: string, streaming = true): ProviderAdapter.ProviderAdapterEvent => ({
   type: "turn_item.updated",
   driver: ProviderDriverKind.make("codex"),
   turnItem: {

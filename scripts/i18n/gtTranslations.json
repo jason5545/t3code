@@ -35608,5 +35608,625 @@
   "The frontend server identity has changed": "前端伺服器的身分已變更",
   "Trust this frontend server?": "信任此前端伺服器？",
   "Plain HTTP can expose your code and hot reload traffic. Use HTTPS or Tailscale on shared networks.": "未加密的 HTTP 可能洩露你的程式碼和熱重新載入的流量。在共用網路上請使用 HTTPS 或 Tailscale。",
-  "Compare this fingerprint with the one printed in the server terminal. Only continue if they match and you trust the network.": "請將這個指紋與伺服器終端機印出的指紋比對。只有兩者一致、而且你信任這個網路時才繼續。"
+  "Compare this fingerprint with the one printed in the server terminal. Only continue if they match and you trust the network.": "請將這個指紋與伺服器終端機印出的指紋比對。只有兩者一致、而且你信任這個網路時才繼續。",
+  "This model accepts audio. You can turn on raw audio in Voice settings.": "此模型支援音訊。你可以在語音設定中開啟原始音訊。",
+  "Record audio": "錄音",
+  "Attach a recording instead of transcribing it when the model supports audio.": "模型支援音訊時，直接附加錄音，不轉成文字。",
+  "Raw audio": "原始音訊",
+  "Comments must be anchored to a line within the diff.": "留言必須固定在差異中的某一行。",
+  "Check project and base branch": "檢查專案和基礎分支",
+  "[\"Prepare context while the agent works with \",[\"providers\"],\". For \",[\"openCode\"],\", changes apply the next time T3 Code starts the server. In Codex tests, pauses fell from 7–8 seconds to about 20 ms. Codex requires remote compaction v2 and applies changes on the next turn.\"]": [
+    "代理程式使用 ",
+    ["providers"],
+    " 工作時，先在背景準備上下文。",
+    ["openCode"],
+    " 的變更在 T3 Code 下次啟動伺服器時生效。在 Codex 測試中，停頓從 7–8 秒降到約 20 毫秒。Codex 需要遠端壓縮 v2，變更在下一回合生效。"
+  ],
+  "macOS can include local agents and their tools in T3 Code’s memory total.": "macOS 可能會把本機代理程式及其工具使用的記憶體算進 T3 Code 的記憶體總量。",
+  "[\"Local agents and their tools use about \",[\"usage\"],\". macOS can include this in T3 Code’s memory total.\"]": [
+    "本機代理程式及其工具約使用 ",
+    ["usage"],
+    "。macOS 可能會把這部分算進 T3 Code 的記憶體總量。"
+  ],
+  "Agent access for 24h": "代理程式可存取 24 小時",
+  "Hidden from agent": "對代理程式隱藏",
+  "Cached": "已快取",
+  "[\"Waiting on you · \",[\"tasks\"]]": ["等你處理 · ", ["tasks"]],
+  "Issue": "Issue",
+  "Configure…": "設定…",
+  "Restore bundled frontend": "還原內建前端",
+  "Return to the main window to start a side chat.": "回到主視窗再開始側邊對話。",
+  "This folder's name ends in whitespace, which project paths cannot keep. Rename the folder, then choose it again.": "這個資料夾名稱結尾有空白，專案路徑無法保留。請重新命名資料夾後再選一次。",
+  "[\"Add panel surface (\",[\"shortcut\"],\")\"]": ["新增面板（", ["shortcut"], "）"],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" \",[\"term\",\"select\",{\"cr\":\"change request\",\"mr\":\"merge request\",\"other\":\"pull request\"}]],\"other\":[[\"count\"],\" \",[\"term\",\"select\",{\"cr\":\"change requests\",\"mr\":\"merge requests\",\"other\":\"pull requests\"}]]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          ["count"],
+          " 個 ",
+          [
+            "term",
+            "select",
+            {
+              "cr": "變更要求",
+              "mr": "merge request",
+              "other": "pull request"
+            }
+          ]
+        ]
+      }
+    ]
+  ],
+  "Find in terminal": "在終端機中尋找",
+  "File excerpt": "檔案片段",
+  "[\"Image attachment, \",[\"name\"],\", \",[\"size\"],\", \",[\"status\"]]": [
+    "圖片附件，",
+    ["name"],
+    "，",
+    ["size"],
+    "，",
+    ["status"]
+  ],
+  "[\"Save to composer (\",[\"shortcut\"],\")\"]": ["儲存到輸入區（", ["shortcut"], "）"],
+  "[\"Save and send (\",[\"shortcut\"],\")\"]": ["儲存並傳送（", ["shortcut"], "）"],
+  "Resize command output": "調整指令輸出高度",
+  "Stop voice input": "停止語音輸入",
+  "Esc discards the recording": "按 Esc 放棄錄音",
+  "Press the microphone to start dictating.": "按下麥克風開始聽寫。",
+  "[\"Turn off \",[\"server\"],\" for agents in T3 Code\"]": [
+    "在 T3 Code 中為代理程式停用 ",
+    ["server"]
+  ],
+  "Turn off": "停用",
+  "[\"Turn \",[\"server\"],\" back on for agents in T3 Code\"]": [
+    "在 T3 Code 中為代理程式重新啟用 ",
+    ["server"]
+  ],
+  "No messages yet": "還沒有訊息",
+  "Waiting on you": "等你處理",
+  "No mic found": "找不到麥克風",
+  "Local checkout or worktree": "本機 checkout 或 worktree",
+  "Quote selection in composer": "在輸入區引用選取內容",
+  "Comment on selection": "對選取內容留言",
+  "[{\"i\":1,\"v\":\"v\"},\" wants to merge into \",{\"i\":2,\"v\":\"v\"}]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 想要合併到 ",
+    {
+      "i": 2,
+      "v": "v"
+    }
+  ],
+  "You approved": "你已核准",
+  "Without write access, your approval is visible but doesn't count toward required reviews.": "沒有寫入權限時，你的核准會顯示出來，但不計入必要的審查。",
+  "[\"linked\",\" \",{\"i\":1,\"v\":\"v\"}]": [
+    "已連結",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    }
+  ],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" linked\"],\"other\":[[\"count\"],\" linked\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已連結 ", ["count"], " 個"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" open\"],\"other\":[[\"count\"],\" open\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個開啟中"]
+      }
+    ]
+  ],
+  "Copy other": "複製其他",
+  "Ready to merge": "可以合併",
+  "[[\"position\"],\" of \",[\"count\"]]": ["第 ", ["position"], " 個，共 ", ["count"], " 個"],
+  "Recent threads": "最近對話",
+  "Release to open": "放開以開啟",
+  "Threads you archive stay here and can be restored at any time.": "封存的對話會留在這裡，隨時可以還原。",
+  "Archive a thread": "封存對話",
+  "From its menu in the sidebar.": "從側邊欄的對話選單封存。",
+  "Cleared from Settled.": "已從「已結案」清除。",
+  "Tablet": "平板電腦",
+  "Bot": "機器人",
+  "[[\"count\",\"plural\",{\"one\":\"second\",\"other\":\"seconds\"}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": "秒"
+      }
+    ]
+  ],
+  "Recent Threads: Next": "最近對話：下一個",
+  "Recent Threads: Previous": "最近對話：上一個",
+  "Chat: Cite Selection": "聊天：引用選取內容",
+  "Turn off boring sidebar": "關閉簡潔側邊欄",
+  "Turn on boring sidebar": "開啟簡潔側邊欄",
+  "In the sidebar, choose Add to group… or Move to group… (under Organize if shown). Forks and agent-started threads join automatically. Subagents stay separate.": "在側邊欄選擇「加入群組…」或「移到群組…」（有「整理」時在它底下）。fork 和代理程式啟動的對話會自動加入，子代理程式則分開。",
+  "beta group related threads sidebar machines add to group move to group organize by topic projects forks subagents": "測試版 群組 相關 對話 側邊欄 機器 加入群組 移到群組 依主題整理 專案 fork 子代理程式",
+  "Tint a thread group and its threads with the group's icon color.": "用群組圖示的顏色為對話群組及其對話上色。",
+  "Group color background": "群組顏色背景",
+  "beta thread group tint colour background highlight sidebar": "測試版 對話 群組 上色 顏色 背景 醒目 側邊欄",
+  "Show a predicted next message in the empty composer after a turn, for providers that support it. Tab uses it on web and desktop, Space on mobile. Each is an extra cached request on your plan. Open threads may need a restart to pick up a change.": "支援的供應商會在每回合結束後，在空白輸入區顯示預測的下一則訊息。網頁和桌面版按 Tab 採用，行動版按空白鍵。每次預測都會在你的方案上多一次快取請求。已開啟的對話可能要重新啟動才會套用變更。",
+  "Background compaction": "背景壓縮",
+  "Default actions": "預設動作",
+  "Inherited by every project on this environment unless overridden.": "這個環境的每個專案都會沿用，除非另外覆寫。",
+  "Runs in each project's checkout or worktree, with an optional shortcut.": "在每個專案的 checkout 或 worktree 中執行，可設定快速鍵。",
+  "Runs in this checkout or its worktree, with an optional shortcut.": "在此 checkout 或其 worktree 中執行，可設定快速鍵。",
+  "Reaches every repository your Atlassian account can.": "可存取你的 Atlassian 帳號能存取的所有存放庫。",
+  "This setting no longer exists in the T3 Code version this environment runs.": "此環境執行的 T3 Code 版本中已不再有此設定。",
+  "No scheduled tasks yet": "還沒有排程工作",
+  "A task runs a prompt on a schedule, in a project checkout or a new worktree, and shows up in the sidebar as a thread when it runs.": "排程工作會依排程在專案 checkout 或新的 worktree 中執行提示，執行時以對話出現在側邊欄。",
+  "How a run works": "執行方式",
+  "On schedule": "依排程",
+  "The task starts at its time as long as the environment is running.": "只要環境在執行，工作就會準時開始。",
+  "In its workspace": "在自己的工作區中",
+  "A project checkout or a fresh worktree, with the model you chose.": "專案 checkout 或新的 worktree，使用你選的模型。",
+  "As a thread": "以對話呈現",
+  "It lands in the sidebar as a thread, like any other run.": "它會像其他執行一樣，以對話出現在側邊欄。",
+  "Start from an example": "從範例開始",
+  "Daily at 02:00": "每天 02:00",
+  "Nightly dependency check": "每晚檢查相依套件",
+  "Update outdated dependencies and open a PR if tests pass.": "更新過時的相依套件，測試通過就開 PR。",
+  "Weekdays at 09:30": "工作日 09:30",
+  "Triage new issues": "分類新 issue",
+  "Label and summarize issues opened since yesterday.": "替昨天以來開的 issue 加標籤並摘要。",
+  "Every 6 hours": "每 6 小時",
+  "Watch flaky tests": "盯著不穩定的測試",
+  "Rerun the flaky suite and report tests that failed twice.": "重新執行不穩定的測試套件，回報失敗兩次的測試。",
+  "Sign in below for the best experience": "在下方登入以獲得最佳體驗",
+  "Sign in with Google": "使用 Google 登入",
+  "Sign in with email": "使用電子郵件登入",
+  "Sign in with a passkey": "使用通行密鑰登入",
+  "Could not sign in": "無法登入",
+  "Try again, or skip for now.": "請重試，或先略過。",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" MCP server needs attention\"],\"other\":[[\"count\"],\" MCP servers need attention\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " 個 MCP 伺服器需要處理"],
+        "other": [["count"], " 個 MCP 伺服器需要處理"]
+      }
+    ]
+  ],
+  "[[\"provider\"],\" needs a sign-in\"]": [["provider"], " 需要登入"],
+  "[\"Failed to start in \",[\"provider\"]]": ["在 ", ["provider"], " 中啟動失敗"],
+  "[\"Remove \",[\"server\"],\" from T3 Code\"]": ["從 T3 Code 中移除 ", ["server"]],
+  "Agents in T3 Code will stop loading this server. The original config stays in place. You can turn it back on under Found in your agents.": "T3 Code 中的代理程式會停止載入這個伺服器，原本的設定不會動。之後可以在「在你的代理程式中找到」重新開啟。",
+  "T3 Code signs out unless another configuration uses this sign-in.": "除非有其他設定使用這個登入，否則 T3 Code 會登出。",
+  "Streaming": "串流",
+  "This model can transcribe speech while you record.": "這個模型可以邊錄音邊轉錄。",
+  "Transcribe while recording. Either way, the draft updates after you stop. Turn off to transcribe after stopping, which may help when transcription falls behind.": "邊錄音邊轉錄。不論是否開啟，草稿都要停止錄音後才會更新。關閉後改成停止錄音後才轉錄，轉錄跟不上時可能有幫助。",
+  "Not downloaded": "未下載",
+  "[\"Your first dictation uses \",[\"label\"],\", so audio stays on this computer.\"]": [
+    "第一次聽寫會使用 ",
+    ["label"],
+    "，音訊會留在這台電腦上。"
+  ],
+  "Recognition": "辨識",
+  "beta compact compaction context window summarize pause codex claude pi opencode": "測試版 壓縮 上下文 上下文視窗 摘要 停頓 compact compaction codex claude pi opencode",
+  "tab complete autocomplete completion predict next prompt message claude codex ghost text": "tab complete autocomplete 自動完成 預測 下一則提示 下一則訊息 claude codex ghost text 預覽文字",
+  "Reset suggest next prompt to default": "將建議下一則提示重設為預設值",
+  "[\"Update \",[\"providers\",\"plural\",{\"one\":[[\"providers\"],\" provider\"],\"other\":[[\"providers\"],\" providers\"]}],\" on \",[\"machines\",\"plural\",{\"one\":[[\"machines\"],\" machine\"],\"other\":[[\"machines\"],\" machines\"]}]]": [
+    "在 ",
+    [
+      "machines",
+      "plural",
+      {
+        "other": [["machines"], " 台機器"]
+      }
+    ],
+    " 上更新 ",
+    [
+      "providers",
+      "plural",
+      {
+        "other": [["providers"], " 個供應商"]
+      }
+    ]
+  ],
+  "Other output": "其他輸出",
+  "Could not open the thread window": "無法開啟對話視窗",
+  "This browser tab is in the main window": "此瀏覽器分頁位於主視窗",
+  "Return to main window to view browser": "回到主視窗檢視瀏覽器",
+  "Thread: Pop Out into Window": "對話：在獨立視窗開啟",
+  "Open a thread in its own window, from its title or right-click menu.": "從對話標題或右鍵選單，在獨立視窗開啟對話。",
+  "Close right panel": "關閉右側面板",
+  "Resize image attachments": "縮小圖片附件",
+  "Scale attached images to at most 2000px on the longest edge. Turn off to keep original dimensions up to 10 MB; some providers reject oversized images in long threads. Saved on this device.": "將附加圖片的長邊縮到最多 2000px。關閉則保留原始尺寸（10 MB 以內）；部分供應商會在長對話中拒收過大的圖片。只儲存在此裝置。",
+  "Reset image attachment resizing to default": "將縮小圖片附件重設為預設值",
+  "downscale scale 2000px original full resolution photo screenshot upload composer": "縮小 縮放 2000px 原圖 原始解析度 照片 截圖 上傳 輸入區",
+  "[\"Copy \",[\"term\",\"select\",{\"cr\":\"change request\",\"mr\":\"MR\",\"other\":\"PR\"}],\" link\"]": [
+    "複製 ",
+    [
+      "term",
+      "select",
+      {
+        "cr": "變更要求",
+        "mr": "MR",
+        "other": "PR"
+      }
+    ],
+    " 連結"
+  ],
+  "[[\"term\",\"select\",{\"cr\":\"Change request\",\"mr\":\"MR\",\"other\":\"PR\"}],\" link copied\"]": [
+    "已複製 ",
+    [
+      "term",
+      "select",
+      {
+        "cr": "變更要求",
+        "mr": "MR",
+        "other": "PR"
+      }
+    ],
+    " 連結"
+  ],
+  "File path copied": "已複製檔案路徑",
+  "Failed to copy file path": "複製檔案路徑失敗",
+  "Clipboard API is unavailable while copying browser URL.": "複製瀏覽器 URL 時無法使用剪貼簿 API。",
+  "Failed to copy browser URL to the clipboard.": "無法將瀏覽器 URL 複製到剪貼簿。",
+  "Copy browser URL": "複製瀏覽器 URL",
+  "Browser URL copied": "已複製瀏覽器 URL",
+  "Failed to copy browser URL": "複製瀏覽器 URL 失敗",
+  "Clipboard API is unavailable while copying issue link.": "複製 issue 連結時無法使用剪貼簿 API。",
+  "Failed to copy issue link to the clipboard.": "無法將 issue 連結複製到剪貼簿。",
+  "Copy issue link": "複製 issue 連結",
+  "Issue link copied": "已複製 issue 連結",
+  "Failed to copy issue link": "複製 issue 連結失敗",
+  "Clipboard API is unavailable while copying folder path.": "複製資料夾路徑時無法使用剪貼簿 API。",
+  "Failed to copy folder path to the clipboard.": "無法將資料夾路徑複製到剪貼簿。",
+  "Copy folder path": "複製資料夾路徑",
+  "Folder path copied": "已複製資料夾路徑",
+  "Failed to copy folder path": "複製資料夾路徑失敗",
+  "Clipboard API is unavailable while copying commit SHA.": "複製提交 SHA 時無法使用剪貼簿 API。",
+  "Failed to copy commit SHA to the clipboard.": "無法將提交 SHA 複製到剪貼簿。",
+  "Copy commit SHA": "複製提交 SHA",
+  "Commit SHA copied": "已複製提交 SHA",
+  "Failed to copy commit SHA": "複製提交 SHA 失敗",
+  "Copy Link: Right Panel or Thread": "複製連結：右側面板或對話",
+  "Waits for the current turn to finish, then starts a new turn.": "等目前回合結束，再開始新的回合。",
+  "Steer or start": "引導或開始",
+  "Steers the current turn when it can take new input. Otherwise works like Queue, which starts a new turn when the thread is idle.": "目前回合能接收新輸入時就引導；否則跟「加入佇列」一樣，等對話閒置再開始新的回合。",
+  "Delivery": "傳送方式",
+  "[\"Checking access on \",[\"target\"],\"…\"]": ["正在檢查 ", ["target"], " 的存取權…"],
+  "[[\"target\"],\" is turned off in this app.\"]": [["target"], " 在這個 App 中已關閉。"],
+  "Turn it on to link without a pairing code.": "開啟後就能不用配對碼直接連結。",
+  "[\"Connecting to \",[\"target\"],\"…\"]": ["正在連線到 ", ["target"], "…"],
+  "[[\"target\"],\" has not approved this device yet.\"]": [["target"], " 尚未核准此裝置。"],
+  "[\"Could not connect to \",[\"target\"],\".\"]": ["無法連線到 ", ["target"], "。"],
+  "[[\"target\"],\" is not online in T3 Code.\"]": [["target"], " 目前沒有在 T3 Code 上線。"],
+  "Start T3 Code there, then reconnect to link without a pairing code.": "請在那台電腦啟動 T3 Code，再重新連線，就能不用配對碼直接連結。",
+  "[\"Your session on \",{\"i\":1,\"v\":\"v\"},\" cannot create pairing codes.\"]": [
+    "你在 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 上的工作階段無法建立配對碼。"
+  ],
+  "Use a pairing code instead": "改用配對碼",
+  "optional": "選填",
+  "Gate script": "前置檢查指令碼",
+  "Runs before each scheduled run. The agent starts only if it exits 0.": "每次排程執行前先跑。結束代碼為 0 時才會啟動代理程式。",
+  "Share with guest…": "與訪客共用…",
+  "Delete…": "刪除…",
+  "Hand off": "交接",
+  "[\"Pull requests: \",[\"count\"]]": ["Pull request：", ["count"]],
+  "[\"Queued (#\",[\"position\"],\", \",[\"state\",\"select\",{\"locked\":\"locked\",\"mergeable\":\"ready to merge\",\"other\":\"awaiting checks\",\"queued\":\"waiting\",\"unmergeable\":\"cannot merge\"}],\")\"]": [
+    "佇列中（#",
+    ["position"],
+    "，",
+    [
+      "state",
+      "select",
+      {
+        "locked": "已鎖定",
+        "mergeable": "可合併",
+        "other": "等待檢查",
+        "queued": "等待中",
+        "unmergeable": "無法合併"
+      }
+    ],
+    "）"
+  ],
+  "[\"Interrupt (\",[\"shortcut\"],\")\"]": ["中斷（", ["shortcut"], "）"],
+  "[\"Input: \",[\"tokens\"],\", \",[\"cached\"],\" cached\"]": [
+    "輸入：",
+    ["tokens"],
+    "，",
+    ["cached"],
+    " 已快取"
+  ],
+  "[\"Input: \",[\"tokens\"]]": ["輸入：", ["tokens"]],
+  "[\"Output: \",[\"tokens\"]]": ["輸出：", ["tokens"]],
+  "None selected": "未選取",
+  "Labs features are not stable": "實驗功能還不穩定",
+  "Everything in Labs is still being built. Features here can change, break, or go away in any update, and some act on your threads and machines.": "實驗功能裡的東西都還在開發。這些功能可能在任何一次更新中改變、壞掉或移除，有些會動到你的對話和電腦。",
+  "Turn on only what you want to try. You can turn any of them off here later.": "只開啟你想試的功能，之後隨時可以在這裡關掉。",
+  "I understand": "我了解",
+  "Couldn't save. Try again.": "無法儲存，請再試一次。",
+  "No matching archived threads": "沒有符合的已封存對話",
+  "Try another title, project, or environment.": "換個標題、專案或環境試試。",
+  "This copy can’t install updates. Run the AppImage directly or install the .deb on Ubuntu or Debian.": "這個副本無法安裝更新。請直接執行 AppImage，或在 Ubuntu、Debian 上安裝 .deb。",
+  "Open downloads": "開啟下載頁面",
+  "[\"Update T3 Code to \",[\"version\"],\" manually on this machine.\"]": [
+    "請在這台電腦上手動將 T3 Code 更新到 ",
+    ["version"],
+    "。"
+  ],
+  "[[\"label\"],\" (optional)\"]": [["label"], "（選填）"],
+  "Open threads at your last message": "從你最後一則訊息開啟對話",
+  "Opening threads": "開啟對話",
+  "Show your last message at the top with the reply below it, instead of jumping to the end.": "開啟時把你最後一則訊息放在頂端、回覆接在下方，而不是跳到最底。",
+  "Reset open threads at your last message to default": "將「從你最後一則訊息開啟對話」重設為預設值",
+  "scroll position anchor jump bottom end last message reply start reading": "捲動 位置 錨點 跳到 底部 最後 最後訊息 回覆 開頭 閱讀",
+  "Loading skipped items…": "正在載入略過的項目…",
+  "Load skipped items": "載入略過的項目",
+  "Edit group": "編輯群組",
+  "Change the group's name, icon, and color.": "變更群組的名稱、圖示和顏色。",
+  "Remove icon": "移除圖示",
+  "Objects": "物品",
+  "Places": "地點",
+  "Work and tech": "工作與技術",
+  "Ideas and status": "想法與狀態",
+  "Fun and life": "娛樂與生活",
+  "[[\"count\",\"plural\",{\"one\":[\"Wrote \",[\"count\"],\" T3 feedback report\"],\"other\":[\"Wrote \",[\"count\"],\" T3 feedback reports\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已寫 ", ["count"], " 份 T3 意見回饋"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Tried to write \",[\"count\"],\" T3 feedback report\"],\"other\":[\"Tried to write \",[\"count\"],\" T3 feedback reports\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["嘗試寫 ", ["count"], " 份 T3 意見回饋"]
+      }
+    ]
+  ],
+  "[[\"status\",\"select\",{\"completed\":\"Wrote T3 feedback\",\"declined\":\"Declined to write T3 feedback\",\"failed\":\"Failed to write T3 feedback\",\"inProgress\":\"Writing T3 feedback\",\"other\":\"Writing T3 feedback\",\"stopped\":\"Stopped writing T3 feedback\"}]]": [
+    [
+      "status",
+      "select",
+      {
+        "completed": "已寫 T3 意見回饋",
+        "declined": "已拒絕寫 T3 意見回饋",
+        "failed": "寫 T3 意見回饋失敗",
+        "inProgress": "正在寫 T3 意見回饋",
+        "other": "正在寫 T3 意見回饋",
+        "stopped": "已停止寫 T3 意見回饋"
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Searched T3 tools \",[\"count\"],\" time\"],\"other\":[\"Searched T3 tools \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已搜尋 T3 工具 ", ["count"], " 次"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Tried to search T3 tools \",[\"count\"],\" time\"],\"other\":[\"Tried to search T3 tools \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["嘗試搜尋 T3 工具 ", ["count"], " 次"]
+      }
+    ]
+  ],
+  "[[\"status\",\"select\",{\"completed\":\"Searched T3 tools\",\"declined\":\"Declined to search T3 tools\",\"failed\":\"Failed to search T3 tools\",\"inProgress\":\"Searching T3 tools\",\"other\":\"Searching T3 tools\",\"stopped\":\"Stopped searching T3 tools\"}]]": [
+    [
+      "status",
+      "select",
+      {
+        "completed": "已搜尋 T3 工具",
+        "declined": "已拒絕搜尋 T3 工具",
+        "failed": "搜尋 T3 工具失敗",
+        "inProgress": "正在搜尋 T3 工具",
+        "other": "正在搜尋 T3 工具",
+        "stopped": "已停止搜尋 T3 工具"
+      }
+    ]
+  ],
+  "[\"Could not upload '\",[\"name\"],\"'. Check the connection and retry.\"]": [
+    "無法上傳「",
+    ["name"],
+    "」。請檢查連線後重試。"
+  ],
+  "Tap another line to select a range": "點一下另一行以選擇範圍",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" line\"],\"other\":[[\"count\"],\" lines\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 行"]
+      }
+    ]
+  ],
+  "Quoted in draft": "已引用到草稿",
+  "[\"Welcome to \",[\"product\"]]": ["歡迎使用 ", ["product"]],
+  "Sign in once to connect to all your computers.": "登入一次，就能連線到你所有的電腦。",
+  "Connect locally instead": "改用本機連線",
+  "Pair with a QR code or address": "用 QR Code 或位址配對",
+  "Connect to all your computers automatically.": "自動連線到你所有的電腦。",
+  "[\"On desktop, open Sharing & access or run \",[\"command\"],\".\"]": [
+    "在電腦版開啟「共用與存取」，或執行 ",
+    ["command"],
+    "。"
+  ],
+  "Or enter the address and code": "或輸入位址和配對碼",
+  "Enable dictation": "啟用聽寫",
+  "[\"Ready on \",[\"environment\"]]": ["已在 ", ["environment"], " 上就緒"],
+  "[\"Recommended for \",[\"language\"],\" · \",[\"size\"]]": [
+    "建議用於",
+    ["language"],
+    " · ",
+    ["size"]
+  ],
+  "On-device transcription": "裝置端轉錄",
+  "Models, cloud providers, and microphones": "模型、雲端供應商和麥克風",
+  "Choose an environment under Transcribe on to manage its models and cloud provider.": "在「轉錄位置」選一個環境，就能管理它的模型和雲端供應商。",
+  "Microphones": "麥克風",
+  "Models, cloud providers, microphones, and read aloud": "模型、雲端供應商、麥克風和朗讀",
+  "[\"Download \",[\"model\"]]": ["下載 ", ["model"]],
+  "[\"Delete \",[\"model\"],\"?\"]": ["刪除 ", ["model"], "？"],
+  "[\"This removes the model from \",[\"environment\"],\". If it’s linked, the original file stays on disk.\"]": [
+    "這會從 ",
+    ["environment"],
+    " 移除模型。如果是連結的模型，原始檔案會留在磁碟上。"
+  ],
+  "[[\"environment\"],\" will stop using \",[\"path\"],\". The file stays on disk.\"]": [
+    ["environment"],
+    " 會停止使用 ",
+    ["path"],
+    "。檔案會留在磁碟上。"
+  ],
+  "[[\"environment\"],\" will free \",[\"size\"],\" and need to download it again to use it.\"]": [
+    ["environment"],
+    " 會釋出 ",
+    ["size"],
+    "，之後要使用得重新下載。"
+  ],
+  "[\"Delete \",[\"model\"]]": ["刪除 ", ["model"]],
+  "Space to use": "按空白鍵採用",
+  "[[\"preview\"],\", turned off\"]": [["preview"], "，已停用"],
+  "[[\"statusLabel\"],\". It runs on its own and cannot take messages.\"]": [
+    ["statusLabel"],
+    "。它獨立執行，無法接收訊息。"
+  ],
+  "Select all that apply": "可複選",
+  "[[\"share\"],\" of tokens\"]": ["佔 token 的 ", ["share"]],
+  "[[\"count\",\"plural\",{\"one\":[[\"tokens\"],\" token\"],\"other\":[[\"tokens\"],\" tokens\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["tokens"], " token"]
+      }
+    ]
+  ],
+  "[\"Waiting on you · \",[\"kind\"]]": ["等你處理 · ", ["kind"]],
+  "[\"Waiting on you · \",{\"i\":1,\"v\":\"v\"}]": [
+    "等你處理 · ",
+    {
+      "i": 1,
+      "v": "v"
+    }
+  ],
+  "Copy thought": "複製思考內容",
+  "Select line": "選擇行",
+  "Select line range": "選擇行範圍",
+  "Clear line selection": "清除選取的行",
+  "background compaction": "背景壓縮",
+  "Could not update group": "無法更新群組",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" thread could not be updated\"],\"other\":[[\"count\"],\" threads could not be updated\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個對話無法更新"]
+      }
+    ]
+  ],
+  "New group": "新增群組",
+  "[\"Ungroup \",[\"name\"],\"?\"]": ["要解散群組「", ["name"], "」嗎？"],
+  "Long-press a thread. Choose More → Add to group, or More → Group if already grouped. Forks and agent-started threads join automatically. Subagents stay separate.": "長按對話，選「更多」→「加入群組」；已在群組中的選「更多」→「群組」。fork 和代理程式啟動的對話會自動加入，子代理程式則分開。",
+  "Long-press a thread. Under More (then Organize if shown), choose Add to group or Move to group. Forks and agent-started threads join automatically. Subagents stay separate.": "長按對話，在「更多」（有「整理」時再進「整理」）選「加入群組」或「移到群組」。fork 和代理程式啟動的對話會自動加入，子代理程式則分開。",
+  "[[\"count\",\"plural\",{\"one\":[[\"shown\"],\" thread\"],\"other\":[[\"shown\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["shown"], " 個對話"]
+      }
+    ]
+  ],
+  "Shows the group's threads.": "顯示群組裡的對話。",
+  "Hides the group's threads.": "隱藏群組裡的對話。",
+  "Threads in a group list together, also across projects and machines.": "同一個群組的對話會列在一起，跨專案、跨電腦也一樣。",
+  "Filter by project": "依專案篩選",
+  "Scale attached images to at most 2000px on the longest edge. Turn off to keep original dimensions up to 10 MB; some providers reject oversized images in long threads.": "將附加圖片的長邊縮到最多 2000px。關閉則保留原始尺寸（10 MB 以內）；部分供應商會在長對話中拒收過大的圖片。",
+  "attachments": "附件",
+  "resize image attachments": "縮小圖片附件",
+  "image resizing": "圖片縮小",
+  "downscale": "縮小",
+  "2000px": "2000px",
+  "full resolution": "原始解析度",
+  "original size": "原始尺寸",
+  "[\"Your session on \",[\"targetName\"],\" cannot create pairing codes.\"]": [
+    "你在 ",
+    ["targetName"],
+    " 上的工作階段無法建立配對碼。"
+  ],
+  "Only when a thread needs you": "只在對話需要你時",
+  "Approvals, questions and failures. Finished turns stay quiet.": "核准、提問和失敗。完成的回合不通知。",
+  "Couldn't update notifications": "無法更新通知",
+  "[\"Your choice is saved, but this device could not reach \",[\"product\"],\". It will apply the next time you open the app.\"]": [
+    "你的選擇已儲存，但此裝置連不到 ",
+    ["product"],
+    "，下次開啟 App 時會套用。"
+  ],
+  "Gate script (optional)": "前置檢查指令碼（選填）",
+  "Remove from queue?": "要移出佇列嗎？",
+  "Still being built": "仍在開發中",
+  "Features here can change or go away in any update.": "這些功能可能在任何一次更新中改變或移除。",
+  "Things can break": "可能會壞掉",
+  "Some act on your threads and machines, so expect rough edges.": "有些功能會動到你的對話和電腦，可能還不夠完善。",
+  "You stay in control": "由你掌控",
+  "Full swipe": "滑到底",
+  "Second button": "第二個按鈕",
+  "Swipe actions": "滑動動作",
+  "A full swipe runs the first button. Snooze opens a time picker.": "滑到底會執行第一個按鈕。「延後」會開啟時間選擇器。",
+  "Reset swipe actions": "重設滑動動作",
+  "[\"Opens the thread. Swipe left for \",[\"actions\"],\".\"]": [
+    "開啟對話。向左滑可使用：",
+    ["actions"],
+    "。"
+  ],
+  "Unread": "未讀",
+  "[\"Switch to \",[\"requestedApp\"],\"?\"]": ["切換到 ", ["requestedApp"], "？"],
+  "[\"Switching will close \",[\"runningApp\"],\". Commands in local terminals will stop, and running agents may be interrupted.\"]": [
+    "切換會關閉 ",
+    ["runningApp"],
+    "。本機終端機中的指令會停止，執行中的代理程式可能會被中斷。"
+  ],
+  "[\"Switch to \",[\"requestedApp\"]]": ["切換到 ", ["requestedApp"]],
+  "[\"Can't switch to \",[\"requestedApp\"]]": ["無法切換到 ", ["requestedApp"]],
+  "Check that the app is still installed and you have permission to open it.": "請確認這個 App 仍已安裝，而且你有權限開啟它。",
+  "[[\"runningApp\"],\" will close after this message. Open \",[\"requestedApp\"],\" yourself to continue.\"]": [
+    "這則訊息之後 ",
+    ["runningApp"],
+    " 會關閉，請自行開啟 ",
+    ["requestedApp"],
+    " 繼續。"
+  ],
+  "Check the releases page for updates.": "請到發布頁面看看有沒有更新。",
+  "This version of T3 Code does not support the database’s migration history. Use the build that last wrote to the database or install a compatible update.": "這個版本的 T3 Code 不支援此資料庫的遷移記錄。請使用最後寫入這個資料庫的版本，或安裝相容的更新。",
+  "[\"Version \",[\"version\"],\". Logs: \",[\"logDir\"]]": [
+    "版本 ",
+    ["version"],
+    "。記錄檔：",
+    ["logDir"]
+  ],
+  "If you extracted an AppImage, point your shortcut to the original AppImage or install the .deb on Ubuntu or Debian. If you used a package manager, update through it.": "如果你解壓縮了 AppImage，請將捷徑指向原始的 AppImage，或在 Ubuntu、Debian 上安裝 .deb。如果是用套件管理工具安裝，請透過它更新。"
 }

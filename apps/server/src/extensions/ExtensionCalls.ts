@@ -154,7 +154,7 @@ const make = Effect.fn("ExtensionCalls.make")(function* (
       readOnly: handler.readOnly === true,
       run: execute(
         label,
-        // @effect-diagnostics-next-line anyUnknownInErrorContext:off - a built-in may fail with anything; it becomes ExtensionCallFailed here
+        // oxlint-disable-next-line effecttsgo/any-unknown-in-error-context -- a built-in may fail with anything; it becomes ExtensionCallFailed here
         Effect.suspend(() => handler.call(request.input)).pipe(
           Effect.mapError(failed),
           Effect.provideContext(services),

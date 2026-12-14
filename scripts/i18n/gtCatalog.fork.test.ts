@@ -1,4 +1,4 @@
-// @effect-diagnostics nodeBuiltinImport:off - Compares the generator's output with the committed files.
+// oxlint-disable effecttsgo/node-builtin-import -- Compares the generator's output with the committed files.
 import * as NodeFS from "node:fs";
 
 import { expect, it } from "vite-plus/test";
