@@ -1,6 +1,5 @@
 import { useAtomSet } from "@effect/atom-react";
 import { Atom } from "effect/reactivity";
-import { m } from "../i18n/messages";
 import { thrownErrorMessage } from "@t3tools/client-runtime/errors";
 import { AuthProvidersManageScope } from "@t3tools/contracts";
 import {
@@ -9,7 +8,7 @@ import {
   squashAtomCommandFailure,
 } from "@t3tools/client-runtime/state/runtime";
 import { useRef, useState } from "react";
-import { T, useGT } from "gt-react";
+import { useMessages, T, useGT } from "gt-react";
 
 import { useEnvironmentProviders, useEnvironments } from "~/state/environments";
 import { serverEnvironment } from "~/state/server";
@@ -34,6 +33,7 @@ export const providerUpdateCheckFailedAtom = Atom.make(false).pipe(
 // `refreshModels` always drops the server's hour-long latest-version cache. `modelCatalogOnly`
 // drops it only when the model manifest changed.
 export function useCheckProviderUpdates() {
+  const m = useMessages();
   const gt = useGT();
   const { environments } = useEnvironments();
   const manageableIds = useEnvironmentsWithScope(environments, AuthProvidersManageScope);
@@ -85,6 +85,7 @@ export function useCheckProviderUpdates() {
 }
 
 export function useProviderUpdates() {
+  const m = useMessages();
   const { environments } = useEnvironments();
   const manageableIds = useEnvironmentsWithScope(environments, AuthProvidersManageScope);
   const providersByEnvironment = useEnvironmentProviders();
@@ -123,7 +124,7 @@ export function useProviderUpdates() {
         })),
       ),
     );
-    const view = quiet ? null : getProviderUpdateRunToastView(runs);
+    const view = quiet ? null : getProviderUpdateRunToastView(runs, m);
     if (view) {
       toastManager.add(
         stackedThreadToast({

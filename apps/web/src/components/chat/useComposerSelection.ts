@@ -226,15 +226,18 @@ export function useComposerSelection(input: ComposerSelectionInput) {
       entry?.driver,
       entry?.models.find((candidate) => candidate.slug === resolvedModel)?.capabilities,
     );
-    const modelChangeBlockReason = getStartedThreadModelChangeBlockReason({
-      hasStartedSession: activeRuntime !== null,
-      supportsProviderSwitchingViaHandoff,
-      currentModelSelection: activeThread.modelSelection,
-      currentProviderInstanceId: activeRuntime?.providerInstanceId ?? null,
-      nextModelSelection,
-      ephemeral: isEphemeralThreadShell(activeThread),
-      providers: providerStatuses,
-    });
+    const modelChangeBlockReason = getStartedThreadModelChangeBlockReason(
+      {
+        hasStartedSession: activeRuntime !== null,
+        supportsProviderSwitchingViaHandoff,
+        currentModelSelection: activeThread.modelSelection,
+        currentProviderInstanceId: activeRuntime?.providerInstanceId ?? null,
+        nextModelSelection,
+        ephemeral: isEphemeralThreadShell(activeThread),
+        providers: providerStatuses,
+      },
+      messages,
+    );
     if (modelChangeBlockReason) {
       toastManager.add({
         type: "warning",

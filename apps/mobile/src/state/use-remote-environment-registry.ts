@@ -4,12 +4,12 @@ import { useAtomValue } from "@effect/atom-react";
 import { Discovery } from "@t3tools/client-runtime/relay";
 import type { EnvironmentId } from "@t3tools/contracts";
 import * as Cause from "effect/Cause";
-import { msg, type Msg } from "gt-react-native";
+import { getMessages, useMessages, msg, type Msg, type M } from "gt-react-native";
 import { AsyncResult, Atom } from "effect/reactivity";
 import { type AtomCommandResult, runAtomCommand } from "@t3tools/client-runtime/state/runtime";
 
 import { hasCloudPublicConfig } from "../features/cloud/publicConfig";
-import { m } from "../i18n/messages";
+
 import { useConnectionController } from "../features/connection/useConnectionController";
 import { useRetryEnvironment } from "../features/connection/useRetryEnvironment";
 import { environmentPresentations } from "./presentation";
@@ -43,12 +43,13 @@ const connectionPairingUrlAtom = Atom.make("").pipe(
   Atom.withLabel("mobile:connection-pairing-url"),
 );
 
-const pendingConnectionErrorAtom = Atom.make<string | null>(null).pipe(
+type PendingConnectionError = string | { readonly resolve: (m: M) => string } | null;
+const pendingConnectionErrorAtom = Atom.make<PendingConnectionError>(null).pipe(
   Atom.keepAlive,
   Atom.withLabel("mobile:pending-connection-error"),
 );
 
-export function setPendingConnectionError(message: string | null): void {
+export function setPendingConnectionError(message: PendingConnectionError): void {
   appAtomRegistry.set(pendingConnectionErrorAtom, message);
 }
 
@@ -65,6 +66,7 @@ export async function pairEnvironment(
   // Fork patch 7: a tailnet suggestion pairs only if the address answers as that environment.
   suggestedEnvironmentId?: EnvironmentId,
 ): Promise<PairingOutcome> {
+  const m = await getMessages();
   const result = await runAtomCommand(
     appAtomRegistry,
     connectPairingUrlCommand,
@@ -75,11 +77,12 @@ export async function pairEnvironment(
     },
     { reportFailure: false },
   );
-  return pairingOutcome(result);
+  return pairingOutcome(result, m);
 }
 
 /** Fork patch 7: pairs an entry server a phone with no environment found. */
 export async function pairTailnetEntry(candidate: TailnetEntryCandidate): Promise<PairingOutcome> {
+  const m = await getMessages();
   return pairingOutcome(
     await runAtomCommand(
       appAtomRegistry,
@@ -87,10 +90,14 @@ export async function pairTailnetEntry(candidate: TailnetEntryCandidate): Promis
       { httpBaseUrl: candidate.httpBaseUrl, environmentId: candidate.environmentId },
       { reportFailure: false },
     ),
+    m,
   );
 }
 
-function pairingOutcome(result: AtomCommandResult<unknown, unknown>): PairingOutcome {
+function pairingOutcome(
+  result: AtomCommandResult<unknown, unknown>,
+  m: Awaited<ReturnType<typeof getMessages>>,
+): PairingOutcome {
   if (AsyncResult.isSuccess(result)) {
     appAtomRegistry.set(connectionPairingUrlAtom, "");
     return { ok: true, error: null };
@@ -183,7 +190,9 @@ export function useRemoteConnectionStatus() {
   const state = useWorkspaceConnectionState();
   const connectedEnvironments: ReadonlyArray<ConnectedEnvironmentSummary> =
     useWorkspaceEnvironments();
-  const pendingConnectionError = useAtomValue(pendingConnectionErrorAtom);
+  const pending = useAtomValue(pendingConnectionErrorAtom);
+  const m = useMessages();
+  const pendingConnectionError = typeof pending === "string" ? pending : pending?.resolve(m);
 
   return {
     connectedEnvironments,
@@ -193,6 +202,7 @@ export function useRemoteConnectionStatus() {
 }
 
 export function useRemoteConnections() {
+  const m = useMessages();
   const controller = useConnectionController();
   const connectionPairingUrl = useAtomValue(connectionPairingUrlAtom);
   const { connectedEnvironments, connectionError, connectionState } = useRemoteConnectionStatus();

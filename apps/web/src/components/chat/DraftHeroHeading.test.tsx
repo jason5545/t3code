@@ -23,7 +23,7 @@ function renderHeading(chinese: boolean, projectSelector = <button type="button"
 describe("localized draft hero heading", () => {
   // Upstream's English heading reads gt-react, which needs a configured runtime since GT v12.
   beforeAll(() => initializeGT({ defaultLocale: "en", locale: "en" }));
-  afterAll(() => initializeGT());
+  afterAll(() => initializeGT({ defaultLocale: "en" }));
 
   it("puts the Voco question around the picker without replacing it", () => {
     const html = renderHeading(true);
