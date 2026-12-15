@@ -13,7 +13,6 @@ import {
   ThreadId,
 } from "@t3tools/contracts";
 import { isOmpBinary } from "@t3tools/provider-pi/server";
-import * as Context from "effect/Context";
 import * as DateTime from "effect/DateTime";
 import * as Deferred from "effect/Deferred";
 import * as Duration from "effect/Duration";
@@ -151,30 +150,9 @@ const refused = (command: OrchestrationV2ServerCommand, cause: string) =>
     cause,
   });
 
-export interface EphemeralThreadsShape {
-  /** Wraps a thread-management dispatch: refuses what an ephemeral thread may not do, purges on delete. */
-  readonly dispatch: <E, R>(
-    command: OrchestrationV2ServerCommand,
-    next: (
-      command: OrchestrationV2ServerCommand,
-    ) => Effect.Effect<Orchestrator.OrchestratorV2DispatchResult, E, R>,
-  ) => Effect.Effect<
-    Orchestrator.OrchestratorV2DispatchResult,
-    E | Orchestrator.OrchestratorV2Error,
-    R
-  >;
-  readonly isEphemeral: (threadId: ThreadId) => Effect.Effect<boolean>;
-  /** Ends the thread for connected clients, then removes every trace of it. */
-  readonly purge: (threadId: ThreadId) => Effect.Effect<void>;
-  /** Runs before provider recovery, so nothing resumes a thread whose process is gone. */
-  readonly purgeAtStartup: Effect.Effect<number>;
-  /** A shell replay from before a purge would miss its deletion. */
-  readonly replayCrossesPurge: (afterSequence: number) => Effect.Effect<boolean>;
-}
+import { EphemeralThreads, type EphemeralThreadsShape } from "./EphemeralThreadsService.ts";
 
-export class EphemeralThreads extends Context.Service<EphemeralThreads, EphemeralThreadsShape>()(
-  "t3/orchestration-v2/EphemeralThreads",
-) {}
+export { EphemeralThreads, type EphemeralThreadsShape };
 
 const make = Effect.gen(function* () {
   const sql = yield* SqlClient.SqlClient;

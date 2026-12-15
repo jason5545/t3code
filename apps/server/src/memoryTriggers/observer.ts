@@ -35,9 +35,36 @@ function toolCallOf(
   }
 }
 
+const ANSWER_TYPES: ReadonlySet<OrchestrationV2TurnItem["type"]> = new Set([
+  "assistant_message",
+  "reasoning",
+  "command_execution",
+  "file_change",
+  "dynamic_tool",
+  "web_search",
+  "file_search",
+  "todo_list",
+  "proposed_plan",
+  "user_input_request",
+  "approval_request",
+  "subagent",
+]);
+
+/**
+ * The provider answered the prompt: an item it produced (T3's own items, such as "Preparing
+ * workspace", carry no native reference), with text when it is a message or reasoning.
+ */
+export function providerAnswered(item: OrchestrationV2TurnItem): boolean {
+  if (item.nativeItemRef == null || !ANSWER_TYPES.has(item.type)) return false;
+  return item.type === "assistant_message" || item.type === "reasoning"
+    ? item.text.trim() !== ""
+    : true;
+}
+
 /**
  * Fork patch 35: other providers' tool steps, as T3 records them, queue matched memories for the
- * thread's next turn start. Claude's hook sees its calls before they run, so its items are skipped.
+ * thread's next turn start. Claude's hook sees its calls before they run, so its items are skipped
+ * for that, though every provider's output still confirms that a run's prompt hints arrived.
  */
 export const layer = Layer.effectDiscard(
   Effect.gen(function* () {
@@ -51,17 +78,25 @@ export const layer = Layer.effectDiscard(
       Stream.runForEach(({ event }) => {
         if (event.type !== "turn-item.updated") return Effect.void;
         const item = event.payload;
-        if (seen.has(item.id) || item.nativeItemRef?.driver === "claudeAgent") return Effect.void;
+        const answered =
+          item.runId != null && providerAnswered(item)
+            ? triggers.value.reachedModel(item.runId)
+            : Effect.void;
+        if (seen.has(item.id) || item.nativeItemRef?.driver === "claudeAgent") return answered;
         const call = toolCallOf(item);
-        if (call === null) return Effect.void;
+        if (call === null) return answered;
         seen.add(item.id);
         if (seen.size > SEEN_LIMIT) seen.delete(seen.values().next().value as string);
-        return triggers.value.afterTool({
-          threadId: item.threadId,
-          runId: item.runId ?? null,
-          runOrdinal: null,
-          ...call,
-        });
+        return answered.pipe(
+          Effect.andThen(
+            triggers.value.afterTool({
+              threadId: item.threadId,
+              runId: item.runId ?? null,
+              runOrdinal: null,
+              ...call,
+            }),
+          ),
+        );
       }),
       Effect.catchCause((cause) =>
         Effect.logWarning("memory-triggers.observer-stopped", { cause }),

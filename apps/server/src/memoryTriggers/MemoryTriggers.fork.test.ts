@@ -8,6 +8,7 @@ import * as Effect from "effect/Effect";
 import * as TestClock from "effect/testing/TestClock";
 
 import * as MemoryTriggers from "./MemoryTriggers.ts";
+import { providerAnswered } from "./observer.ts";
 
 const snapshot = (summary: string) => ({
   version: 1,
@@ -114,12 +115,84 @@ describe("MemoryTriggers (fork patch 35)", () => {
       );
       yield* service.refresh;
       assert.notEqual(yield* service.turnStart(turn("run-1", "switchModelsOnFlag")), "");
+      yield* service.reachedModel("run-1");
       yield* TestClock.adjust("3 hours");
       assert.equal(yield* service.turnStart(turn("run-2", "switchModelsOnFlag")), "");
       yield* TestClock.adjust("61 minutes");
       assert.notEqual(yield* service.turnStart(turn("run-3", "switchModelsOnFlag")), "");
     }),
   );
+
+  it.effect("takes back a turn start's hint when the provider never answered the run", () =>
+    Effect.gen(function* () {
+      const directory = tempDir();
+      const fetch = () => scriptedFetch([() => json(snapshot("summary"), '"v1-1-g"')]).fetch;
+      const service = yield* makeService(directory, fetch());
+      yield* service.refresh;
+      // Run 1 fails before any output; the resend is a new run and gets the hint.
+      assert.notEqual(yield* service.turnStart(turn("run-1", "switchModelsOnFlag")), "");
+      assert.notEqual(yield* service.turnStart(turn("run-2", "switchModelsOnFlag")), "");
+      // Run 2 is answered, so run 3 within the window gets nothing.
+      yield* service.reachedModel("run-2");
+      assert.equal(yield* service.turnStart(turn("run-3", "switchModelsOnFlag")), "");
+      const log = NodeFS.readFileSync(NodePath.join(directory, "deliveries.jsonl"), "utf8")
+        .trim()
+        .split("\n")
+        .map((line) => JSON.parse(line) as { runId: string; timing: string });
+      assert.deepEqual(
+        log.map(({ runId, timing }) => `${runId} ${timing}`),
+        ["run-1 turn_start", "run-1 revoked", "run-2 turn_start", "run-2 reached_model"],
+      );
+    }),
+  );
+
+  it.effect("rebuilds the window after a restart by the same rule", () =>
+    Effect.gen(function* () {
+      const fetch = () => scriptedFetch([() => json(snapshot("summary"), '"v1-1-h"')]).fetch;
+      // Unanswered before the restart: the next run after it sends again.
+      const unanswered = tempDir();
+      const before = yield* makeService(unanswered, fetch());
+      yield* before.refresh;
+      yield* before.turnStart(turn("run-1", "switchModelsOnFlag"));
+      const after = yield* makeService(unanswered, fetch());
+      yield* after.refresh;
+      assert.notEqual(yield* after.turnStart(turn("run-2", "switchModelsOnFlag")), "");
+      // Answered before the restart: still within the window.
+      const answered = tempDir();
+      const first = yield* makeService(answered, fetch());
+      yield* first.refresh;
+      yield* first.turnStart(turn("run-1", "switchModelsOnFlag"));
+      yield* first.reachedModel("run-1");
+      const second = yield* makeService(answered, fetch());
+      yield* second.refresh;
+      assert.equal(yield* second.turnStart(turn("run-2", "switchModelsOnFlag")), "");
+      // Revoked before the restart: stays revoked.
+      const revoked = tempDir();
+      const one = yield* makeService(revoked, fetch());
+      yield* one.refresh;
+      yield* one.turnStart(turn("run-1", "switchModelsOnFlag"));
+      yield* one.turnStart(turn("run-2", "unrelated"));
+      const two = yield* makeService(revoked, fetch());
+      yield* two.refresh;
+      assert.notEqual(yield* two.turnStart(turn("run-3", "switchModelsOnFlag")), "");
+    }),
+  );
+
+  it("counts only items the provider produced as an answer", () => {
+    const item = (fields: Record<string, unknown>) =>
+      ({
+        nativeItemRef: { driver: "antigravity", nativeId: "n", strength: "strong" },
+        ...fields,
+      }) as unknown as Parameters<typeof providerAnswered>[0];
+    assert.isTrue(providerAnswered(item({ type: "assistant_message", text: "Hi" })));
+    assert.isTrue(providerAnswered(item({ type: "command_execution", input: "ls" })));
+    assert.isFalse(providerAnswered(item({ type: "assistant_message", text: "  " })));
+    assert.isFalse(providerAnswered(item({ type: "error" })));
+    // T3's own "Preparing workspace" step has no native reference.
+    assert.isFalse(
+      providerAnswered(item({ type: "command_execution", input: "x", nativeItemRef: null })),
+    );
+  });
 
   it.effect("queues another provider's tool call for the thread's next turn", () =>
     Effect.gen(function* () {

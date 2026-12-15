@@ -63,6 +63,23 @@ export interface Delivery {
   readonly rule: TriggerRule;
 }
 
+/**
+ * A turn start's hints count only once the provider answers that run: `reached_model` marks it,
+ * `revoked` takes back a run that ended first (failed, refused, stopped), so a resend gets them.
+ */
+interface RunMark {
+  readonly at: string;
+  readonly threadId: string;
+  readonly runId: string;
+  readonly timing: "reached_model" | "revoked";
+}
+
+type LogLine = Delivery | RunMark;
+
+const isDelivery = (line: LogLine): line is Delivery => "key" in line;
+/** Sent with the prompt, so they reach the model only if the provider took the prompt. */
+const PROMPT_TIMINGS: ReadonlySet<Timing> = new Set(["turn_start", "on_start"]);
+
 export interface TurnStartInput {
   readonly threadId: string;
   readonly runId: string;
@@ -98,6 +115,8 @@ export class MemoryTriggers extends Context.Service<
     readonly beforeTool: (input: ToolUseInput) => Effect.Effect<string>;
     /** Another provider ran a tool: its hits go out at the thread's next turn start. */
     readonly afterTool: (input: Omit<ToolUseInput, "cwd">) => Effect.Effect<void>;
+    /** The provider produced output for a run, so the hints sent with its prompt count. */
+    readonly reachedModel: (runId: string) => Effect.Effect<void>;
     /** Fetches the snapshot once; offline or refused keeps the one held. */
     readonly refresh: Effect.Effect<void>;
   }
@@ -152,15 +171,15 @@ function writeCache(file: string, cache: CacheFile): void {
   NodeFS.renameSync(temporary, file);
 }
 
-/** Deliveries newer than `since` (epoch ms) from the log, to rebuild the repeat window. */
-function readRecentDeliveries(file: string, since: number): ReadonlyArray<Delivery> {
+/** Log lines newer than `since` (epoch ms), to rebuild the repeat window. */
+function readRecentLog(file: string, since: number): ReadonlyArray<LogLine> {
   if (!NodeFS.existsSync(file)) return [];
-  const recent: Delivery[] = [];
+  const recent: LogLine[] = [];
   for (const line of NodeFS.readFileSync(file, "utf8").split("\n")) {
     if (line === "") continue;
     try {
-      const delivery = JSON.parse(line) as Delivery;
-      if (Date.parse(delivery.at) >= since) recent.push(delivery);
+      const entry = JSON.parse(line) as LogLine;
+      if (Date.parse(entry.at) >= since) recent.push(entry);
     } catch {
       // A torn last line from a crash; the rest still counts.
     }
@@ -168,7 +187,7 @@ function readRecentDeliveries(file: string, since: number): ReadonlyArray<Delive
   return recent;
 }
 
-function appendDeliveries(directory: string, file: string, deliveries: ReadonlyArray<Delivery>) {
+function appendLog(directory: string, file: string, deliveries: ReadonlyArray<LogLine>) {
   if (NodeFS.existsSync(file) && NodeFS.statSync(file).size > LOG_ROTATE_BYTES) {
     NodeFS.renameSync(file, `${file}.1`);
   }
@@ -227,11 +246,41 @@ export const make = Effect.fn("MemoryTriggers.make")(function* (options: MakeOpt
     keys.set(key, at);
     remember(sent, threadId, keys, THREAD_LIMIT);
   };
+  // runId → the prompt hints a run sent that the provider has not answered yet.
+  const tentative = new Map<
+    string,
+    {
+      readonly threadId: string;
+      readonly ephemeral: boolean;
+      readonly sent: Array<{ readonly key: string; readonly at: number }>;
+    }
+  >();
+  const holdTentative = (
+    threadId: string,
+    runId: string,
+    ephemeral: boolean,
+    key: string,
+    at: number,
+  ) => {
+    const run = tentative.get(runId) ?? { threadId, ephemeral, sent: [] };
+    run.sent.push({ key, at });
+    remember(tentative, runId, run, THREAD_LIMIT);
+  };
   const startedAt = yield* Clock.currentTimeMillis;
-  for (const delivery of yield* Effect.sync(() =>
-    readRecentDeliveries(logFile, startedAt - REPEAT_WINDOW_MS),
-  )) {
-    markSent(delivery.threadId, delivery.key, Date.parse(delivery.at));
+  const recentLog = yield* Effect.sync(() => readRecentLog(logFile, startedAt - REPEAT_WINDOW_MS));
+  const marks = new Map(
+    recentLog.flatMap((line) => (isDelivery(line) ? [] : [[line.runId, line.timing] as const])),
+  );
+  for (const line of recentLog) {
+    if (!isDelivery(line)) continue;
+    const prompt = PROMPT_TIMINGS.has(line.timing) && line.runId !== null;
+    if (prompt && marks.get(line.runId!) === "revoked") continue;
+    const at = Date.parse(line.at);
+    markSent(line.threadId, line.key, at);
+    // Its run ended before a restart without a mark: the next run of the thread takes it back.
+    if (prompt && marks.get(line.runId!) !== "reached_model") {
+      holdTentative(line.threadId, line.runId!, false, line.key, at);
+    }
   }
 
   const pending = new Map<string, Array<TriggerHit>>();
@@ -243,18 +292,53 @@ export const make = Effect.fn("MemoryTriggers.make")(function* (options: MakeOpt
     home: options.home,
   });
 
+  const writeLog = (lines: ReadonlyArray<LogLine>) =>
+    Effect.sync(() => appendLog(options.directory, logFile, lines)).pipe(
+      Effect.catchCause((cause) => Effect.logWarning("memory-triggers.log-failed", { cause })),
+    );
+
   const record = Effect.fn("MemoryTriggers.record")(function* (
     deliveries: ReadonlyArray<Omit<Delivery, "at">>,
     ephemeral: boolean,
   ) {
     const at = yield* Clock.currentTimeMillis;
-    for (const delivery of deliveries) markSent(delivery.threadId, delivery.key, at);
+    for (const delivery of deliveries) {
+      markSent(delivery.threadId, delivery.key, at);
+      if (PROMPT_TIMINGS.has(delivery.timing) && delivery.runId !== null) {
+        holdTentative(delivery.threadId, delivery.runId, ephemeral, delivery.key, at);
+      }
+    }
     // Fork patch 11: an ephemeral thread leaves no record on disk.
     if (ephemeral || deliveries.length === 0) return;
-    const stamped = deliveries.map((delivery) => ({ at: isoAt(at), ...delivery }));
-    yield* Effect.sync(() => appendDeliveries(options.directory, logFile, stamped)).pipe(
-      Effect.catchCause((cause) => Effect.logWarning("memory-triggers.log-failed", { cause })),
+    yield* writeLog(deliveries.map((delivery) => ({ at: isoAt(at), ...delivery })));
+  });
+
+  const mark = Effect.fn("MemoryTriggers.mark")(function* (
+    runId: string,
+    timing: RunMark["timing"],
+  ) {
+    const run = tentative.get(runId);
+    if (run === undefined) return;
+    tentative.delete(runId);
+    if (timing === "revoked") {
+      const keys = sent.get(run.threadId);
+      // Only what this run sent: a later delivery of the same memory still counts.
+      for (const { key, at } of run.sent) if (keys?.get(key) === at) keys.delete(key);
+    }
+    if (run.ephemeral) return;
+    const at = isoAt(yield* Clock.currentTimeMillis);
+    yield* writeLog([{ at, threadId: run.threadId, runId, timing }]);
+  });
+
+  /** A new run of the thread: earlier runs the provider never answered did not deliver. */
+  const revokeUnanswered = Effect.fn("MemoryTriggers.revokeUnanswered")(function* (
+    threadId: string,
+    runId: string,
+  ) {
+    const unanswered = [...tentative].flatMap(([id, run]) =>
+      run.threadId === threadId && id !== runId ? [id] : [],
     );
+    for (const id of unanswered) yield* mark(id, "revoked");
   });
 
   const sentRecently = Effect.fn("MemoryTriggers.sentRecently")(function* (threadId: string) {
@@ -270,6 +354,7 @@ export const make = Effect.fn("MemoryTriggers.make")(function* (options: MakeOpt
     const memo = notesByRun.get(input.runId);
     // A retried start of the same run sends the same hints again.
     if (memo !== undefined) return memo;
+    yield* revokeUnanswered(input.threadId, input.runId);
     const project = context(input.cwd);
     remember(threads, input.threadId, { root: project.root }, THREAD_LIMIT);
     const queued = pending.get(input.threadId) ?? [];
@@ -317,6 +402,10 @@ export const make = Effect.fn("MemoryTriggers.make")(function* (options: MakeOpt
   });
 
   const beforeTool = Effect.fn("MemoryTriggers.beforeTool")(function* (input: ToolUseInput) {
+    // A tool call means the model is working on this run.
+    if (input.runId !== null && tentative.has(input.runId)) {
+      yield* mark(input.runId, "reached_model");
+    }
     if (!options.isEnabled() || triggers.length === 0) return "";
     const hits = matchToolCall(triggers, input, context(input.cwd));
     if (hits.length === 0) return "";
@@ -393,6 +482,9 @@ export const make = Effect.fn("MemoryTriggers.make")(function* (options: MakeOpt
     turnStart,
     beforeTool,
     afterTool,
+    // Called for every streamed item, so a run with nothing pending costs one lookup, no span.
+    // oxlint-disable-next-line effecttsgo/effect-fn-opportunity -- a span per streamed item is the cost this avoids.
+    reachedModel: (runId) => (tentative.has(runId) ? mark(runId, "reached_model") : Effect.void),
     refresh: refresh().pipe(
       Effect.catchCause((cause) => Effect.logDebug("memory-triggers.refresh-failed", { cause })),
     ),
