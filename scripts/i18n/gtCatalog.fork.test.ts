@@ -26,6 +26,16 @@ it("the mobile provider loads the zh-TW catalog", () => {
   expect(provider).toContain('"zh-TW": () => require("./translations/zh-TW.json"),');
 });
 
+// The fork's unset Language follows the device, as Settings shows it. The 2026-12-15 sync took
+// upstream's provider, which falls back to English, and the phone stayed English until 2026-12-20.
+it("the mobile provider follows the device language when none is saved", () => {
+  const provider = NodeFS.readFileSync(
+    new URL("../../apps/mobile/src/i18n/I18nProvider.tsx", import.meta.url),
+    "utf8",
+  );
+  expect(provider).toMatch(/resolveLocaleSelection\(\s*language \?\? SYSTEM_LANGUAGE,/);
+});
+
 // Until 2026-11-23 the desktop main process had no zh-TW catalog, so its dialogs and menus
 // stayed English under Traditional Chinese.
 it("the desktop main process loads the zh-TW catalog", () => {

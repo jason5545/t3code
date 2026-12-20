@@ -22,7 +22,7 @@ export function I18nProvider(props: { readonly children: ReactNode }) {
   const waiting = AsyncResult.isInitial(preferences);
   const language = AsyncResult.isSuccess(preferences) ? preferences.value.language : undefined;
   const { catalogLocale, formattingLocale } = resolveLocaleSelection(
-    language ?? DEFAULT_LOCALE,
+    language ?? SYSTEM_LANGUAGE,
     getNativeLocales(),
     SUPPORTED_LOCALES,
     DEFAULT_LOCALE,
