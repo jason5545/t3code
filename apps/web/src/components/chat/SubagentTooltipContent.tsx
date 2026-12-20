@@ -11,7 +11,7 @@ import {
   resolveSubagentMetadata,
   subagentDetailPreview,
 } from "@t3tools/client-runtime/state/subagent-display";
-import { readSelectedEffortValue } from "@t3tools/client-runtime/state/thread-execution";
+import { formatSelectedEffort } from "@t3tools/client-runtime/state/thread-execution";
 import { resolveSelectableModel } from "@t3tools/shared/model";
 import { getTraitsSpeedDisplay, TraitsSpeedIcon } from "./TraitsSpeed";
 import { useGT, useMessages } from "gt-react";
@@ -80,15 +80,9 @@ export function SubagentTooltipContent(props: {
     childModel === modelSlug && childSelection?.instanceId === props.providerInstanceId
       ? childSelection
       : undefined;
-  const effortDescriptors = providerModel?.capabilities?.optionDescriptors;
-  const effortValue = readSelectedEffortValue(matchingSelection, effortDescriptors);
-  const effort = effortValue
-    ? localizeProviderOptionLabel(
-        effortDescriptors
-          ?.flatMap((descriptor) => (descriptor.type === "select" ? descriptor.options : []))
-          .find((option) => option.id === effortValue)?.label ?? effortValue,
-      )
-    : null;
+  const effort = localizeProviderOptionLabel(
+    formatSelectedEffort(matchingSelection, providerModel?.capabilities?.optionDescriptors),
+  );
   const speed = provider
     ? providerModel?.capabilities?.optionDescriptors
         ?.map((descriptor) => {

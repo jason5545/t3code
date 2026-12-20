@@ -711,7 +711,7 @@
     "packages/client-runtime/src/state/threadShell.ts": ["side chat", "subagent"],
     "apps/web/src/components/chat/TraitsPicker.tsx": ["body", "none", "prefix", "ultrathink"],
     "apps/web/src/components/settings/TextGeneratorsSettings.tsx": ["model", "models"],
-    "packages/client-runtime/src/scheduledTaskTimeZone.ts": ["UTC"],
+    "packages/client-runtime/src/scheduledTaskTimeZone.ts": ["UTC", "short"],
     "apps/web/src/hooks/showThreadUndoNotice.ts": ["draft", "thread"],
     "apps/web/src/lib/bootError.ts": ["Copied to clipboard."],
     "apps/web/src/components/chat/VoiceInputErrorPill.tsx": [
@@ -746,6 +746,23 @@
     "apps/mobile/src/features/threads/McpSignInSheet.tsx": ["stop MCP sign-in notices"],
     "apps/web/src/components/settings/ScheduledTasksSettings.tsx": [
       "test -n \"$(git status --porcelain)\""
+    ],
+    "apps/web/src/components/chat/ChatComposer.tsx": ["store pasted secret"],
+    "apps/web/src/components/chat/TimelineWorkEntryRow.tsx": [
+      "font-medium text-warning-foreground",
+      "font-medium text-destructive-foreground"
+    ],
+    "apps/web/src/components/settings/SourceControlAccountSettings.tsx": [
+      "save repository account"
+    ],
+    "apps/mobile/src/features/settings/SettingsServerControlsRouteScreen.tsx": [
+      "agentFeedback update"
+    ],
+    "apps/mobile/src/features/threads/use-composer-command-menu.ts": ["15 seconds"],
+    "packages/client-runtime/src/secretRequest.ts": [
+      "alnum",
+      "letters",
+      "{name} (saved in `{file}`; read it inside commands and never print it)"
     ]
   }
 }

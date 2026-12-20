@@ -465,6 +465,7 @@ export class TailscalePairing extends Context.Service<
       | TailscalePairingRefusedError
       | TailscalePairingStoreError
       | EnvironmentAuth.ServerAuthInternalError
+      | EnvironmentAuth.ServerAuthInvalidCredentialError
       | ManagedLimits.ManagedPolicyRefusedError
     >;
     /**

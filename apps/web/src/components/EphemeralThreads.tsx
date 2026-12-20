@@ -9,7 +9,7 @@ import { useRouter, useRouterState } from "@tanstack/react-router";
 import { useEffect, useRef } from "react";
 
 import { type DraftId, setEphemeralThreadKeys, useComposerDraftStore } from "../composerDraftStore";
-import { useThreadShell, useThreadShells } from "../state/entities";
+import { useQuietThreadShells, useThreadShell } from "../state/entities";
 import { resolveThreadRouteRef } from "../threadRoutes";
 import { stackedThreadToast, toastManager } from "./ui/toast";
 
@@ -29,7 +29,7 @@ function useEphemeralForeground(): boolean {
 export function EphemeralThreadsWatcher() {
   const router = useRouter();
   const ephemeralForeground = useEphemeralForeground();
-  const shells = useThreadShells();
+  const shells = useQuietThreadShells();
   const ephemeralKeys = new Set(
     shells
       .filter((shell) => isEphemeralThreadShell(shell) && shell.deletedAt === null)

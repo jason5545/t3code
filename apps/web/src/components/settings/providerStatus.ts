@@ -7,6 +7,7 @@ import { mSource, msg } from "gt-react";
 
 import type { MessageResolver } from "../../i18n/messages";
 import { localizeServerMessage } from "../../locale/serverMessages";
+import { welcomeAgentState } from "../../onboarding/welcomePage.logic";
 
 export const PROVIDER_STATUS_STYLES = {
   disabled: {
@@ -75,6 +76,12 @@ export function getProviderSummary(
       detail:
         localizeServerMessage(provider.message) ??
         resolve(msg("This provider is installed but disabled for new sessions in T3 Code.")),
+    };
+  }
+  if (welcomeAgentState(provider, null) === "checking") {
+    return {
+      headline: resolve(msg("Checking provider status")),
+      detail: provider.message ?? null,
     };
   }
   if (!provider.installed) {

@@ -30,7 +30,7 @@ import * as AcpRegistrySupport from "@t3tools/provider-acp-registry/server/AcpRe
 import * as AcpRegistryRuntimeCoordinator from "@t3tools/provider-acp-registry/server/AcpRegistryRuntimeCoordinator";
 import * as IdAllocator from "@t3tools/provider-core/server/IdAllocator";
 import * as ProviderAdapter from "@t3tools/provider-core/server/ProviderAdapter";
-import { AcpRegistryDriver } from "@t3tools/provider-acp-registry/server";
+import { AcpRegistryDriver } from "@t3tools/provider-acp-registry/server/driver";
 import { makeAcpRegistryAdapter } from "@t3tools/provider-acp-registry/testing";
 
 // Fixture mirrors "opens a real ACP child process resolved from registry configuration" in

@@ -78,6 +78,8 @@ export const make = Effect.fn("AuthHttpFork.make")(function* (helpers: {
       TailscalePairingRefusedError: (error) => failPairingRefused(error.reason),
       TailscalePairingStoreError: (error) =>
         helpers.failEnvironmentInternal("pairing_credential_issuance_failed", error),
+      ServerAuthInvalidCredentialError: (error) =>
+        helpers.failEnvironmentInternal("pairing_credential_issuance_failed", error),
       // A managed policy that allows no remote clients refuses this like pairing turned off.
       ManagedPolicyRefusedError: () => failPairingRefused("disabled"),
     }),

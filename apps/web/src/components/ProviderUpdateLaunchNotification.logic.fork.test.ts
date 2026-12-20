@@ -3,8 +3,8 @@ import { ProviderDriverKind, ProviderInstanceId, type ServerProvider } from "@t3
 
 import {
   canOneClickUpdateProviderCandidate,
-  collectProviderUpdateCandidates,
   getProviderUpdateSidebarPillView,
+  reuseProviderUpdateCandidates,
   type ProviderUpdateCandidate,
 } from "./ProviderUpdateLaunchNotification.logic";
 
@@ -56,7 +56,7 @@ describe("provider update launch notification logic (fork)", () => {
       displayName: "OMP",
     };
 
-    const candidates = collectProviderUpdateCandidates([pi, omp]);
+    const candidates = reuseProviderUpdateCandidates(null, [pi, omp]);
     expect(candidates.map((candidate) => candidate.instanceId).toSorted()).toEqual(["omp", "pi"]);
     expect(canOneClickUpdateProviderCandidate(omp as ProviderUpdateCandidate, [pi, omp])).toBe(
       true,
@@ -90,7 +90,7 @@ describe("provider update launch notification logic (fork)", () => {
     const kimi = acp("kimi", "Kimi");
     const qoder = acp("qoder", "Qoder");
 
-    const candidates = collectProviderUpdateCandidates([kimi, qoder]);
+    const candidates = reuseProviderUpdateCandidates(null, [kimi, qoder]);
     expect(candidates.map((candidate) => candidate.displayName).toSorted()).toEqual([
       "Kimi",
       "Qoder",

@@ -36228,5 +36228,365 @@
     "。記錄檔：",
     ["logDir"]
   ],
-  "If you extracted an AppImage, point your shortcut to the original AppImage or install the .deb on Ubuntu or Debian. If you used a package manager, update through it.": "如果你解壓縮了 AppImage，請將捷徑指向原始的 AppImage，或在 Ubuntu、Debian 上安裝 .deb。如果是用套件管理工具安裝，請透過它更新。"
+  "If you extracted an AppImage, point your shortcut to the original AppImage or install the .deb on Ubuntu or Debian. If you used a package manager, update through it.": "如果你解壓縮了 AppImage，請將捷徑指向原始的 AppImage，或在 Ubuntu、Debian 上安裝 .deb。如果是用套件管理工具安裝，請透過它更新。",
+  "Forget this send attempt?": "忘記這次傳送嘗試？",
+  "Delivery is unconfirmed. The original message may still arrive.": "尚未確認送達，原本的訊息仍可能送達。",
+  "Your draft will stay here. If you forget this attempt, sending again starts a separate side chat.": "草稿會留在這裡。如果忘記這次嘗試，再次傳送會開始另一個側邊對話。",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" run under way\"],\"other\":[[\"count\"],\" runs under way\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個執行進行中"]
+      }
+    ]
+  ],
+  "Cannot fork from the last response.": "無法從最後一則回覆 fork。",
+  "T3 Code tools": "T3 Code 工具",
+  "[[\"count\"],\" always allowed\"]": ["一律允許 ", ["count"], " 項"],
+  "Always allow in this project": "在此專案中一律允許",
+  "[\"Declined · \",[\"label\"]]": ["已拒絕 · ", ["label"]],
+  "[\"Stopped · \",[\"label\"]]": ["已停止 · ", ["label"]],
+  "[\"Failed · \",[\"label\"]]": ["失敗 · ", ["label"]],
+  "[\"Declined · \",[\"path\"]]": ["已拒絕 · ", ["path"]],
+  "[\"Stopped · \",[\"path\"]]": ["已停止 · ", ["path"]],
+  "[\"Failed to create \",[\"label\"]]": ["無法建立 ", ["label"]],
+  "[\"Failed to edit \",[\"label\"]]": ["無法編輯 ", ["label"]],
+  "[\"Creating \",[\"label\"]]": ["正在建立 ", ["label"]],
+  "[[\"amount\"],\" (partial)\"]": [["amount"], "（部分）"],
+  "Loading totals": "正在載入總計",
+  "[[\"projects\"],\" · \",[\"environments\"]]": [["projects"], " · ", ["environments"]],
+  "No threads in the selected environments": "所選環境中沒有對話",
+  "[\"Hide Terminal (\",[\"shortcut\"],\")\"]": ["隱藏終端機（", ["shortcut"], "）"],
+  "Hide Terminal": "隱藏終端機",
+  "[[\"count\",\"plural\",{\"one\":[\"Unpin \",[\"count\"],\" thread?\"],\"other\":[\"Unpin \",[\"count\"],\" threads?\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["取消釘選 ", ["count"], " 個對話？"]
+      }
+    ]
+  ],
+  "This will move these threads out of your pinned section.": "這會把這些對話移出釘選區。",
+  "Resolve duplicate key names before sending.": "傳送前，請先解決重複的金鑰名稱。",
+  "Secure or remove pending keys before sending.": "傳送前，請先安全儲存或移除待處理的金鑰。",
+  "This answer requires a selection. Review the pasted keys in your draft after answering.": "這題需要選擇一個選項。回答後，請檢查草稿中貼上的金鑰。",
+  "Could not secure all keys. Try again.": "無法安全儲存所有金鑰，請再試一次。",
+  "Secure key": "安全儲存金鑰",
+  "[\"Secure all (\",[\"count\"],\")\"]": ["全部安全儲存（", ["count"], "）"],
+  "[\"(\",{\"i\":1,\"v\":\"v\"},{\"t\":\"ArrowRightIcon\",\"i\":2},{\"i\":3,\"v\":\"v\"},\" tokens)\"]": [
+    "（",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    {
+      "t": "ArrowRightIcon",
+      "i": 2
+    },
+    {
+      "i": 3,
+      "v": "v"
+    },
+    " 個 token）"
+  ],
+  "Key name": "金鑰名稱",
+  "Paste as is": "照原樣貼上",
+  "Duplicate key name": "金鑰名稱重複",
+  "Replace existing": "取代現有的",
+  "The full key will appear in your draft and chat history if you send it.": "如果直接傳送，完整金鑰會出現在草稿和對話記錄中。",
+  "Waiting to retry": "正在等待重試",
+  "[\"Created \",[\"label\"]]": ["已建立 ", ["label"]],
+  "[\"Edited \",[\"label\"]]": ["已編輯 ", ["label"]],
+  "Fork from the last response": "從最後一則回覆 fork",
+  "Secure or remove pending keys before stashing.": "stash 前，請先安全儲存或移除待處理的金鑰。",
+  "Open in new tab": "在新分頁中開啟",
+  "Preparing file download…": "正在準備下載檔案…",
+  "Owner": "擁有者",
+  "Could not load artifacts": "無法載入產出檔案",
+  "No artifacts for this revision": "此版本沒有產出檔案",
+  "[[\"count\"],\"+ files\"]": [["count"], "+ 個檔案"],
+  "Artifacts": "產出檔案",
+  "Number": "編號",
+  "Hide detected emails, IP addresses and API keys on screen. Some details may still be visible. Sent and copied text stays unchanged.": "在畫面上隱藏偵測到的電子郵件位址、IP 位址和 API 金鑰。部分資訊仍可能看得到。傳送和複製的文字不受影響。",
+  "Broadcast mode": "直播模式",
+  "streaming screen sharing privacy secrets": "直播 串流 螢幕分享 隱私 secret",
+  "[\"Run T3 Code's CLI as `t3` from any terminal in WSL (\",[\"distro\"],\").\"]": [
+    "在 WSL（",
+    ["distro"],
+    "）的任何終端機用 `t3` 執行 T3 Code 的 CLI。"
+  ],
+  "[\"Installed in WSL (\",[\"distro\"],\") at \",[\"path\"],\". Open a new WSL terminal to use it.\"]": [
+    "已安裝在 WSL（",
+    ["distro"],
+    "）的 ",
+    ["path"],
+    "。開啟新的 WSL 終端機即可使用。"
+  ],
+  "[\"Installed in WSL (\",[\"distro\"],\") at \",[\"path\"],\", which is not on your PATH yet. Add its folder to your PATH to run `t3`.\"]": [
+    "已安裝在 WSL（",
+    ["distro"],
+    "）的 ",
+    ["path"],
+    "，但它尚未在你的 PATH 中。請把它所在的資料夾加入 PATH，才能執行 `t3`。"
+  ],
+  "Thread: Previous Turn": "對話：上一回合",
+  "Thread: Next Turn": "對話：下一回合",
+  "Thread: Toggle Read/Unread": "對話：切換已讀／未讀",
+  "Automatically update provider CLIs": "自動更新供應商 CLI",
+  "Install newer provider CLIs when no agent is working. Needs provider update checks; pinned or manually installed CLIs are left alone.": "沒有代理程式在工作時，安裝較新版的供應商 CLI。需要開啟供應商更新檢查；固定版本或手動安裝的 CLI 不會變動。",
+  "This project's servers": "此專案的伺服器",
+  "Only agents working in this project get these.": "只有在此專案中工作的代理程式會取得這些伺服器。",
+  "These servers apply to the whole environment. Select All projects to change them.": "這些伺服器套用到整個環境。選擇「所有專案」才能變更。",
+  "[\"Revoke approval for \",[\"tool\"]]": ["撤銷 ", ["tool"], " 的核准"],
+  "Uses the headers set here. Every agent in this project gets it.": "使用此處設定的標頭。此專案中的每個代理程式都會取得它。",
+  "Needs no sign-in. Every agent in this project gets it.": "不需要登入。此專案中的每個代理程式都會取得它。",
+  "Only one model can be downloaded or changed at a time. Wait for the current one to finish, then try again.": "一次只能下載或變更一個模型。請等目前的作業完成後再試一次。",
+  "[[\"count\"],\" machines have disk I/O waits\"]": [["count"], " 台電腦有工作正在等待磁碟 I/O"],
+  "Disk I/O waits": "磁碟 I/O 等待",
+  "[\"Disk I/O waits on \",[\"name\"]]": [["name"], " 上有工作正在等待磁碟 I/O"],
+  "Some tasks are waiting for a free CPU.": "部分工作正在等待閒置的 CPU。",
+  "Some tasks are waiting for disk reads or writes.": "部分工作正在等待磁碟讀寫。",
+  "Filter environments": "篩選環境",
+  "Disk I/O": "磁碟 I/O",
+  "High wait time": "等待時間過長",
+  "Elevated wait time": "等待時間偏長",
+  "[[\"count\",\"plural\",{\"one\":[\"Set a Home Screen widget \",[\"count\"],\" time\"],\"other\":[\"Set Home Screen widgets \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已設定主畫面小工具 ", ["count"], " 次"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Tried to set a Home Screen widget \",[\"count\"],\" time\"],\"other\":[\"Tried to set Home Screen widgets \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["嘗試設定主畫面小工具 ", ["count"], " 次"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Listed Home Screen widgets \",[\"count\"],\" time\"],\"other\":[\"Listed Home Screen widgets \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已列出主畫面小工具 ", ["count"], " 次"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Tried to list Home Screen widgets \",[\"count\"],\" time\"],\"other\":[\"Tried to list Home Screen widgets \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["嘗試列出主畫面小工具 ", ["count"], " 次"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Deleted a Home Screen widget \",[\"count\"],\" time\"],\"other\":[\"Deleted Home Screen widgets \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已刪除主畫面小工具 ", ["count"], " 次"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Tried to delete a Home Screen widget \",[\"count\"],\" time\"],\"other\":[\"Tried to delete Home Screen widgets \",[\"count\"],\" times\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["嘗試刪除主畫面小工具 ", ["count"], " 次"]
+      }
+    ]
+  ],
+  "Home Screen widget": "主畫面小工具",
+  "Home Screen widgets aren't supported on this platform. The next version of the T3 Code phone app can add this widget.": "這個平台不支援主畫面小工具。下一版 T3 Code 手機 App 才能加入這個小工具。",
+  "[[\"label\"],\" entries\"]": [["label"], " 項目"],
+  "[{\"i\":1,\"v\":\"v\"},{\"t\":\"span\",\"i\":2,\"c\":[\" \",\"via\",\" \",{\"i\":3,\"v\":\"v\"}]}]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    {
+      "t": "span",
+      "i": 2,
+      "c": [
+        "（透過 ",
+        {
+          "i": 3,
+          "v": "v"
+        },
+        "）"
+      ]
+    }
+  ],
+  "Couldn't insert skill instructions. Choose a complete, readable local skill file.": "無法插入技能說明。請選擇完整且可讀的本機技能檔案。",
+  "Dictation wasn’t sent. Secure or remove the keys in the original draft, then send again.": "聽寫內容沒有送出。請先安全儲存或移除原草稿中的金鑰，再重新傳送。",
+  "Still inserting skill instructions into this message.": "仍在把技能說明插入這則訊息。",
+  "Send again once they appear in the draft.": "說明出現在草稿中後，再傳送一次。",
+  "Use one right panel width in every thread. When off, each thread keeps its own width.": "所有對話都使用同一個右側面板寬度。關閉時，每個對話各自保留寬度。",
+  "Reset shared panel width to default": "將共用面板寬度重設為預設值",
+  "Use the same right panel width in every thread": "在所有對話中使用相同的右側面板寬度",
+  "Shared panel width": "共用面板寬度",
+  "right side panel diff changes browser resize size every all threads": "右側 側邊 面板 差異 變更 瀏覽器 調整大小 尺寸 每個 所有 對話",
+  "[[\"label\"],\" account for \",[\"owner\"],\" on \",[\"host\"]]": [
+    ["host"],
+    " 上 ",
+    ["owner"],
+    " 使用的 ",
+    ["label"],
+    " 帳號"
+  ],
+  "[[\"label\"],\" account for \",[\"repository\"],\" on \",[\"host\"]]": [
+    ["host"],
+    " 上 ",
+    ["repository"],
+    " 使用的 ",
+    ["label"],
+    " 帳號"
+  ],
+  "[[\"label\"],\" account · \",[\"environment\"]]": [["label"], " 帳號 · ", ["environment"]],
+  "[[\"label\"],\" account\"]": [["label"], " 帳號"],
+  "The chosen login is no longer signed in, so the default account is used.": "選擇的登入帳號已經登出，因此改用預設帳號。",
+  "[\"The login pull requests in \",[\"repository\"],\" are read and written as. Default follows the \",[\"owner\"],\" owner in Source control settings.\"]": [
+    "在 ",
+    ["repository"],
+    " 讀寫 pull request 時使用的登入帳號。預設依照「版本控制」設定中 ",
+    ["owner"],
+    " 擁有者的設定。"
+  ],
+  "[[\"label\"],\" account for \",[\"repository\"]]": [
+    ["repository"],
+    " 使用的 ",
+    ["label"],
+    " 帳號"
+  ],
+  "[\"Default (\",{\"t\":\"RedactedLogin\",\"i\":1},\")\"]": [
+    "預設（",
+    {
+      "t": "RedactedLogin",
+      "i": 1
+    },
+    "）"
+  ],
+  "[\"This login is no longer signed in, so \",{\"i\":1,\"v\":\"v\"},\" uses the default account.\"]": [
+    "此登入帳號已經登出，因此 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 改用預設帳號。"
+  ],
+  "Clear override": "清除覆寫",
+  "Repository owners": "存放庫擁有者",
+  "[[\"variable\"],\" is set on the server, so it overrides this choice until it is unset.\"]": [
+    "伺服器上設定了 ",
+    ["variable"],
+    "，因此在取消設定之前，它會覆寫這個選擇。"
+  ],
+  "[\"Remove override for \",[\"name\"]]": ["移除 ", ["name"], " 的覆寫"],
+  "Default account": "預設帳號",
+  "Overrides": "覆寫",
+  "Every repository uses the default account. Add an override to use another login for one owner or repository.": "所有存放庫都使用預設帳號。新增覆寫，即可讓某個擁有者或存放庫使用其他登入帳號。",
+  "All of this owner's repositories": "此擁有者的所有存放庫",
+  "Add override": "新增覆寫",
+  "Loading issues": "正在載入 Issue",
+  "Could not load issues": "無法載入 Issue",
+  "Tap for a photo or hold to record video with sound": "點一下拍照，長按錄製有聲影片",
+  "Allow microphone access in Settings to record video with sound.": "請在設定中允許存取麥克風，以錄製有聲影片。",
+  "[\"Agent feedback · \",[\"label\"]]": ["代理程式意見回饋 · ", ["label"]],
+  "Take Photo or Video": "拍照或錄影",
+  "Waiting to retry.": "正在等待重試。",
+  "Usage limit reached. Waiting to retry.": "已達用量上限。正在等待重試。",
+  "Recording video": "正在錄影",
+  "Record video": "錄製影片",
+  "Stop recording video": "停止錄影",
+  "[\"Move \",[\"name\"],\" to another machine\"]": ["將 ", ["name"], " 移到另一台電腦"],
+  "Ask an agent in T3 Code to make a widget": "請 T3 Code 中的代理程式製作小工具",
+  "This widget was deleted": "這個小工具已被刪除",
+  "Updated {time}": "更新於 {time}",
+  "Home Screen widgets": "主畫面小工具",
+  "Ask an agent for a widget, such as “a widget with my open PRs”. Then add the T3 Code widget to your Home Screen and pick it.": "請代理程式做一個小工具，例如「顯示我開啟中 PR 的小工具」。接著把 T3 Code 小工具加到主畫面，再選擇它。",
+  "The connection dropped before the widgets loaded.": "小工具載入前連線就中斷了。",
+  "This environment's server does not support Home Screen widgets yet.": "此環境的伺服器尚不支援主畫面小工具。",
+  "Loading widgets…": "正在載入小工具…",
+  "No widgets yet.": "還沒有小工具。",
+  "Delete widget?": "刪除小工具？",
+  "Could not delete widget": "無法刪除小工具",
+  "widget": "小工具",
+  "Choose a widget": "選擇小工具",
+  "That thread didn't load. Check that its environment is connected.": "無法載入該對話。請確認它的環境已連線。",
+  "[\"Sent to \",[\"title\"],\".\"]": ["已傳送到 ", ["title"], "。"],
+  "That project didn't load. Check that its environment is connected.": "無法載入該專案。請確認它的環境已連線。",
+  "[\"Saved a chat in \",[\"project\"],\". It starts when the environment connects.\"]": [
+    "已在 ",
+    ["project"],
+    " 中儲存對話，環境連線後就會開始。"
+  ],
+  "[\"Started a chat in \",[\"project\"],\".\"]": ["已在 ", ["project"], " 中開始對話。"],
+  "[\"Started \",[\"title\"],\".\"]": ["已開始 ", ["title"], "。"],
+  "T3 Code couldn't do that.": "T3 Code 無法完成這個操作。",
+  "That took too long, so T3 Code didn't do it. Try again.": "花費時間太長，所以 T3 Code 沒有執行。請再試一次。",
+  "T3 Code couldn't read the project's branches. Try again.": "T3 Code 無法讀取專案的分支。請再試一次。",
+  "Loading widget…": "正在載入小工具…",
+  "This widget was deleted.": "這個小工具已被刪除。",
+  "Home Screen widgets aren't supported in this app.": "這個 App 不支援主畫面小工具。",
+  "Add to Home Screen": "加入主畫面",
+  "[\"Touch and hold an empty spot on your Home Screen, tap Edit, then Add Widget. Search for T3 Code and add Custom Widget. Then touch and hold it, tap Edit Widget, and choose “\",[\"title\"],\"”.\"]": [
+    "在主畫面的空白處按住，點一下「編輯」，再點一下「加入小工具」。搜尋 T3 Code 並加入 Custom Widget。接著按住它，點一下「編輯小工具」，選擇「",
+    ["title"],
+    "」。"
+  ],
+  "This widget couldn't load. Check that its environment is connected.": "這個小工具無法載入。請確認它的環境已連線。",
+  "[\"Touch and hold an empty spot on your Home Screen, tap Widgets, and add Custom Widget from T3 Code. Then choose “\",[\"title\"],\"”.\"]": [
+    "在主畫面的空白處按住，點一下「小工具」，然後從 T3 Code 加入 Custom Widget。接著選擇「",
+    ["title"],
+    "」。"
+  ],
+  "These skill instructions would make the message too long to send. Shorten the draft or choose a shorter skill.": "加入這些技能說明會讓訊息太長而無法傳送。請縮短草稿，或選擇較短的技能。",
+  "[[\"hop\"],\" · Failed\"]": [["hop"], " · 失敗"],
+  "[[\"hop\"],\" · Not checked\"]": [["hop"], " · 未檢查"],
+  "[\"+\",[\"percent\"],\"% now\"]": ["現在 +", ["percent"], "%"],
+  "[\"+\",[\"percent\"],\"% Resets momentarily\"]": ["+", ["percent"], "% 即將重設"],
+  "[\"+\",[\"percent\"],\"% in \",[\"duration\"]]": [["duration"], " 後 +", ["percent"], "%"],
+  "[\"Downloading \",[\"version\"],\".\"]": ["正在下載 ", ["version"], "。"],
+  "[\"Downloading \",[\"version\"],\" (\",[\"percent\"],\"%).\"]": [
+    "正在下載 ",
+    ["version"],
+    "（",
+    ["percent"],
+    "%）。"
+  ],
+  "[\"Another T3 Code server, such as the background service, is using this data directory, or an older background service is set up for it. Stop that server or try `t3 update`. If the older launcher cannot update, run `t3 service uninstall` and optionally reinstall with `t3 service install` from a current CLI. Use `npx t3@latest` if `t3` is missing or outdated, and pass `\",[\"flag\"],\"` to each command. Then reopen T3 Code. You can also set a separate T3CODE_HOME and pair with the running server.\"]": [
+    "另一個 T3 Code 伺服器（例如背景服務）正在使用此資料目錄，或已為它設定舊版背景服務。請停止該伺服器，或試試 `t3 update`。如果舊版啟動器無法更新，請執行 `t3 service uninstall`，需要的話再用新版 CLI 執行 `t3 service install` 重新安裝。如果找不到 `t3` 或版本過舊，請改用 `npx t3@latest`，並在每個指令加上 `",
+    ["flag"],
+    "`。然後重新開啟 T3 Code。你也可以另外設定一個 T3CODE_HOME，再與正在執行的伺服器配對。"
+  ],
+  "[\"The T3 Code background service is using this T3 home (PID \",[\"pid\"],\", port \",[\"port\"],\", version \",[\"version\"],\"). Stop it with `\",[\"command\"],\"` and reopen T3 Code. You can also set a separate T3CODE_HOME and pair with the running server.\"]": [
+    "T3 Code 背景服務正在使用此 T3 主目錄（PID ",
+    ["pid"],
+    "，連接埠 ",
+    ["port"],
+    "，版本 ",
+    ["version"],
+    "）。請用 `",
+    ["command"],
+    "` 停止它，再重新開啟 T3 Code。你也可以另外設定一個 T3CODE_HOME，再與正在執行的伺服器配對。"
+  ],
+  "[\"The T3 Code background service is using this T3 home (PID \",[\"pid\"],\", port \",[\"port\"],\"). Stop it with `\",[\"command\"],\"` and reopen T3 Code. You can also set a separate T3CODE_HOME and pair with the running server.\"]": [
+    "T3 Code 背景服務正在使用此 T3 主目錄（PID ",
+    ["pid"],
+    "，連接埠 ",
+    ["port"],
+    "）。請用 `",
+    ["command"],
+    "` 停止它，再重新開啟 T3 Code。你也可以另外設定一個 T3CODE_HOME，再與正在執行的伺服器配對。"
+  ]
 }
