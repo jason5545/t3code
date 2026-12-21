@@ -36588,5 +36588,197 @@
     "）。請用 `",
     ["command"],
     "` 停止它，再重新開啟 T3 Code。你也可以另外設定一個 T3CODE_HOME，再與正在執行的伺服器配對。"
-  ]
+  ],
+  "[[\"attempt\",\"plural\",{\"one\":[\"Provider recovered (\",[\"progress\"],\" retry)\"],\"other\":[\"Provider recovered (\",[\"progress\"],\" retries)\"]}]]": [
+    [
+      "attempt",
+      "plural",
+      {
+        "other": ["供應商已恢復（重試 ", ["progress"], " 次）"]
+      }
+    ]
+  ],
+  "[[\"attempt\",\"plural\",{\"one\":[\"Usage limit reached after \",[\"progress\"],\" retry\"],\"other\":[\"Usage limit reached after \",[\"progress\"],\" retries\"]}]]": [
+    [
+      "attempt",
+      "plural",
+      {
+        "other": ["重試 ", ["progress"], " 次後達到用量限制"]
+      }
+    ]
+  ],
+  "[[\"attempt\",\"plural\",{\"one\":[\"Provider error after \",[\"progress\"],\" retry\"],\"other\":[\"Provider error after \",[\"progress\"],\" retries\"]}]]": [
+    [
+      "attempt",
+      "plural",
+      {
+        "other": ["重試 ", ["progress"], " 次後供應商出錯"]
+      }
+    ]
+  ],
+  "Add to message": "加入訊息",
+  "Use letters, digits and underscores, starting with a letter or underscore.": "請使用英文字母、數字和底線，並以英文字母或底線開頭。",
+  "This message already has a key with that name.": "這則訊息已有同名的 secret。",
+  "Add a secret": "新增 secret",
+  "Attach": "附加",
+  "Attach files or a secret": "附加檔案或 secret",
+  "Secret…": "Secret…",
+  "Add a key or password, kept out of chat": "新增金鑰或密碼，不會出現在對話中",
+  "notification sound quiet completion finished approval input failure": "通知 音效 安靜 完成 結束 核准 輸入 失敗",
+  "Model mappings cannot form a cycle.": "模型對應不能形成循環。",
+  "[[\"field\"],\" is required.\"]": ["請填寫", ["field"], "。"],
+  "[[\"count\",\"plural\",{\"=1\":[[\"target\"],\" maps this model. Remove it from \\\"Apply to\\\" or clear its mapping first.\"],\"other\":[[\"target\"],\" map this model. Remove them from \\\"Apply to\\\" or clear their mappings first.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "=1": [["target"], " 已對應這個模型。請先在「套用到」中移除它，或清除它的對應。"],
+        "other": [["target"], " 已對應這個模型。請先在「套用到」中移除它們，或清除它們的對應。"]
+      }
+    ]
+  ],
+  "[\"Opened \",[\"unit\",\"select\",{\"hours\":[[\"count\"],\"h ago\"],\"minutes\":[[\"count\"],\"m ago\"],\"now\":\"just now\",\"other\":[[\"count\"],\"d ago\"]}]]": [
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], " 小時前開啟"],
+        "minutes": [["count"], " 分鐘前開啟"],
+        "now": "剛剛開啟",
+        "other": [["count"], " 天前開啟"]
+      }
+    ]
+  ],
+  "[\"Closed \",[\"unit\",\"select\",{\"hours\":[[\"count\"],\"h ago\"],\"minutes\":[[\"count\"],\"m ago\"],\"now\":\"just now\",\"other\":[[\"count\"],\"d ago\"]}]]": [
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], " 小時前關閉"],
+        "minutes": [["count"], " 分鐘前關閉"],
+        "now": "剛剛關閉",
+        "other": [["count"], " 天前關閉"]
+      }
+    ]
+  ],
+  "[\"Updated \",[\"unit\",\"select\",{\"hours\":[[\"count\"],\"h ago\"],\"minutes\":[[\"count\"],\"m ago\"],\"now\":\"just now\",\"other\":[[\"count\"],\"d ago\"]}]]": [
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], " 小時前更新"],
+        "minutes": [["count"], " 分鐘前更新"],
+        "now": "剛剛更新",
+        "other": [["count"], " 天前更新"]
+      }
+    ]
+  ],
+  "[\"Requested \",[\"unit\",\"select\",{\"hours\":[[\"count\"],\"h ago\"],\"minutes\":[[\"count\"],\"m ago\"],\"now\":\"just now\",\"other\":[[\"count\"],\"d ago\"]}]]": [
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], " 小時前要求"],
+        "minutes": [["count"], " 分鐘前要求"],
+        "now": "剛剛要求",
+        "other": [["count"], " 天前要求"]
+      }
+    ]
+  ],
+  "[\"asked \",[\"unit\",\"select\",{\"hours\":[[\"count\"],\"h ago\"],\"minutes\":[[\"count\"],\"m ago\"],\"now\":\"just now\",\"other\":[[\"count\"],\"d ago\"]}]]": [
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], " 小時前提問"],
+        "minutes": [["count"], " 分鐘前提問"],
+        "now": "剛剛提問",
+        "other": [["count"], " 天前提問"]
+      }
+    ]
+  ],
+  "[\"answered \",[\"unit\",\"select\",{\"hours\":[[\"count\"],\"h ago\"],\"minutes\":[[\"count\"],\"m ago\"],\"now\":\"just now\",\"other\":[[\"count\"],\"d ago\"]}]]": [
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], " 小時前回答"],
+        "minutes": [["count"], " 分鐘前回答"],
+        "now": "剛剛回答",
+        "other": [["count"], " 天前回答"]
+      }
+    ]
+  ],
+  "[\"by you, \",[\"unit\",\"select\",{\"hours\":[[\"count\"],\"h ago\"],\"minutes\":[[\"count\"],\"m ago\"],\"now\":\"just now\",\"other\":[[\"count\"],\"d ago\"]}]]": [
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["你 ", ["count"], " 小時前回答"],
+        "minutes": ["你 ", ["count"], " 分鐘前回答"],
+        "now": "你剛剛回答",
+        "other": ["你 ", ["count"], " 天前回答"]
+      }
+    ]
+  ],
+  "[\"by \",[\"who\"],\", \",[\"unit\",\"select\",{\"hours\":[[\"count\"],\"h ago\"],\"minutes\":[[\"count\"],\"m ago\"],\"now\":\"just now\",\"other\":[[\"count\"],\"d ago\"]}]]": [
+    ["who"],
+    " ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], " 小時前回答"],
+        "minutes": [["count"], " 分鐘前回答"],
+        "now": "剛剛回答",
+        "other": [["count"], " 天前回答"]
+      }
+    ]
+  ],
+  "[[\"workflow\"],\" · started \",[\"unit\",\"select\",{\"hours\":[[\"count\"],\"h ago\"],\"minutes\":[[\"count\"],\"m ago\"],\"now\":\"just now\",\"other\":[[\"count\"],\"d ago\"]}]]": [
+    ["workflow"],
+    " · ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], " 小時前開始"],
+        "minutes": [["count"], " 分鐘前開始"],
+        "now": "剛剛開始",
+        "other": [["count"], " 天前開始"]
+      }
+    ]
+  ],
+  "A guest sent this thread a message. Review it before snoozing the thread.": "訪客在這個對話傳了一則訊息。延後對話前請先檢查這則訊息。",
+  "Add machine to T3 Connect?": "要將這部電腦加入 T3 Connect 嗎？",
+  "T3 Connect join requests": "T3 Connect 加入要求",
+  "Show a notification when a machine asks to join. Dismissing or rejecting a request silences new notifications for 24 hours.": "有電腦要求加入時顯示通知。關閉或拒絕要求後，24 小時內不再通知新的要求。",
+  "Reported name": "電腦回報的名稱",
+  "Open it in your browser or share it to another app.": "請在瀏覽器中開啟，或分享到其他 App。",
+  "suggest next prompt": "建議下一則提示",
+  "tab complete": "tab 自動完成",
+  "autocomplete": "自動完成",
+  "gateway": "閘道器 gateway",
+  "connector": "連接器 connector",
+  "Add Secret": "新增 Secret",
+  "Servers from your agents' own configs. Add one to T3 Code from web or desktop.": "來自代理程式自身設定的伺服器。要加入 T3 Code，請從網頁版或桌面版新增。",
+  "Save this key privately?": "要私密儲存這個金鑰嗎？",
+  "Save these keys privately?": "要私密儲存這些金鑰嗎？",
+  "[[\"names\"],\" looks like an API key. Save it to a private file and the chat shows only its name. The agent's commands can read it for 24 hours.\"]": [
+    ["names"],
+    " 看起來是 API 金鑰。儲存到私密檔案後，對話中只會顯示名稱，代理程式的指令在 24 小時內可以讀取。"
+  ],
+  "[[\"names\"],\" look like API keys. Save them to private files and the chat shows only their names. The agent's commands can read them for 24 hours.\"]": [
+    ["names"],
+    " 看起來是 API 金鑰。儲存到私密檔案後，對話中只會顯示名稱，代理程式的指令在 24 小時內可以讀取。"
+  ],
+  "Could not save the secret. Try again.": "無法儲存 secret，請再試一次。",
+  "Paste as text": "貼上為純文字",
+  "Save privately": "私密儲存",
+  "The key was taken out of your draft. Paste it again to retry.": "金鑰已從草稿中移除，請重新貼上再試一次。",
+  "This file opens in the file viewer.": "這個檔案會在檔案檢視器中開啟。",
+  "[[\"title\"],\" · \",[\"label\"]]": [["title"], " · ", ["label"]],
+  "Snooze group…": "延後群組…",
+  "Could not snooze group": "無法延後群組",
+  "[\"Reference in \",[\"source\"]]": [["source"], " 參照"]
 }

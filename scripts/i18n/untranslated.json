@@ -20,6 +20,8 @@
     "Alt",
     "Android",
     "answer secret request",
+    "store composer secret",
+    "store pasted secret",
     "Antigravity",
     "App",
     "app update check",
@@ -762,6 +764,8 @@
     "packages/client-runtime/src/secretRequest.ts": [
       "alnum",
       "letters",
+      "invalid",
+      "taken",
       "{name} (saved in `{file}`; read it inside commands and never print it)"
     ]
   }

@@ -2,11 +2,9 @@
 import * as NodeFSP from "node:fs/promises";
 import * as NodePath from "node:path";
 import * as NodeOS from "node:os";
-import * as NodeModule from "node:module";
-import * as NodeVM from "node:vm";
 import { assert, describe, it } from "@effect/vitest";
 
-import { PI_T3_MCP_EXTENSION_SOURCE } from "./mcpExtensionSource.ts";
+import { mcpExtensionScript } from "./mcpBridge.testkit.ts";
 
 // OMP's getCommands() reports a skill file as `path`; Pi reports `sourceInfo.path`.
 interface SkillCommand {
@@ -24,13 +22,7 @@ type InputHook = (
 // Loader mirrors mcpExtensionSource.test.ts.
 async function loadInputHook(commands: ReadonlyArray<SkillCommand>) {
   const handlers = new Map<string, unknown>();
-  const source = NodeModule.stripTypeScriptTypes(
-    PI_T3_MCP_EXTENSION_SOURCE.replace(/^import .*;$/gm, "").replace(
-      "export default async function",
-      "async function",
-    ),
-  );
-  await NodeVM.runInNewContext(`${source}\nt3McpExtension(pi)`, {
+  await mcpExtensionScript.runInNewContext({
     process: { env: {}, argv: [] },
     NodeFSP,
     NodePath,

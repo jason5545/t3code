@@ -89,15 +89,16 @@ export function ProviderAuthenticationSection({
     ? auth?.phase === "starting"
       ? (localizeServerMessage(auth.message) ??
         (usesCredentials ? gt`Connecting…` : gt`Starting sign-in…`))
-      : auth?.phase === "verifying"
-        ? usesCredentials
-          ? gt`Checking credentials and loading models…`
-          : gt`Checking your account…`
-        : interaction?.type === "terminal"
-          ? gt`Complete sign-in in the terminal below.`
-          : interaction?.type === "credentials"
-            ? gt`Enter your credentials below.`
-            : gt`Finish signing in in your browser.`
+      : ((interaction ? null : localizeServerMessage(auth?.message)) ??
+        (auth?.phase === "verifying"
+          ? usesCredentials
+            ? gt`Checking credentials and loading models…`
+            : gt`Checking your account…`
+          : interaction?.type === "terminal"
+            ? gt`Complete sign-in in the terminal below.`
+            : interaction?.type === "credentials"
+              ? gt`Enter your credentials below.`
+              : gt`Finish signing in in your browser.`))
     : signedIn
       ? gt`Signed in.`
       : isDiscovering
