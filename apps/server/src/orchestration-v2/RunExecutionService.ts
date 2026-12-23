@@ -1487,7 +1487,11 @@ export const layer: Layer.Layer<
         const usage = makeTurnUsageCheckpoints();
         // The turn and threshold whose background compaction trigger was last stored at once.
         let compactionTrigger: string | undefined;
-        const assistantStreaming = makeAssistantStreamingFilter(responseStreamingMode);
+        const assistantStreaming = makeAssistantStreamingFilter(
+          responseStreamingMode,
+          undefined,
+          "live",
+        );
         // Set when ingestion ends or finalization settles the run's open items, which a later
         // streaming snapshot must not reopen.
         let idleFlushClosed = false;

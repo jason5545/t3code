@@ -216,12 +216,13 @@ function withText(
 /**
  * Paragraph mode delivers streamed text at Markdown boundaries, at most every 400ms. A snapshot
  * held back that way is delivered whole once its message has been idle for `idleFlushMs`, so a
- * provider that pauses mid-turn still shows everything it wrote. Reasoning streams its whole text
+ * provider that pauses mid-turn still shows everything it wrote. Live reasoning streams its whole text
  * on the same throttle: some models (OMP's local models) think in one unbroken paragraph.
  */
 export function makeAssistantStreamingFilter(
   mode: ResponseStreamingMode,
   idleFlushMs = ASSISTANT_IDLE_FLUSH_MS,
+  reasoning: "paragraph" | "live" = "paragraph",
 ) {
   const tracks = new Map<string, StreamTrack>();
   // Earliest deadline of any held snapshot, or earlier: a newer snapshot only pushes its own
@@ -277,7 +278,9 @@ export function makeAssistantStreamingFilter(
     const scan = advanceScan(previous?.scan ?? EMPTY_SCAN, message.text);
     const boundary = readyBoundary(scan);
     const ready =
-      event.type === "turn_item.updated" && event.turnItem.type === "reasoning"
+      reasoning === "live" &&
+      event.type === "turn_item.updated" &&
+      event.turnItem.type === "reasoning"
         ? message.text
         : boundary === -1
           ? ""

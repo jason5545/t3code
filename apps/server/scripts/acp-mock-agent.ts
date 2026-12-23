@@ -42,6 +42,7 @@ const newSessionErrorData =
 const promptResponseText = process.env.T3_ACP_PROMPT_RESPONSE_TEXT;
 const initializeDelayMs = Number(process.env.T3_ACP_INITIALIZE_DELAY_MS ?? "0");
 const supportsSessionLifecycle = process.env.T3_ACP_SESSION_LIFECYCLE === "1";
+const advertiseCompact = process.env.T3_ACP_AVAILABLE_COMMANDS === "compact";
 const supportsAcpMcp = process.env.T3_ACP_MCP_ACP === "1";
 const supportsHttpMcp = process.env.T3_ACP_MCP_HTTP === "1";
 const supportsV2Management = process.env.T3_ACP_V2_MANAGEMENT === "1";
@@ -345,6 +346,14 @@ const program = Effect.gen(function* () {
       }
       if (antigravityProfile) {
         yield* publishAntigravityCommands(sessionId);
+      } else if (advertiseCompact) {
+        yield* agent.client.sessionUpdate({
+          sessionId,
+          update: {
+            sessionUpdate: "available_commands_update",
+            availableCommands: [{ name: "compact", description: "Compact context" }],
+          },
+        });
       }
       return {
         sessionId,
