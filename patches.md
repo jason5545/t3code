@@ -3,8 +3,6 @@
 Repository: https://github.com/jason5545/t3code
 Upstream baseline: `6e24a682aa` (merged 2026-12-23).
 
-- [ ] **TODO for the next upstream sync (2026-12-23, section 17).** Check whether upstream has fixed the portable history limit in `packages/provider-core/src/server/handoffBudget.ts`. The 64,000-byte ceiling in `handoffByteCap` gives the configured 48,000 tokens the same allowance as 16,000. Fix it during the sync if still present. Verify with a Codex → Claude side chat that the larger setting can carry more than 64,000 bytes of history while respecting the target model's remaining context. Keep the separate side chat activity digest limit unchanged.
-
 ## 1. OMP provider
 
 - OMP is an independent provider instance with display name `OMP` and executable `omp`.
@@ -123,6 +121,8 @@ Upstream baseline: `6e24a682aa` (merged 2026-12-23).
 ## 17. Desktop imports the provider handoff budget from the login shell
 
 - The desktop app copies only the names in `LOGIN_SHELL_ENV_NAMES` and its hydration list (`apps/desktop/src/shell/DesktopShellEnvironment.ts`) from the login shell into the server's environment, so a `T3CODE_CONTEXT_HANDOFF_TOKEN_CAP` exported in the shell profile never reached the Mac server. The name sits after `T3CODE_TELEMETRY_ENABLED` in both lists, followed by patch 22's `T3CODE_TAILSCALE_MCP_OWNER_ACCESS` and patch 7's `T3CODE_TAILSCALE_PAIRING`; an inherited value still wins. Since upstream #28556 the desktop no longer waits for the login shell: it applies `shell-environment-cache.json` to its own environment before the server starts, then discovers in the background and sends the server a `ShellEnvironmentPatch`. Only patch fields reach the environment, so the three names are also in `ShellEnvironmentPatch` (`contracts/src/resourceTelemetry.ts`) and `CACHED_ENV_NAMES`. The server reads them through `Config`, whose default provider copies `process.env` when the runtime starts, so the first launch with no matching cache (after this update, or after `SHELL`, `ZDOTDIR` or the home directory changes) runs without them; on 2026-11-02 that launch refused Tailscale pairing as `disabled`, and the relaunch from the cache had all three. Hydrating them in the server's `fixPath` does not help for the same reason. `DesktopShellEnvironment.fork.test.ts` covers discovery, the cache and an inherited value. Drop this section if upstream forwards the variables.
+
+- The 2026-12-23 sync also separates the token setting from the byte limit on portable history. Upstream capped both preparation and delivery at 64,000 bytes. A configured 48,000 tokens now allows up to 192,000 bytes at both stages, still bounded by the target window, occupied context, new input, attachments and work reserve. The default stays at 16,000 tokens. The side chat's separate activity digest is unchanged. Drop this part when upstream honors larger configured caps.
 
 ## 19. Agents can read provider usage limits (upstream PR #24412)
 

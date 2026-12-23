@@ -13,10 +13,10 @@ import { isCompactionCommandMessage, withMessageSenderNote } from "@t3tools/cont
 import * as Config from "effect/Config";
 
 export const DEFAULT_HANDOFF_TOKEN_CAP = 16_000;
-const HANDOFF_BYTE_CAP = 64_000;
+const MAX_HANDOFF_TOKEN_CAP = 64_000;
 export const handoffTokenCapConfig = Config.Int("T3CODE_CONTEXT_HANDOFF_TOKEN_CAP").pipe(
   Config.withDefault(DEFAULT_HANDOFF_TOKEN_CAP),
-  Config.map((value) => Math.max(1_024, Math.min(HANDOFF_BYTE_CAP, value))),
+  Config.map((value) => Math.max(1_024, Math.min(MAX_HANDOFF_TOKEN_CAP, value))),
 );
 
 // Only accepted roots with matching native identity count; row reuse must not revive old usage.
@@ -107,18 +107,24 @@ export function estimateTextTokens(text: string): number {
 }
 
 export function handoffByteCap(tokenCap: number): number {
-  return Math.min(HANDOFF_BYTE_CAP, tokenCap * 4);
+  return Math.min(MAX_HANDOFF_TOKEN_CAP, tokenCap) * 4;
 }
 
 // One UTF-8 byte per remaining token keeps the native context window reservation pessimistic.
-export function handoffBudget(input: {
-  readonly tokenCap: number;
-  readonly userText: string;
-  readonly attachments: ReadonlyArray<ChatAttachment>;
-  readonly providerThread: OrchestrationV2ProviderThread;
-  readonly nativeContextEstimate: number;
-  readonly modelContextWindow?: number | undefined;
-}): number {
+export function handoffBudget(
+  input: {
+    readonly userText: string;
+    readonly attachments: ReadonlyArray<ChatAttachment>;
+    readonly providerThread: Pick<OrchestrationV2ProviderThread, "contextUsage">;
+    readonly nativeContextEstimate: number;
+    readonly modelContextWindow?: number | undefined;
+  } & ({ readonly tokenCap: number } | { readonly historyByteCap: number }),
+): number {
+  // Only an explicitly configured history budget can raise the default byte ceiling.
+  const byteCap =
+    "historyByteCap" in input
+      ? input.historyByteCap
+      : handoffByteCap(Math.min(input.tokenCap, DEFAULT_HANDOFF_TOKEN_CAP));
   const usage = input.providerThread.contextUsage;
   const window = Math.min(
     input.modelContextWindow ?? usage?.maxTokens ?? 128_000,
@@ -134,10 +140,7 @@ export function handoffBudget(input: {
     Math.max(16_000, usage == null ? Math.ceil(window / 4) : 0),
     Math.ceil(window / 2),
   );
-  return Math.max(
-    0,
-    Math.min(handoffByteCap(input.tokenCap), window - native - current - workReserve),
-  );
+  return Math.max(0, Math.min(byteCap, window - native - current - workReserve));
 }
 
 export const HANDOFF_COMMAND_OUTPUT_CHARS = 2_000;

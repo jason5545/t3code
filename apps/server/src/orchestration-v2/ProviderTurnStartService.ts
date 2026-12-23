@@ -85,6 +85,7 @@ import { contextBoundaryOrdinal, isScheduledFreshRun } from "./contextBoundary.t
 import {
   DEFAULT_HANDOFF_TOKEN_CAP,
   handoffTokenCapConfig,
+  handoffByteCap,
   handoffBudget,
   attachmentTokenAllowance,
   estimateTextTokens,
@@ -2258,7 +2259,7 @@ export const layer: Layer.Layer<
           missedRunIds,
           budget: Effect.gen(function* () {
             return handoffBudget({
-              tokenCap,
+              historyByteCap: handoffByteCap(tokenCap),
               modelContextWindow,
               userText: turnContext === "" ? userText : `${turnContext}\n\n${userText}`,
               attachments: promptAttachments,
