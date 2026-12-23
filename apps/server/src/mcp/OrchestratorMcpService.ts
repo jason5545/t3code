@@ -5,6 +5,7 @@ import {
   ProviderDriverKind,
   type RunId,
   sideChatContextThreadId,
+  isDelegatedAppThread,
   idleCompactionOf,
   isProviderAvailable,
   MessageId,
@@ -287,6 +288,8 @@ export class OrchestratorMcpService extends Context.Service<
   OrchestratorMcpService,
   OrchestratorMcpServiceShape
 >()("t3/mcp/OrchestratorMcpService") {}
+
+export const isRelativeThreadRead = (id: ThreadId) => id === "main" || id === "side";
 
 export const isThreadManagementError = Schema.is(ThreadManagementService.ThreadManagementError);
 
@@ -1827,12 +1830,75 @@ const make = Effect.gen(function* () {
     },
   );
 
+  const resolveRelativeRead = Effect.fn("OrchestratorMcpService.resolveRelativeRead")(function* (
+    caller: OrchestrationV2ThreadProjection["thread"] | undefined,
+    id: ThreadId,
+  ) {
+    if (!caller)
+      return yield* failure(
+        "invalid_request",
+        "This client is not bound to a thread. Pass a full thread ID.",
+      );
+    if (isDelegatedAppThread(caller))
+      return yield* failure(
+        "invalid_request",
+        "Subagents cannot use main or side. Pass a full thread ID.",
+      );
+    if (caller.lineage.sideChat) {
+      if (id === "side")
+        return yield* failure(
+          "invalid_request",
+          "You are in a side chat. Use main to read its main thread.",
+        );
+      if (!caller.lineage.parentThreadId)
+        return yield* failure("thread_not_found", "This side chat has no main thread.");
+      return caller.lineage.parentThreadId;
+    }
+    if (id === "main")
+      return yield* failure(
+        "invalid_request",
+        "You are in the main thread. Use side to read a side chat.",
+      );
+    const snapshot = yield* threadManagement
+      .getShellSnapshot({ location: "active", familyOf: caller.id })
+      .pipe(Effect.mapError(threadManagementFailure));
+    const candidates = snapshot.threads.filter(
+      (t) =>
+        t.lineage.sideChat === true &&
+        t.lineage.parentThreadId === caller.id &&
+        t.deletedAt === null &&
+        t.archivedAt === null,
+    );
+    if (candidates.length === 0)
+      return yield* failure("thread_not_found", "This main thread has no active side chat.");
+    if (candidates.length === 1) return candidates[0]!.id;
+    const choices = candidates
+      .map(({ id: threadId, title, latestUserAuthoredMessageAt: at }) => ({
+        threadId,
+        title,
+        latestUserAuthoredMessageAt: at == null ? null : DateTime.formatIso(at),
+      }))
+      .sort(
+        (a, b) =>
+          (b.latestUserAuthoredMessageAt ?? "").localeCompare(
+            a.latestUserAuthoredMessageAt ?? "",
+          ) || a.threadId.localeCompare(b.threadId),
+      );
+    return yield* failure(
+      "invalid_request",
+      `Multiple side chats. Read one by threadId. Newest user message first: ${jsonText(choices)}`,
+    );
+  });
+
   const loadReadableThread = Effect.fn("OrchestratorMcpService.loadReadableThread")(function* (
     scope: McpInvocationScope,
-    threadId: ThreadId,
+    requestedId: ThreadId,
     runLimit: number,
   ) {
     const { parent } = yield* loadCaller(scope, []);
+    const threadId = isRelativeThreadRead(requestedId)
+      ? yield* resolveRelativeRead(parent?.thread, requestedId)
+      : requestedId;
     const exactShell = yield* threadManagement
       .getThreadShell(threadId)
       .pipe(Effect.mapError(threadManagementFailure));

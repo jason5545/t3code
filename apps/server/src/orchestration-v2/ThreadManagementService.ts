@@ -518,6 +518,7 @@ export interface ThreadManagementServiceShape {
       | "projectId"
       | "unsettledOnly"
       | "activityCandidatesOnly"
+      | "familyOf"
       | "worktreePath"
       | "threadIds"
     >,

@@ -212,12 +212,23 @@ const handlers = {
       ),
   ),
   t3_thread_read: McpToolAccess.afterForwarding(
-    McpToolAccess.readsHistory((input) =>
-      Effect.gen(function* () {
-        const scope = yield* McpInvocationContext.McpInvocationContext;
-        const service = yield* OrchestratorMcpService.OrchestratorMcpService;
-        return yield* service.readThread(scope, input);
-      }),
+    McpToolAccess.readsHistory(
+      (input) =>
+        Effect.gen(function* () {
+          const scope = yield* McpInvocationContext.McpInvocationContext;
+          const service = yield* OrchestratorMcpService.OrchestratorMcpService;
+          return yield* service.readThread(scope, input);
+        }),
+      ({ threadId }) =>
+        OrchestratorMcpService.isRelativeThreadRead(threadId)
+          ? Effect.fail(
+              new OrchestratorMcpFailure({
+                code: "invalid_request",
+                message:
+                  "main and side refer to local threads. Omit environmentId or pass the remote thread's full ID.",
+              }),
+            )
+          : Effect.void,
     ),
     (_input, _environmentId, read) =>
       Effect.map(groupsHidden, (hidden) =>

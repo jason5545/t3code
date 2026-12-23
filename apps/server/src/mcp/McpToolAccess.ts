@@ -182,8 +182,10 @@ export const reads = <P, A, E, R>(handle: (params: P) => Effect.Effect<A, E, R>)
 const historyReads = Semaphore.makeUnsafe(2);
 
 /** A read over many threads or a whole timeline. Only two run at once; the rest wait their turn. */
-export const readsHistory = <P, A, E, R>(handle: (params: P) => Effect.Effect<A, E, R>) =>
-  reads((params: P) => historyReads.withPermits(1)(handle(params)));
+export const readsHistory = <P, A, E, R>(
+  handle: (params: P) => Effect.Effect<A, E, R>,
+  remoteCheck: RemoteCheck<P> = () => Effect.void,
+) => declare((params: P) => historyReads.withPermits(1)(handle(params)), remoteCheck);
 
 export const readsAsCaller = <P, A, E, R>(handle: (params: P) => Effect.Effect<A, E, R>) =>
   declare((params: P) => requireThreadCaller.pipe(Effect.flatMap(() => handle(params))), undefined);
