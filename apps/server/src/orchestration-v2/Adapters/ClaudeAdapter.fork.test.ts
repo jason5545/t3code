@@ -105,6 +105,7 @@ const makeHarness = Effect.gen(function* () {
           applyFlagSettings: () => Effect.void,
           setPermissionMode: () => Effect.void,
           backgroundTasks: () => Effect.succeed(false),
+          hasListeningServer: Effect.succeed(false),
           mcpServerStatus: Effect.succeed([]),
           readMcpResource: () => Effect.die("unexpected MCP resource read"),
           callMcpTool: () => Effect.die("unexpected MCP tool call"),
