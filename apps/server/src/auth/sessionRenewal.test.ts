@@ -460,7 +460,7 @@ it.layer(Layer.mergeAll(NodeServices.layer, NodeCrypto.layer))(
       Effect.gen(function* () {
         const environmentAuth = yield* EnvironmentAuth.EnvironmentAuth;
         const sessions = yield* SessionStore.SessionStore;
-        const reasonFor = (token: string) =>
+        const reasonsFor = (token: string) =>
           environmentAuth
             .authenticateHttpRequest(
               HttpServerRequest.fromWeb(
@@ -473,7 +473,11 @@ it.layer(Layer.mergeAll(NodeServices.layer, NodeCrypto.layer))(
               Effect.flip,
               Effect.map((error) =>
                 EnvironmentAuth.isServerAuthCredentialError(error)
-                  ? EnvironmentAuth.serverAuthCredentialReason(error)
+                  ? {
+                      reason: EnvironmentAuth.serverAuthCredentialReason(error),
+                      credentialFailureReason:
+                        EnvironmentAuth.serverAuthCredentialFailureReason(error),
+                    }
                   : error._tag,
               ),
             );
@@ -483,9 +487,18 @@ it.layer(Layer.mergeAll(NodeServices.layer, NodeCrypto.layer))(
         yield* sessions.revoke(revoked.sessionId);
         yield* TestClock.adjust(Duration.days(31));
 
-        expect(yield* reasonFor(revoked.token)).toBe("session_revoked");
-        expect(yield* reasonFor(expired.token)).toBe("session_expired");
-        expect(yield* reasonFor(`${expired.token}x`)).toBe("invalid_credential");
+        expect(yield* reasonsFor(revoked.token)).toEqual({
+          reason: "invalid_credential",
+          credentialFailureReason: "session_revoked",
+        });
+        expect(yield* reasonsFor(expired.token)).toEqual({
+          reason: "invalid_credential",
+          credentialFailureReason: "session_expired",
+        });
+        expect(yield* reasonsFor(`${expired.token}x`)).toEqual({
+          reason: "invalid_credential",
+          credentialFailureReason: undefined,
+        });
       }).pipe(Effect.provide(layerAuth)),
     );
   },
