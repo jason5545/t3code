@@ -179,8 +179,12 @@ function replyBefore(
   return null;
 }
 
-/** A reply long enough to be an answer rather than narration between tool calls. */
-function isSubstantiveReply(reply: AssistantReply): boolean {
+// Marking an agent message final survives later tools, even after the real answer arrives.
+export function shouldFinalizeBackgroundReply(reply: { readonly text: string }): boolean {
+  return reply.text.trim().length >= TURN_FOLD_CLASSIFICATION_TEXT_MAX_CHARS;
+}
+
+function isSubstantiveReply(reply: { readonly text: string }): boolean {
   const text = reply.text.trim();
   return text.length >= 120 && !isShortInterimNarration(text);
 }

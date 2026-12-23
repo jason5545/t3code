@@ -1,6 +1,13 @@
 {
   "customNotices": [
     {
+      "bundles": ["desktop"],
+      "license": "MIT",
+      "name": "harness-memory trigger matcher (fork)",
+      "sourceUrl": "https://github.com/smc2315/harness-memory/tree/5197295f25ef6e4a4817730259a9ef6b6ab24737/src/activation",
+      "noticeFile": "packages/memory-trigger-engine/src/vendor/harness-memory/LICENSE"
+    },
+    {
       "bundles": ["desktop", "mobile"],
       "license": "MIT",
       "name": "Apple Speech engine (adapted from @react-native-ai/apple)",
@@ -14,25 +21,6 @@
           ]
         }
       ]
-    },
-    {
-      "bundles": ["desktop", "mobile", "web"],
-      "license": "MIT",
-      "name": "GitHub gemoji alias data",
-      "sourceUrl": "https://github.com/github/gemoji/blob/fadaeaf1f1a9be82b321316a6c5502e43138b2f6/db/emoji.json",
-      "generatedNotices": [
-        {
-          "licenseId": "MIT",
-          "copyrights": ["Copyright (c) 2019 GitHub, Inc."]
-        }
-      ]
-    },
-    {
-      "bundles": ["desktop"],
-      "license": "MIT",
-      "name": "harness-memory trigger matcher (fork)",
-      "sourceUrl": "https://github.com/smc2315/harness-memory/tree/5197295f25ef6e4a4817730259a9ef6b6ab24737/src/activation",
-      "noticeFile": "packages/memory-trigger-engine/src/vendor/harness-memory/LICENSE"
     },
     {
       "name": "opencode Office viewers",

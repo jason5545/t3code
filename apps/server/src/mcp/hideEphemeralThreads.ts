@@ -168,11 +168,11 @@ export const layer = Layer.effect(
       interruptThread: Effect.fnUntraced(function* (input) {
         return yield* unlessHiddenInProject(input, base.interruptThread(input));
       }),
-      settleAfterRun: Effect.fnUntraced(function* (input) {
-        return yield* unlessHiddenInProject(input, base.settleAfterRun(input));
+      closeAfterRun: Effect.fnUntraced(function* (input) {
+        return yield* unlessHiddenInProject(input, base.closeAfterRun(input));
       }),
-      settleThread: Effect.fnUntraced(function* (input) {
-        return yield* unlessHidden(input.threadId, base.settleThread(input));
+      closeThread: Effect.fnUntraced(function* (input) {
+        return yield* unlessHidden(input.threadId, base.closeThread(input));
       }),
       stopDelegatedTasks: Effect.fnUntraced(function* (input) {
         return yield* unlessHidden(input.threadId, base.stopDelegatedTasks(input));

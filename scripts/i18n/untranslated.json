@@ -737,7 +737,12 @@
     "apps/web/src/components/chat/ApprovalText.tsx": ["complete", "cut", "end"],
     "apps/web/src/components/GitHubStarPrompt.tsx": ["dismiss GitHub star prompt"],
     "apps/web/src/components/chat/ProviderStatusBanner.tsx": ["install"],
-    "apps/web/src/components/settings/McpServerDialog.tsx": ["npx", "Authorization"],
+    "apps/web/src/components/settings/McpServerDialog.tsx": [
+      "npx",
+      "Authorization",
+      "npx",
+      "Authorization"
+    ],
     "apps/web/src/components/workflows/WorkflowInbox.tsx": [
       "workflow answer",
       "⌘ Enter",
@@ -767,6 +772,9 @@
       "invalid",
       "taken",
       "{name} (saved in `{file}`; read it inside commands and never print it)"
-    ]
+    ],
+    "apps/mobile/src/features/settings/McpServerSheet.tsx": ["npx", "Authorization", "my-server"],
+    "apps/web/src/state/linkedThreadView.ts": ["linked thread open"],
+    "packages/client-runtime/src/threadJumpHints.ts": ["Ctrl+{0}"]
   }
 }

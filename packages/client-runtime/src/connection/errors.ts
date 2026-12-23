@@ -406,6 +406,8 @@ export function mapRemoteEnvironmentError(
         traceId: error.traceId,
         hop: "server",
         via,
+        failureCause: "server_error",
+        httpStatus: 500,
       });
     case "RemoteEnvironmentAuthUndeclaredStatusError":
       // Fork patch 7: only a client that refuses redirects sees one; a 3xx went nowhere.

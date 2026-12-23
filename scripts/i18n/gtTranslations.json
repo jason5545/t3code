@@ -36780,5 +36780,264 @@
   "[[\"title\"],\" · \",[\"label\"]]": [["title"], " · ", ["label"]],
   "Snooze group…": "延後群組…",
   "Could not snooze group": "無法延後群組",
-  "[\"Reference in \",[\"source\"]]": [["source"], " 參照"]
+  "[\"Reference in \",[\"source\"]]": [["source"], " 參照"],
+  "[\"Write \",[\"reference\"],\" to read a value from the environment's variables instead of saving it here.\"]": [
+    "輸入 ",
+    ["reference"],
+    " 即可從環境變數讀取值，不必在這裡儲存。"
+  ],
+  "[\"T3 Code on \",[\"host\"],\" returned an error\"]": [["host"], " 上的 T3 Code 回報錯誤"],
+  "[\"Retry. If it keeps failing, restart T3 Code on \",[\"host\"],\".\"]": [
+    "請再試一次。若仍然失敗，請重新啟動 ",
+    ["host"],
+    " 上的 T3 Code。"
+  ],
+  "[\"If that doesn't help, copy the diagnostics and check T3 Code's log on \",[\"host\"],\" for the trace ID.\"]": [
+    "若仍無法解決，請複製診斷資訊，再到 ",
+    ["host"],
+    " 上的 T3 Code 記錄檔查詢追蹤 ID。"
+  ],
+  "[\"'\",[\"name\"],\"' exceeds the \",[\"limit\"],\" MB attachment limit over T3 Connect. Connect over LAN or Tailscale to attach files up to \",[\"directLimit\"],\" GB.\"]": [
+    "「",
+    ["name"],
+    "」超過 T3 Connect 的附件大小上限（",
+    ["limit"],
+    " MB）。改用區域網路或 Tailscale 連線，即可附加最大 ",
+    ["directLimit"],
+    " GB 的檔案。"
+  ],
+  "[\"'\",[\"name\"],\"' exceeds the \",[\"limit\"],\" MB attachment limit on this connection. Connect over LAN or Tailscale to attach files up to \",[\"directLimit\"],\" GB.\"]": [
+    "「",
+    ["name"],
+    "」超過這個連線 的附件大小上限（",
+    ["limit"],
+    " MB）。改用區域網路或 Tailscale 連線，即可附加最大 ",
+    ["directLimit"],
+    " GB 的檔案。"
+  ],
+  "Sends no usage data, error reports or diagnostics.": "不傳送使用資料、錯誤報告或診斷資訊。",
+  "Sends basic usage data, such as the providers and models you use.": "傳送基本使用資料，例如你使用的供應商和模型。",
+  "Also sends error reports, performance data and custom model names.": "還會傳送錯誤報告、效能資料和自訂模型名稱。",
+  "T3 Code is open source. Telemetry tells us how many people use it and which providers and models they use.": "T3 Code 是開放原始碼軟體。遙測資料能讓我們知道有多少人使用 T3 Code，以及大家使用哪些供應商和模型。",
+  "No file at that path matches a supported model variant that is not installed yet.": "這個路徑下的檔案都不符合支援且尚未安裝的模型版本。",
+  "Copy file": "複製檔案",
+  "[\"Forked from \",[\"title\"]]": ["從 ", ["title"], " 分支出來"],
+  "[\"Started by \",[\"title\"]]": ["由 ", ["title"], " 啟動"],
+  "[\"Open workflow run: \",[\"title\"]]": ["開啟工作流程執行紀錄「", ["title"], "」"],
+  "Source thread": "來源對話",
+  "Failed to undo snooze": "無法復原延後操作",
+  "[\"On a device already connected to this environment, open Settings → Sharing & access and approve the code. Or run\",\" \",{\"t\":\"code\",\"i\":1,\"c\":[\"t3 auth connect-device approve \",{\"i\":2,\"v\":\"v\"}]},\" \",\"on the environment's machine. Then reload this page.\"]": [
+    "請在已連上這個環境的裝置開啟「設定 → 共用與存取」，核准這組代碼。也可以在該環境所在的電腦執行",
+    " ",
+    {
+      "t": "code",
+      "i": 1,
+      "c": [
+        "t3 auth connect-device approve ",
+        {
+          "i": 2,
+          "v": "v"
+        }
+      ]
+    },
+    "，完成後請重新載入此頁。"
+  ],
+  "Output truncated": "輸出已截斷",
+  "Copy log path": "複製記錄檔路徑",
+  "Open parent agent on a linked environment": "在已連結的環境中開啟上層代理程式",
+  "Open original thread": "開啟原始對話",
+  "Stopped before the agent confirmed reading this. It may not have been delivered.": "代理程式在確認已讀前就停止了，這則訊息可能尚未送達。",
+  "[{\"t\":\"span\",\"i\":1,\"c\":\"answered by\"},\" \",{\"i\":2,\"v\":\"v\"}]": [
+    {
+      "t": "span",
+      "i": 1,
+      "c": "回答者"
+    },
+    " ",
+    {
+      "i": 2,
+      "v": "v"
+    }
+  ],
+  "Context merged back. Your next message will include it.": "已將脈絡合併回主對話，下一則訊息會一併送出。",
+  "This line is too long for screen readers. Disable line wrapping to read it.": "這一行太長，螢幕閱讀器無法朗讀。請關閉自動換行。",
+  "[[\"count\",\"plural\",{\"one\":[\"[blob: \",[\"count\"],\" byte]\"],\"other\":[\"[blob: \",[\"count\"],\" bytes]\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["[blob: ", ["count"], " 位元組]"]
+      }
+    ]
+  ],
+  "[[\"path\"],\" changed on disk while you were editing. Open it again to choose which version to keep.\"]": [
+    "編輯期間，磁碟上的 ",
+    ["path"],
+    " 已變更。請重新開啟檔案，選擇要保留的版本。"
+  ],
+  "Downloading file…": "正在下載檔案…",
+  "You can paste it when the download finishes.": "下載完成後即可貼上。",
+  "Copying file…": "正在複製檔案…",
+  "[[\"hidden\",\"plural\",{\"other\":[[\"hidden\"],\" hidden\"]}]]": [
+    [
+      "hidden",
+      "plural",
+      {
+        "other": ["已隱藏 ", ["hidden"], " 個"]
+      }
+    ]
+  ],
+  "File copied": "檔案已複製",
+  "The file could not be saved on this computer. Check its free disk space.": "無法將檔案儲存到這部電腦。請檢查剩餘的磁碟空間。",
+  "[\"Not changed: \",[\"names\"],\".\"]": [["names"], " 未變更。"],
+  "[\"T3 Code collects pseudonymous product usage data to improve the app. To change the level or turn it off, open Settings. For details, see the\",\" \",{\"t\":\"a\",\"i\":1,\"c\":\"privacy policy\"},\".\"]": [
+    "T3 Code 會收集以代號識別的使用資料，協助改善軟體。你可以在「設定」中調整遙測層級或關閉遙測。詳細說明請參閱",
+    " ",
+    {
+      "t": "a",
+      "i": 1,
+      "c": "隱私權政策"
+    },
+    "。"
+  ],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\"+ files\"],\"other\":[[\"count\"],\"+ files\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], "+ 個檔案"]
+      }
+    ]
+  ],
+  "Previously approved": "曾核准",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" \",[\"terms\",\"select\",{\"cr\":\"change requests\",\"mr\":\"merge requests\",\"other\":\"pull requests\"}],\" chained by base branch.\"],\"other\":[[\"count\"],\" \",[\"terms\",\"select\",{\"cr\":\"change requests\",\"mr\":\"merge requests\",\"other\":\"pull requests\"}],\" chained by base branch.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [
+          ["count"],
+          " 個 ",
+          [
+            "terms",
+            "select",
+            {
+              "cr": "變更要求",
+              "mr": "merge request",
+              "other": "pull request"
+            }
+          ],
+          " 依基底分支串連。"
+        ],
+        "other": [
+          ["count"],
+          " 個 ",
+          [
+            "terms",
+            "select",
+            {
+              "cr": "變更要求",
+              "mr": "merge request",
+              "other": "pull request"
+            }
+          ],
+          " 依基底分支串連。"
+        ]
+      }
+    ]
+  ],
+  "Only this machine can connect, plus your own devices when T3 Connect is on.": "只有這部電腦可以連線。開啟 T3 Connect 後，你的其他裝置也能連線。",
+  "T3 Code handles HTTP MCP sign-in. Sign in again here if you signed in elsewhere. Once T3 Code knows the tools, Claude starts command servers on first use. To start a server every session, use Settings → Tools. Changes apply when the agent restarts.": "T3 Code 負責處理 HTTP MCP 伺服器的登入。若已在別處登入，請在這裡重新登入。T3 Code 取得工具清單後，Claude 會在第一次使用工具時啟動對應的指令伺服器。若要在每次對話時都啟動某個伺服器，請前往「設定 → 工具」。變更會在代理程式重新啟動後生效。",
+  "Permanently delete tool calls and reasoning after a subagent is idle for 2 days or another thread for 30 days, and long tool input and output from before a compaction after 2 days. Messages and answers stay. Runs only when the database is over 1 GiB.": "子代理程式閒置 2 天或其他對話閒置 30 天後，永久刪除工具呼叫和推理紀錄。壓縮脈絡 2 天後，也會刪除壓縮前較長的工具輸入和輸出。訊息和回答都會保留。只有資料庫超過 1 GiB 時才會執行。",
+  "Delete old tool calls": "刪除舊的工具呼叫",
+  "These are EXPERIMENTAL features.": "這些功能仍在實驗階段。",
+  "Things here can break, change and disappear at any point": "這裡的功能隨時可能失效、變更或移除",
+  "[\"Scheduled by\",\" \",{\"i\":1,\"v\":\"v\"}]": [
+    "排程設定者",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    }
+  ],
+  "Open file links in": "檔案連結的開啟位置",
+  "Privacy & telemetry": "隱私權與遙測",
+  "File links": "檔案連結",
+  "Where a click on a file in the chat opens it. The dialog leaves the side panel as it is.": "選擇點選對話中的檔案時，要在哪裡開啟。使用對話方塊可保留側邊面板的目前畫面。",
+  "Reset where file links open to default": "將檔案連結的開啟位置還原為預設值",
+  "[\"Locked by \",[\"source\"]]": ["已由 ", ["source"], " 鎖定"],
+  "Older version": "舊版本",
+  "Paused until its login shell answers": "已暫停，正在等候登入 shell 回應",
+  "Telemetry is off on this computer.": "這部電腦已關閉遙測。",
+  "Turn telemetry off?": "關閉遙測？",
+  "[\"Use \",[\"level\"],\" telemetry?\"]": ["將遙測層級設為「", ["level"], "」？"],
+  "[\"Applies to: \",[\"names\"],\".\"]": ["適用於 ", ["names"], "。"],
+  "[\"Use \",[\"level\"]]": ["使用「", ["level"], "」"],
+  "Telemetry level": "遙測層級",
+  "Also send more from": "也從這些裝置傳送更多資料",
+  "Apply everywhere": "全部套用",
+  "Start with every Claude session": "每次開始 Claude 對話時都啟動",
+  "Untrusted certificate": "不受信任的憑證",
+  "T3 Code couldn't verify the MCP server's TLS certificate when checking for sign-in. If you use a private CA, set NODE_EXTRA_CA_CERTS to its PEM file and restart the T3 Code server.": "T3 Code 檢查登入方式時，無法驗證 MCP 伺服器的 TLS 憑證。若使用私人憑證授權單位（CA），請將 NODE_EXTRA_CA_CERTS 設為該 CA 的 PEM 檔案路徑，再重新啟動 T3 Code 伺服器。",
+  "Runs on this machine.": "在這部電腦上執行。",
+  "sorry": "不對",
+  "beta database size disk storage cleanup retention tool output reasoning": "測試版 資料庫 大小 磁碟 儲存 清理 保留 工具 輸出 推理",
+  "Telemetry": "遙測",
+  "privacy analytics usage data tracking opt out diagnostics crash reports off minimal full": "隱私權 分析 使用資料 追蹤 停用 診斷 當機報告 關閉 最少 完整",
+  "click file path chip preview dialog popup modal right panel side panel": "點選 檔案 路徑 標籤 預覽 對話方塊 快顯視窗 強制回應 右側面板 側邊面板",
+  "The T3 Connect sign-in did not load.": "無法載入 T3 Connect 登入狀態。",
+  "This device's T3 Connect sign-in did not load": "無法載入這部裝置的 T3 Connect 登入狀態",
+  "Reload or restart T3 Code on this device.": "請在這部裝置上重新載入或重新啟動 T3 Code。",
+  "If it still does not load, sign in to T3 Connect again in Settings.": "若仍無法載入，請在「設定」中重新登入 T3 Connect。",
+  "T3 Connect sign-in did not load": "無法載入 T3 Connect 登入狀態",
+  "[\"Reload to reconnect \",[\"environment\"],\".\"]": [
+    "重新載入即可重新連上 ",
+    ["environment"],
+    "。"
+  ],
+  "previously approved": "曾核准",
+  "withdrew approval": "已撤回核准",
+  "This device caches each environment's thread list, opened threads, their images and server config in the app cache directory so threads paint before they load. Clearing it keeps your environments, sign-ins and settings; the cache refills as you use the app. Android may also clear it when storage runs low.": "為了在載入完成前顯示對話，這部裝置會將各環境的對話清單、開過的對話、對話中的圖片和伺服器設定暫存到 App 的快取目錄。清除快取會保留環境、登入狀態和設定。繼續使用時，系統會重新建立快取。儲存空間不足時，Android 也可能清除快取。",
+  "[\"This device caches each environment's thread list, opened threads, their images and server config under \",[\"path\"],\" so threads paint before they load. Clearing it keeps your environments, sign-ins and settings; the cache refills as you use the app. iOS may also clear it when storage runs low.\"]": [
+    "為了在載入完成前顯示對話，這部裝置會將各環境的對話清單、開過的對話、對話中的圖片和伺服器設定暫存到 ",
+    ["path"],
+    "。清除快取會保留環境、登入狀態和設定。繼續使用時，系統會重新建立快取。儲存空間不足時，iOS 也可能清除快取。"
+  ],
+  "Set the issuer only if it isn't the server itself, and the token endpoint only if it isn't on the issuer's address.": "只有在伺服器本身不負責核發 token時，才需要設定核發者。只有在 token 端點與核發者的位址不同時，才需要設定 token 端點。",
+  "Issuer": "核發者",
+  "Token endpoint": "Token 端點",
+  "Environment variable": "環境變數",
+  "One per line": "每行一個",
+  "Unnamed": "未命名",
+  "Searching users…": "正在搜尋使用者…",
+  "[{\"t\":\"Text\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},{\"t\":\"Text\",\"i\":3,\"c\":\" previously approved\"}]": [
+    {
+      "t": "Text",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    {
+      "t": "Text",
+      "i": 3,
+      "c": " 曾核准"
+    }
+  ],
+  "[{\"t\":\"Text\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},{\"t\":\"Text\",\"i\":3,\"c\":\" withdrew approval\"}]": [
+    {
+      "t": "Text",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    {
+      "t": "Text",
+      "i": 3,
+      "c": " 已撤回核准"
+    }
+  ]
 }

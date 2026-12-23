@@ -1,7 +1,9 @@
 # Fork patches
 
 Repository: https://github.com/jason5545/t3code
-Upstream baseline: `d8e63ce349` (merged 2026-12-21).
+Upstream baseline: `6e24a682aa` (merged 2026-12-23).
+
+- [ ] **TODO for the next upstream sync (2026-12-23, section 17).** Check whether upstream has fixed the portable history limit in `packages/provider-core/src/server/handoffBudget.ts`. The 64,000-byte ceiling in `handoffByteCap` gives the configured 48,000 tokens the same allowance as 16,000. Fix it during the sync if still present. Verify with a Codex → Claude side chat that the larger setting can carry more than 64,000 bytes of history while respecting the target model's remaining context. Keep the separate side chat activity digest limit unchanged.
 
 ## 1. OMP provider
 
@@ -219,6 +221,10 @@ Upstream baseline: `d8e63ce349` (merged 2026-12-21).
 - Upstream files: `ProviderTurnStartService.ts` (one entry in `restartNote` and its import), `ClaudeAdapter.ts` (the `onPreToolUse` option, the `PreToolUse` registration and the call site), `server.ts` (the two layers), `vite.config.ts` (the vendor folder in both ignore lists), `apps/server/package.json` (the dependency), `third-party-licenses.config.json` (harness-memory's notice).
 - Checked by `triggers.fork.test.ts` (`npm test`/`npm run test`/PowerShell `& npm.cmd test` as one command and not `pnpm test`, a one-token cmd refused, `fetch` against `prefetch` and `git fetch`, a CJK term, both kinds of `projects`, the limits, the Codex wrapper) and `MemoryTriggers.fork.test.ts` (an unanswered run's hint resent by the next run, an answered one not, the same after a restart, which items count as an answer, 304 keeps the snapshot, an unreachable address falls back to the 0600 cache, the 4-hour window with a test clock, a queued tool hit, no log for an ephemeral thread, the hook's output). On 2026-12-15 a scratch server with a fixture snapshot showed Claude Haiku quoting the hook's line for `wrangler d1 execute … --local`, Codex Luna quoting a term hint whose prompt carried it before `User message:` while the thread's user message did not, a Codex `git rev-parse --show-toplevel` hint arriving the next turn, and neither resent within the window. Matching 300 signatures against 1,000 calls took p50 0.048 ms and p95 0.077 ms.
 
+## 36. Antigravity background progress stays in the work log
+
+Upstream #62576 started marking progress notes of 120 characters as final when tools resumed in the same turn (pingdotgg/t3code#63276). Only that automatic ACP decision now requires the existing 400-character long-answer threshold. Explicit steer replies and ordinary timeline folding keep their own rules. Drop this patch once upstream fixes #63276.
+
 ## Extension system
 
 - Fork features that only add something (an MCP tool, a settings section, a row, a badge, a watcher) plug into named extension points. The upstream file holds one generic line per point instead of one import and one call per feature, and a later feature that fits an existing point edits no upstream file.
@@ -255,7 +261,7 @@ Upstream baseline: `d8e63ce349` (merged 2026-12-21).
 - Fork test cases live in `*.fork.test.ts` beside the file they cover, each with a copy of the small harness it needs, so upstream can rewrite or delete its own tests without conflicts. Upstream test files carry no fork edits.
 - The two Pi adapter cases (OMP todo list, usage kept on Stop) are in `packages/provider-pi/src/server/adapter.fork.test.ts` since the 2026-12-15 sync, when upstream moved its fake Pi into `fakePi.testkit.ts` and its harness into `@t3tools/provider-testing/adapterHarness`; until then they sat in upstream's `adapter.test.ts`.
 - Upstream's `t3code/no-mock-soup-in-tests` rule (2026-12-15 sync) flags `Layer.mock` and `vi.mock`. The fork's tests written before it carry a file-level `oxlint-disable` with a reason instead of being rewritten onto `Story.make`.
-- Exception: `agentContextBudget.json` holds the fork's sizes: its MCP tool list is 67,732 bytes against upstream's 65,189 (2026-12-21 sync), from the fork's extra tools. When a merge touches either file, run the test and copy the measured values it prints.
+- Exception: `agentContextBudget.json` holds the fork's sizes: its MCP tool list is 67,937 bytes against upstream's 65,394 (2026-12-23 sync), from the fork's extra tools. When a merge touches either file, run the test and copy the measured values it prints.
 - Exception: upstream's `DesktopBrowserHost.test.ts` expects `background: false` on every `attached` event (patch 24), and `claudeUsageLimits.test.ts` expects the `model` the fork adds to a model-scoped window; the fork's own usage cases are in `claudeUsageLimits.fork.test.ts`. Upstream #49319 (2026-12-10 sync) deleted most of the cases the fork had edited, so those edits went with them.
 - Exception: upstream's mobile `ConnectionsNewRouteScreen.test.tsx` mocks `./TailnetServerSection` (one line), because patch 7's add-screen section loads the connection runtime, which needs Expo's `__DEV__`.
 - A copied harness does not follow upstream. When upstream changes the code under test, the fork file fails to compile or its test fails; fix it there.
