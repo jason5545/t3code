@@ -280,6 +280,8 @@ class HybridT3Platform : HybridT3PlatformSpec() {
     return "$version ($code)"
   }
 
+  override fun getReduceMotion(): Boolean = !android.animation.ValueAnimator.areAnimatorsEnabled()
+
   override fun getAppState(): String = AndroidDeviceSignals.appState
 
   override fun getLastBackgroundDurationMs(): Double? = AndroidDeviceSignals.lastBackgroundDurationMs

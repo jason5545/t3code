@@ -141,6 +141,8 @@ export declare class T3Platform extends HybridObject {
   /** Removes the cache file or directory at `path`; absent paths are fine. Off the main thread. */
   removeCacheFiles(path: string): Promise<void>;
 
+  getReduceMotion(): boolean;
+
   /** The app's state: `active`, `inactive` or `background`. */
   getAppState(): string;
 

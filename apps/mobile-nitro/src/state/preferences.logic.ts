@@ -308,6 +308,7 @@ const Preferences = Schema.Struct({
   resizeImageAttachments: Schema.Boolean,
   /** Open a thread at its last user message instead of its end. */
   openThreadsAtLastUserMessage: Schema.Boolean,
+  showRightSeat: Schema.optional(Schema.Boolean),
   /** Fill usage limit bars from 0% to 100% used instead of draining remaining allowance. */
   usageLimitsShowUsed: Schema.Boolean,
 });
@@ -629,6 +630,7 @@ export function decodePreferences(raw: string | undefined): Preferences {
       record.openThreadsAtLastUserMessage,
       DEFAULT_PREFERENCES.openThreadsAtLastUserMessage,
     ),
+    ...(typeof record.showRightSeat === "boolean" ? { showRightSeat: record.showRightSeat } : {}),
     usageLimitsShowUsed: boolOr(
       record.usageLimitsShowUsed,
       DEFAULT_PREFERENCES.usageLimitsShowUsed,

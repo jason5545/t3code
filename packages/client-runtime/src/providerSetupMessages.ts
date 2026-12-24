@@ -12,6 +12,9 @@ const EXACT: Readonly<Record<string, string>> = {
   "Tailnet server suggestions": "tailnet 伺服器建議",
   "Servers found on your tailnet, offered when you add an environment. The mobile app keeps showing them.":
     "新增環境時，列出在你的 tailnet 上找到的伺服器。行動版 App 仍會顯示。",
+  "Right Seat": "小右",
+  "Show a companion in the current thread that follows the agent’s activity.":
+    "在目前的對話中顯示小右，動作會隨代理程式的工作狀態改變。",
   "Summary badge": "摘要標記",
   "Marks a Claude update that is the provider's summary, not the agent's words.":
     "標出 Claude 的進度說明其實是供應商給的摘要，不是代理程式的原話。",

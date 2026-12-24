@@ -20,6 +20,7 @@
   "10120b5d944f12a4": ["Impossible d’encoder le catalogue de connexions local : ", ["cause"]],
   "cca73d77b4caa2c8": ["Impossible de charger le catalogue de connexions local : ", ["cause"]],
   "170a1b2663000416": ["Impossible d’enregistrer le catalogue de connexions local : ", ["cause"]],
+  "286e24062fc293a2": "Show Right Seat in the current thread",
   "3d57efc5e941cd4b": "Conversations",
   "0d58d7191072afa1": "Sélectionnez un fil",
   "79dc52c991659484": "Choisissez un fil dans la barre latérale ou démarrez un nouveau fil.",

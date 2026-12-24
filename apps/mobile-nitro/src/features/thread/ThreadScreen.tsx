@@ -1,3 +1,4 @@
+import { ThreadSlot } from "../../extensions/thread.ts";
 import { resolveThreadRequest } from "@t3tools/client-runtime/state/thread-status";
 import { hasPendingMergeBack } from "@t3tools/client-runtime/state/thread-workflows";
 import { useAtomMount, useAtomValue } from "@effect/atom-react";
@@ -1284,6 +1285,7 @@ export function ThreadScreen(props?: { readonly inspectorPreview?: ThreadInspect
             onClose={accessory === "background" ? hideAccessory : null}
           />
         ) : null}
+        <ThreadSlot name="thread.accessory" threadRef={threadRef} />
         <ThreadInlineWorkflowCards threadRef={threadRef} />
         <ThreadStatusPills
           threadRef={threadRef}

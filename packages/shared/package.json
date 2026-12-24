@@ -8,6 +8,7 @@
     "./formatBytes": "./src/formatBytes.ts",
     "./messageTimestamp": "./src/messageTimestamp.ts",
     "./markdownFileIcon": "./src/markdownFileIcon.ts",
+    "./right-seat.webp": "./assets/right-seat.webp",
     "./png": "./src/png.ts",
     "./pullRequestAnchor": "./src/pullRequestAnchor.ts",
     "./pullRequestArtifact": "./src/pullRequestArtifact.ts",

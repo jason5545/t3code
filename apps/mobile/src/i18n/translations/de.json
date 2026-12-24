@@ -20,6 +20,7 @@
   "10120b5d944f12a4": ["Der lokale Verbindungskatalog konnte nicht codiert werden: ", ["cause"]],
   "cca73d77b4caa2c8": ["Der lokale Verbindungskatalog konnte nicht geladen werden: ", ["cause"]],
   "170a1b2663000416": ["Der lokale Verbindungskatalog konnte nicht gespeichert werden: ", ["cause"]],
+  "286e24062fc293a2": "Show Right Seat in the current thread",
   "3d57efc5e941cd4b": "Threads",
   "0d58d7191072afa1": "Thread auswählen",
   "79dc52c991659484": "Wähle einen Thread aus der Seitenleiste oder starte einen neuen Thread.",

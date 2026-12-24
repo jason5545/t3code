@@ -20,6 +20,7 @@
   "10120b5d944f12a4": ["Kunde inte koda den lokala anslutningskatalogen: ", ["cause"]],
   "cca73d77b4caa2c8": ["Kunde inte läsa in den lokala anslutningskatalogen: ", ["cause"]],
   "170a1b2663000416": ["Kunde inte spara den lokala anslutningskatalogen: ", ["cause"]],
+  "286e24062fc293a2": "Show Right Seat in the current thread",
   "3d57efc5e941cd4b": "Trådar",
   "0d58d7191072afa1": "Välj en tråd",
   "79dc52c991659484": "Välj en tråd i sidofältet eller starta en ny tråd.",

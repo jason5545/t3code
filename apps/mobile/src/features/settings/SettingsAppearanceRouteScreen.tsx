@@ -1,3 +1,4 @@
+import { ThreadSlot } from "../../extensions/thread";
 import { useAtomValue } from "@effect/atom-react";
 import { saveMobilePreferences, usageLimitsShowUsedAtom } from "../../state/preferences";
 import { useAtomCommand } from "../../state/use-atom-command";
@@ -41,6 +42,7 @@ export function SettingsAppearanceRouteScreen() {
         <CodeAppearanceSection />
         <ToolCallsAppearanceSection />
         <SettingsSection>
+          <ThreadSlot name="settings.appearance" />
           <SettingsSwitchRow
             label={gt`Show usage consumed`}
             subtitle={gt`Fill usage limit bars from 0% to 100% used instead of draining the remaining allowance.`}

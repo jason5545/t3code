@@ -1,3 +1,4 @@
+import { ThreadSlot } from "../../extensions/thread";
 import { localizeProviderOptionLabel } from "../../locale/serverMessages";
 import { ChildThreadApprovals } from "./ChildThreadApprovals";
 import { useFormattingLocale } from "../../i18n/formattingLocale";
@@ -2073,6 +2074,12 @@ function ThreadDetailBody(
                     keyboardShouldPersistTaps="handled"
                     nestedScrollEnabled
                   >
+                    {props.selectedThreadDetailRef && !props.draftMode ? (
+                      <ThreadSlot
+                        name="thread.accessory"
+                        threadRef={props.selectedThreadDetailRef}
+                      />
+                    ) : null}
                     {props.queuedRunEdit !== null ? (
                       <Animated.View
                         className="shrink-0"

@@ -23,6 +23,11 @@ const BUILT_IN = {
       "Servers found on your tailnet, offered when you add an environment. The mobile app keeps showing them.",
     patch: 7,
   },
+  "right-seat": {
+    title: "Right Seat",
+    description: "Show a companion in the current thread that follows the agent’s activity.",
+    patch: 38,
+  },
   "summarized-update-badge": {
     title: "Summary badge",
     description: "Marks a Claude update that is the provider's summary, not the agent's words.",

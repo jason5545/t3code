@@ -31,6 +31,8 @@ final class HybridT3Platform: HybridT3PlatformSpec {
     }
   }
 
+  func getReduceMotion() throws -> Bool { UIAccessibility.isReduceMotionEnabled }
+
   func getAppState() throws -> String { DeviceSignals.shared.appState }
 
   func getLastBackgroundDurationMs() throws -> Double? {

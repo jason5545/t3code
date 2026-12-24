@@ -20,6 +20,7 @@
   "10120b5d944f12a4": ["Could not encode the local connection catalog: ", ["cause"]],
   "cca73d77b4caa2c8": ["Could not load the local connection catalog: ", ["cause"]],
   "170a1b2663000416": ["Could not save the local connection catalog: ", ["cause"]],
+  "286e24062fc293a2": "Show Right Seat in the current thread",
   "3d57efc5e941cd4b": "Threads",
   "0d58d7191072afa1": "Select a thread",
   "79dc52c991659484": "Choose a thread from the sidebar or start a new thread.",

@@ -1,3 +1,4 @@
+import { ThreadSlot } from "../../extensions/thread.ts";
 import { useAtomValue } from "@effect/atom-react";
 import type { ToolCallVisibility } from "@t3tools/contracts/settings";
 import {
@@ -747,6 +748,7 @@ export function AppearanceScreen() {
           </GroupedSection>
 
           <GroupedSection key="usage-limits">
+            <ThreadSlot name="settings.appearance" />
             <ToggleRow
               title={m(msg("Show usage consumed"))}
               description={m(
