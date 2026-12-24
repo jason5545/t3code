@@ -4,7 +4,7 @@ import type {
   ExtensionMarketplaceEntry,
   ExtensionsRequest,
   ExtensionsSnapshot,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/extensions";
 import * as Option from "effect/Option";
 import { useEffect, useState } from "react";
 

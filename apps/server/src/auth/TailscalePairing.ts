@@ -1,11 +1,11 @@
 import {
   AuthMcpClientAccess,
-  AuthSessionId,
   AuthStandardClientScopes,
-  ExecutionEnvironmentDescriptor,
   type AuthPairingCredentialResult,
-  type TailnetServer,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/auth";
+import { AuthSessionId } from "@t3tools/contracts/baseSchemas";
+import { ExecutionEnvironmentDescriptor } from "@t3tools/contracts/environment";
+import { type TailnetServer } from "@t3tools/contracts/environmentHttp";
 import {
   isTailscaleAddress,
   isTailscaleIpv4Address,
@@ -27,9 +27,11 @@ import * as Exit from "effect/Exit";
 import * as Layer from "effect/Layer";
 import * as Option from "effect/Option";
 import * as Schema from "effect/Schema";
-import { HttpClient, HttpClientRequest, HttpClientResponse } from "effect/http";
+import * as HttpClient from "effect/http/HttpClient";
+import * as HttpClientRequest from "effect/http/HttpClientRequest";
+import * as HttpClientResponse from "effect/http/HttpClientResponse";
 import type * as HttpServerRequest from "effect/http/HttpServerRequest";
-import { ChildProcessSpawner } from "effect/process";
+import * as ChildProcessSpawner from "effect/process/ChildProcessSpawner";
 import * as SqlClient from "effect/sql/SqlClient";
 import * as SqlSchema from "effect/sql/SqlSchema";
 

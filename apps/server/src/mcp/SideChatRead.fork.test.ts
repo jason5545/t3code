@@ -1,15 +1,11 @@
 import { expect, it } from "@effect/vitest";
-import {
-  EnvironmentId,
-  EventId,
-  MessageId,
-  ProviderInstanceId,
-  ThreadId,
-} from "@t3tools/contracts";
+import { EnvironmentId, EventId, MessageId, ThreadId } from "@t3tools/contracts/baseSchemas";
+import { ProviderInstanceId } from "@t3tools/contracts/providerInstance";
 import * as DateTime from "effect/DateTime";
 import * as Effect from "effect/Effect";
 import * as Layer from "effect/Layer";
-import { McpSchema, McpServer } from "effect/ai";
+import * as McpSchema from "effect/ai/McpSchema";
+import * as McpServer from "effect/ai/McpServer";
 import { makeMcpTestBaseLayer } from "../../testkit/McpToolkitSupport.ts";
 import { ProjectionStoreV2 } from "../orchestration-v2/ProjectionStore.ts";
 import * as ProviderRegistryMock from "../provider/testUtils/providerRegistryMock.ts";

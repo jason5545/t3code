@@ -1,4 +1,4 @@
-import { OMP_ICON_URL } from "@t3tools/contracts";
+import { OMP_ICON_URL } from "@t3tools/contracts/ompProvider";
 import { describe, expect, it } from "vite-plus/test";
 import { isOmpBinary, makePiRpcDialect, ompInstanceIcon } from "./rpcDialect.ts";
 describe("Pi RPC dialect", () => {

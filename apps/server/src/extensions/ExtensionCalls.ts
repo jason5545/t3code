@@ -1,4 +1,4 @@
-import type { ExtensionCallRequest, ExtensionCallResult } from "@t3tools/contracts";
+import type { ExtensionCallRequest, ExtensionCallResult } from "@t3tools/contracts/extensions";
 import type { ExtensionContribution } from "@t3tools/shared/extensions";
 import { BUILT_IN_EXTENSIONS } from "@t3tools/shared/builtInExtensions";
 import * as Cause from "effect/Cause";

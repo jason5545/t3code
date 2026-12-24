@@ -3,7 +3,7 @@
  * Verified against omp/18.7.0's embedded docs/rpc.md and RPC implementation.
  * Remain on protocol v1 (no rpc_chunk negotiation); Pi is a strict passthrough.
  */
-import { OMP_ICON_URL, providerIconKind } from "@t3tools/contracts";
+import { OMP_ICON_URL, providerIconKind } from "@t3tools/contracts/ompProvider";
 
 import type { PiRpcRecord } from "./rpc.ts";
 export function isOmpBinary(command: string): boolean {

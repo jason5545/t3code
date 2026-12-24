@@ -2,7 +2,7 @@
  * Fork patch 11: ephemeral threads on mobile — the new-thread toggle and the
  * row marker.
  */
-import { isEphemeralThreadShell } from "@t3tools/contracts";
+import { isEphemeralThreadShell } from "@t3tools/contracts/ephemeralThread";
 import type { EnvironmentThreadShell } from "@t3tools/client-runtime/state/shell";
 import { useEffect } from "react";
 import { Text } from "react-native";

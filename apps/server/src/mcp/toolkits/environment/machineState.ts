@@ -1,4 +1,5 @@
-import { type OrchestrationV2ThreadShell, ThreadId } from "@t3tools/contracts";
+import { type OrchestrationV2ThreadShell } from "@t3tools/contracts/orchestrationV2";
+import { ThreadId } from "@t3tools/contracts/baseSchemas";
 import * as Schema from "effect/Schema";
 
 /**

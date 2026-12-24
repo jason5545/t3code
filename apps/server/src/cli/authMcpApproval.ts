@@ -1,6 +1,6 @@
 import type * as Duration from "effect/Duration";
 import * as Option from "effect/Option";
-import { Flag } from "effect/cli";
+import * as Flag from "effect/cli/Flag";
 
 import { encodeMcpApprovalSubject } from "../auth/mcpApprovalCode.ts";
 import { DurationFromString } from "./config.ts";

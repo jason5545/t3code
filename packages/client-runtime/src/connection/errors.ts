@@ -1,9 +1,6 @@
-import {
-  type ClientConnectionMethod,
-  type EnvironmentAuthInvalidError,
-  type EnvironmentId,
-  EnvironmentOperationForbiddenError,
-} from "@t3tools/contracts";
+import { EnvironmentOperationForbiddenError } from "@t3tools/contracts/environmentHttp";
+import type { ClientConnectionMethod, EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { EnvironmentAuthInvalidError } from "@t3tools/contracts/environmentHttp";
 import type { RelayProtectedError } from "@t3tools/contracts/relay";
 import * as Schema from "effect/Schema";
 import type { ManagedRelayClientError } from "../relay/managedRelay.ts";

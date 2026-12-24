@@ -4,9 +4,11 @@ import type {
   OrchestrationV2ShellSnapshot,
   OrchestrationV2ThreadProjection,
   OrchestrationV2TurnItem,
+} from "@t3tools/contracts/orchestrationV2";
+import type {
   ProviderApprovalDecision,
   ProviderApprovalOption,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/providerPolicy";
 import {
   REPLY_MAX_CHARS,
   REPLY_MAX_THREADS,

@@ -1,10 +1,10 @@
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import type {
-  EnvironmentId,
   ExtensionCallRequest,
   ExtensionCallResult,
   ExtensionsRequest,
   ExtensionsSnapshot,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/extensions";
 import * as Effect from "effect/Effect";
 import * as Option from "effect/Option";
 import * as SubscriptionRef from "effect/SubscriptionRef";

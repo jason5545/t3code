@@ -1,6 +1,6 @@
 import { scopedThreadKey, scopeThreadRef } from "@t3tools/client-runtime/environment";
 import type { EnvironmentThreadShell } from "@t3tools/client-runtime/state/shell";
-import { isEphemeralThreadShell } from "@t3tools/contracts";
+import { isEphemeralThreadShell } from "@t3tools/contracts/ephemeralThread";
 
 import { appAtomRegistry } from "./atom-registry";
 import { trackEphemeralThreadKeys } from "./ephemeral-thread-keys";

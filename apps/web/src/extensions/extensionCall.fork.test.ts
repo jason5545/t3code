@@ -1,4 +1,4 @@
-import type { ExtensionCallRequest } from "@t3tools/contracts";
+import type { ExtensionCallRequest } from "@t3tools/contracts/extensions";
 import { describe, expect, it } from "vite-plus/test";
 
 import { bindExtensionCall } from "./extensionCall";

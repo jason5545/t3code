@@ -1,7 +1,10 @@
 // oxlint-disable t3code/no-mock-soup-in-tests -- Fork test from before the rule; it stubs only the services the fork code reads.
 import * as NodeCrypto from "@effect/platform-node/NodeCrypto";
 import * as NodeServices from "@effect/platform-node/NodeServices";
-import { EnvironmentHttpApi, type EnvironmentCloudLinkStateResult } from "@t3tools/contracts";
+import {
+  EnvironmentHttpApi,
+  type EnvironmentCloudLinkStateResult,
+} from "@t3tools/contracts/environmentHttp";
 import { expect, it } from "@effect/vitest";
 import * as Context from "effect/Context";
 import * as SecureRandom from "effect/crypto/SecureRandom";

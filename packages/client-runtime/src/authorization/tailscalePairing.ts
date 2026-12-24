@@ -1,4 +1,4 @@
-import type { AuthClientPresentationMetadata } from "@t3tools/contracts";
+import type { AuthClientPresentationMetadata } from "@t3tools/contracts/auth";
 import * as Effect from "effect/Effect";
 
 import { environmentEndpointUrl } from "../environment/endpoint.ts";

@@ -1,7 +1,8 @@
+import { providerUpdateName } from "@t3tools/client-runtime/provider-update-name";
 import { useAtomSet } from "@effect/atom-react";
-import { Atom } from "effect/reactivity";
+import * as Atom from "effect/reactivity/Atom";
 import { thrownErrorMessage } from "@t3tools/client-runtime/errors";
-import { AuthProvidersManageScope } from "@t3tools/contracts";
+import { AuthProvidersManageScope } from "@t3tools/contracts/auth";
 import {
   isAtomCommandInterrupted,
   settlePromise,
@@ -17,8 +18,8 @@ import { useAtomCommand } from "~/state/use-atom-command";
 import {
   getProviderUpdateRunToastView,
   type ProviderUpdateRun,
-} from "./ProviderUpdateLaunchNotification.logic";
-import { providerUpdateName } from "./providerUpdateName";
+  updateProvidersOn,
+} from "@t3tools/client-runtime/provider-update-all";
 import { Button } from "./ui/button";
 import { stackedThreadToast, toastManager } from "./ui/toast";
 import { SharedTooltipTrigger } from "./ui/shared-tooltip";
@@ -113,26 +114,7 @@ export function useProviderUpdates() {
       runs: readonly ProviderUpdateRun[],
     ) => void;
   } = {}) => {
-    const batches = await Promise.all(
-      machines.map(async ({ environmentId, label, candidates }) => {
-        const runs = await Promise.all(
-          candidates.map(async (candidate): Promise<ProviderUpdateRun> => ({
-            environmentId,
-            machineLabel: label,
-            driver: candidate.driver,
-            displayName: candidate.displayName,
-            instanceId: candidate.instanceId,
-            result: await updateProvider({
-              environmentId,
-              input: { provider: candidate.driver, instanceId: candidate.instanceId },
-            }),
-          })),
-        );
-        onMachineFinished?.(environmentId, runs);
-        return runs;
-      }),
-    );
-    const runs = batches.flat();
+    const runs = await updateProvidersOn(machines, updateProvider, onMachineFinished);
     const view = quiet ? null : getProviderUpdateRunToastView(runs, m);
     if (view) {
       toastManager.add(
@@ -179,7 +161,8 @@ export function ProviderUpdatesAction() {
       }
       label={machines.map((machine) => (
         <div key={machine.environmentId}>
-          {machine.label}: {machine.candidates.map(providerUpdateName).join(", ")}
+          {machine.label}:{" "}
+          {machine.candidates.map((candidate) => providerUpdateName(candidate)).join(", ")}
         </div>
       ))}
     />

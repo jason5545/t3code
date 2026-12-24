@@ -1,5 +1,5 @@
 import { TailnetDiscovery } from "@t3tools/client-runtime/connection";
-import { Atom } from "effect/reactivity";
+import * as Atom from "effect/reactivity/Atom";
 
 import { connectionAtomRuntime } from "./runtime";
 

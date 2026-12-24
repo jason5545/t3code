@@ -1,7 +1,7 @@
 import { TailnetDiscovery } from "@t3tools/client-runtime/connection";
 import * as Effect from "effect/Effect";
 import * as Queue from "effect/Queue";
-import { Atom } from "effect/reactivity";
+import * as Atom from "effect/reactivity/Atom";
 import * as Stream from "effect/Stream";
 import { AppState } from "react-native";
 

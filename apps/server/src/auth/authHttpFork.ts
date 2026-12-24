@@ -2,17 +2,18 @@ import {
   AuthEnvironmentMaintainScope,
   AuthOrchestrationOperateScope,
   AuthOrchestrationReadScope,
-  EnvironmentOperationForbiddenError,
-  type AuthSessionId,
-  type EnvironmentInternalError,
-  type ExtensionCallRequest,
-  type ExtensionsRequest,
   type ServerAuthSessionMethod,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/auth";
+import {
+  EnvironmentOperationForbiddenError,
+  type EnvironmentInternalError,
+} from "@t3tools/contracts/environmentHttp";
+import { type AuthSessionId } from "@t3tools/contracts/baseSchemas";
+import { type ExtensionCallRequest, type ExtensionsRequest } from "@t3tools/contracts/extensions";
 import type * as DateTime from "effect/DateTime";
 import * as Effect from "effect/Effect";
 import * as Option from "effect/Option";
-import { HttpServerRequest } from "effect/http";
+import * as HttpServerRequest from "effect/http/HttpServerRequest";
 
 import * as ExtensionCalls from "../extensions/ExtensionCalls.ts";
 import * as ExtensionStore from "../extensions/ExtensionStore.ts";

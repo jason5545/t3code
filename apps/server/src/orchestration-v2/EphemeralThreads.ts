@@ -3,15 +3,14 @@
  * ends (deleted, idle an hour, its process gone, or found at startup): every row naming it, found
  * from the schema so tables upstream adds are covered, then its files.
  */
+import { CommandId, ThreadId } from "@t3tools/contracts/baseSchemas";
+import { EPHEMERAL_THREAD_IDLE_MS } from "@t3tools/contracts/ephemeralThread";
+import { type ModelSelection } from "@t3tools/contracts/modelSelection";
 import {
-  CommandId,
-  EPHEMERAL_THREAD_IDLE_MS,
-  type ModelSelection,
   type OrchestrationV2AppThread,
   type OrchestrationV2ServerCommand,
-  type ProviderInstanceId,
-  ThreadId,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/orchestrationV2";
+import { type ProviderInstanceId } from "@t3tools/contracts/providerInstance";
 import { isOmpBinary } from "@t3tools/provider-pi/server";
 import * as DateTime from "effect/DateTime";
 import * as Deferred from "effect/Deferred";

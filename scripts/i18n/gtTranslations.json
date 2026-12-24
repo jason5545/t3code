@@ -37039,5 +37039,668 @@
       "i": 3,
       "c": " 已撤回核准"
     }
-  ]
+  ],
+  "[\"Already added on \",[\"environments\"]]": ["已新增到 ", ["environments"]],
+  "[\"Not available on \",[\"environments\"]]": ["在 ", ["environments"], " 上無法使用"],
+  "Add your Bitbucket server URL and an HTTP access token in Settings → Source control & issues.": "請在「設定 → 版本控制與 Issue」新增 Bitbucket 伺服器網址和 HTTP 存取 token。",
+  "Only agents working in this project get it.": "只有在這個專案工作的代理程式能使用。",
+  "Enter the client secret again. It stays on the environment that has it.": "請重新輸入用戶端 secret。原有的 secret 只會保留在原環境。",
+  "Codex with your ChatGPT subscription": "使用你的 ChatGPT 訂閱執行 Codex",
+  "ACP Registry": "ACP Registry",
+  "Search agents that speak the Agent Client Protocol": "搜尋支援 Agent Client Protocol 的代理程式",
+  "These are in the agents' own configs, which T3 Code never changes.": "這些設定來自代理程式自己的設定檔，T3 Code 不會更動。",
+  "Turning it off for an environment stops Claude and Codex from loading it there. Other agents still do.": "在某個環境停用後，該環境的 Claude 和 Codex 就不會載入，其他代理程式仍會載入。",
+  "[\"The MCP gateway is off on \",[\"environments\"],\", so sign-ins aren't used there.\"]": [
+    "下列環境已關閉 MCP 閘道，不會使用登入資訊。",
+    ["environments"]
+  ],
+  "[\"It stays on: \",[\"environments\"]]": ["保留在：", ["environments"]],
+  "The MCP gateway is off, so you can't sign in here and agents don't use these sign-ins.": "MCP 閘道已關閉，無法在這裡登入。代理程式也不會使用這些登入資訊。",
+  "Choose at least one environment.": "請至少選擇一個環境。",
+  "Reads its session history and sign-in.": "讀取對話紀錄和登入資訊。",
+  "Reads its usage database and Go key.": "讀取用量資料庫和 Go 金鑰。",
+  "Reads your account's usage from Cursor.": "從 Cursor 讀取你帳號的用量。",
+  "Its installation is missing files.": "安裝的檔案不完整。",
+  "Not connected. The last save may have reached it.": "尚未連線。這個環境可能已收到上次儲存的設定。",
+  "The details stay the same until every chosen environment has them. Edit them afterwards.": "請等到所有選取的環境都儲存完畢，再編輯這些資料。",
+  "The last save may have reached an environment that isn't connected. Untick it to change the details.": "離線的環境可能已收到上次儲存的設定。取消勾選該環境後即可修改資料。",
+  "[\"Can't save yet on: \",[\"environments\"]]": ["暫時無法儲存到：", ["environments"]],
+  "Enter an http:// or https:// address.": "請輸入 http:// 或 https:// 位址。",
+  "Enter the API key.": "請輸入 API 金鑰。",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" update on \",[\"environment\"],\".\"],\"other\":[[\"count\"],\" updates on \",[\"environment\"],\".\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["environment"], " 上有 ", ["count"], " 個更新。"],
+        "one": [["environment"], " 上有 ", ["count"], " 個更新。"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" update on \",[\"environments\"],\" environments.\"],\"other\":[[\"count\"],\" updates on \",[\"environments\"],\" environments.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["environments"], " 個環境中有 ", ["count"], " 個更新。"],
+        "other": [["environments"], " 個環境中有 ", ["count"], " 個更新。"]
+      }
+    ]
+  ],
+  "[\"Run it on \",[\"environment\"],\".\"]": ["在 ", ["environment"], " 上執行。"],
+  "[[\"hidden\",\"plural\",{\"one\":[[\"hidden\"],\" hidden\"],\"other\":[[\"hidden\"],\" hidden\"]}]]": [
+    [
+      "hidden",
+      "plural",
+      {
+        "one": ["已隱藏 ", ["hidden"], " 個"],
+        "other": ["已隱藏 ", ["hidden"], " 個"]
+      }
+    ]
+  ],
+  "[\"Model unavailable on \",[\"environments\"],\". Kept the existing selection there.\"]": [
+    "以下環境不支援此模型，已保留原有選擇：",
+    ["environments"],
+    "。"
+  ],
+  "[[\"provider\"],\" isn't installed. You can add it now, and it works once it is.\"]": [
+    ["provider"],
+    " 尚未安裝。可以先新增，安裝後就能使用。"
+  ],
+  "[[\"provider\"],\" isn't installed on \",[\"environments\"],\". You can install it there when you sign in.\"]": [
+    ["environments"],
+    " 上未安裝 ",
+    ["provider"],
+    "。你可以在登入時安裝。"
+  ],
+  "[[\"provider\"],\" isn't installed on \",[\"environments\"],\". You can add it now, and it works there once it is.\"]": [
+    ["environments"],
+    " 尚未安裝 ",
+    ["provider"],
+    "。可以先新增，等該環境安裝後就能使用。"
+  ],
+  "[\"T3 Code checks whether \",[\"provider\"],\" is installed once you add it.\"]": [
+    "新增後，T3 Code 會檢查是否已安裝 ",
+    ["provider"],
+    "。"
+  ],
+  "Close while it's being added?": "還在新增，要關閉嗎？",
+  "It's still added once that finishes.": "關閉後仍會繼續新增。",
+  "[\"T3 Code uses the name \",[\"name\"],\" for the provider itself. Choose another one for this account.\"]": [
+    "T3 Code 已用 ",
+    ["name"],
+    " 代表供應商本身。請為這個帳號另取名稱。"
+  ],
+  "[[\"provider\"],\" isn't installed\"]": ["未安裝 ", ["provider"]],
+  "Untitled session": "未命名對話",
+  "[[\"count\",\"plural\",{\"one\":[\"Not saved on \",[\"count\"],\" environment\"],\"other\":[\"Not saved on \",[\"count\"],\" environments\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["未儲存到 ", ["count"], " 個環境"]
+      }
+    ]
+  ],
+  "[\"Saved on: \",[\"environments\"]]": ["已儲存到：", ["environments"]],
+  "Failed to start": "啟動失敗",
+  "[\"Found in \",[\"agents\"]]": ["在 ", ["agents"], " 中找到"],
+  "[[\"count\"],\" of \",[\"total\"]]": [["count"], " / ", ["total"]],
+  "Add the agents' own copy": "新增代理程式自己的版本",
+  "[\"Remove from \",[\"environment\"]]": ["從 ", ["environment"], " 移除"],
+  "[\"It's removed from: \",[\"environments\"]]": ["將從以下環境移除：", ["environments"]],
+  "Couldn't check": "無法檢查",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" needs sign-in\"],\"other\":[[\"count\"],\" need sign-in\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " 個需要登入"],
+        "other": [["count"], " 個需要登入"]
+      }
+    ]
+  ],
+  "Toggle DevTools": "切換開發者工具",
+  "[[\"error\"],\" \",[\"count\",\"plural\",{\"one\":[[\"count\"],\" more project could not be searched.\"],\"other\":[[\"count\"],\" more projects could not be searched.\"]}]]": [
+    ["error"],
+    " ",
+    [
+      "count",
+      "plural",
+      {
+        "other": ["另有 ", ["count"], " 個專案無法搜尋。"]
+      }
+    ]
+  ],
+  "[\"Could not finish searching for “\",{\"i\":1,\"v\":\"v\"},\"”\"]": [
+    "未能完成對「",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "」的搜尋"
+  ],
+  "Nothing loaded so far matches it. Load more pull requests to search older ones, or try fewer words.": "已載入的 pull request 都不符合。請載入更多 pull request 來搜尋較早的內容，或減少關鍵字。",
+  "This session can view providers but can't change their settings.": "這個連線只能檢視供應商，無法修改設定。",
+  "Already added": "已新增",
+  "[[\"provider\"],\" isn't installed. You can install it when you sign in.\"]": [
+    ["provider"],
+    " 未安裝。你可以在登入時安裝。"
+  ],
+  "The details use a secret of another environment. Add the provider here separately.": "設定中用到其他環境的 secret。請在這裡另外新增供應商。",
+  "A registry ID, or a command on the environment": "登錄中心 ID 或環境上的指令",
+  "Uses the custom binary path below.": "使用下方自訂的執行檔路徑。",
+  "T3 Code can't install it here.": "T3 Code 無法在這裡安裝。",
+  "Disconnect T3 Code in ChatGPT's settings too.": "也請到 ChatGPT 的設定中取消連結 T3 Code。",
+  "These databases still hold space freed by history cleanup. If a machine shows a command, run it there. It restarts the background service. Quit the desktop app first if it hosts the environment.": "清除歷史紀錄後，這些資料庫仍佔用釋出的空間。有顯示指令的電腦，請在該機執行指令，背景服務會重新啟動。若環境由桌面版提供，請先結束桌面版。",
+  "[\"Shrinks on its own over time. Reclaiming it now restarts T3 Code there. It will be offline for about \",[\"minutes\"],\" min.\"]": [
+    "會隨時間自動縮小。立即回收會重新啟動該裝置上的 T3 Code，大約離線 ",
+    ["minutes"],
+    " 分鐘。"
+  ],
+  "Simlock pool": "Simlock 資源池",
+  "Close while it's being saved?": "還在儲存，要關閉嗎？",
+  "Closing doesn't stop it. You'll see a message if it fails.": "關閉後仍會繼續儲存。若儲存失敗，會顯示訊息。",
+  "These models apply to the whole environment. Select All projects to change them.": "這些模型適用於整個環境。選擇「所有專案」即可變更。",
+  "None yet": "目前沒有",
+  "[[\"shown\"],\" of \",[\"total\"],\" shown\"]": ["顯示 ", ["shown"], " / ", ["total"]],
+  "[[\"count\",\"plural\",{\"one\":[\"Disable \",[\"count\"],\" model?\"],\"other\":[\"Disable all \",[\"count\"],\" models?\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["停用全部 ", ["count"], " 個模型？"]
+      }
+    ]
+  ],
+  "[\"They leave the model picker on \",[\"environment\"],\". Which ones you had hidden before isn't kept.\"]": [
+    "這些模型將從 ",
+    ["environment"],
+    " 的模型選單移除。先前隱藏的模型清單也會清除。"
+  ],
+  "HTTP access token": "HTTP 存取 token",
+  "The address you open Bitbucket at, including any path below the host.": "你開啟 Bitbucket 的位址，含主機名稱後的路徑。",
+  "Create it in Bitbucket under Manage account → HTTP access tokens, with write access to repositories.": "請在 Bitbucket 的 Manage account → HTTP access tokens 建立 token，並授予儲存庫寫入權限。",
+  "Hold and drag to reorder.": "按住拖曳即可重新排序。",
+  "[\"Saved on \",[\"environment\"],\" for all your devices.\"]": [
+    "儲存在 ",
+    ["environment"],
+    "，適用於你的所有裝置。"
+  ],
+  "[\"This session can view providers but can't change their settings on: \",[\"environments\"]]": [
+    "此連線可以檢視以下環境的供應商，但無法變更其設定：",
+    ["environments"]
+  ],
+  "[\"Runs \",[\"vendor\"],\"'s installer, which may also change your shell profile.\"]": [
+    "會執行 ",
+    ["vendor"],
+    " 的安裝程式，也可能修改你的 shell 設定檔。"
+  ],
+  "[\"Installs on \",[\"environment\"],\".\"]": ["將安裝到 ", ["environment"], "。"],
+  "[\"Downloads \",[\"size\"],\" MB to \",[\"environment\"],\".\"]": [
+    "將下載 ",
+    ["size"],
+    " MB 到 ",
+    ["environment"],
+    "。"
+  ],
+  "Apply to all": "全部套用",
+  "Turn on the agents' own copy": "啟用代理程式自己的版本",
+  "Turn off the agents' own copy": "停用代理程式自己的版本",
+  "[\"Unreachable on \",[\"environment\"]]": ["在 ", ["environment"], " 上無法存取"],
+  "[\"Failed to start on \",[\"environment\"]]": ["在 ", ["environment"], " 上啟動失敗"],
+  "[\"Unreachable on \",[\"count\"],\" environments\"]": ["在 ", ["count"], " 個環境上無法存取"],
+  "[\"Failed to start on \",[\"count\"],\" environments\"]": [
+    "在 ",
+    ["count"],
+    " 個環境上啟動失敗"
+  ],
+  "[\"Needs sign-in on \",[\"environment\"]]": ["需要在 ", ["environment"], " 上登入"],
+  "[\"Needs sign-in on \",[\"count\"],\" environments\"]": ["需要在 ", ["count"], " 個環境上登入"],
+  "[\"Couldn't check \",[\"environments\"]]": ["無法檢查 ", ["environments"]],
+  "View only": "僅可檢視",
+  "[[\"count\",\"plural\",{\"one\":[\"Every \",[\"count\"],\" minute\"],\"other\":[\"Every \",[\"count\"],\" minutes\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["每 ", ["count"], " 分鐘"],
+        "other": ["每 ", ["count"], " 分鐘"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Every \",[\"count\"],\" second\"],\"other\":[\"Every \",[\"count\"],\" seconds\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["每 ", ["count"], " 秒"],
+        "other": ["每 ", ["count"], " 秒"]
+      }
+    ]
+  ],
+  "Before cache expires": "快取過期前",
+  "Enter the address.": "請輸入位址。",
+  "Enter an http:// or https:// URL without a user name or password.": "請輸入不含使用者名稱或密碼的 http:// 或 https:// URL。",
+  "Enter the management key.": "請輸入管理金鑰。",
+  "The installed version has limited support.": "對已安裝的版本僅提供有限支援。",
+  "The installed version isn't supported.": "不支援已安裝的版本。",
+  "The installed version is known to be broken.": "已安裝的版本有已知問題，無法正常使用。",
+  "Previous month": "上個月",
+  "Next month": "下個月",
+  "This custom model no longer exists.": "此自訂模型已不存在。",
+  "[\"Could not add \",[\"provider\"]]": ["無法新增 ", ["provider"]],
+  "Move to top": "移到最上方",
+  "Move to bottom": "移到最下方",
+  "Use letters, numbers, and underscores for the name, and don't start with a number.": "名稱只能用英文字母、數字和底線，開頭不能是數字。",
+  "This provider already has a variable with that name.": "此供應商已有同名變數。",
+  "This variable has its own field under Setup. Set it there.": "「設定」中有這個變數的專用欄位，請在該處設定。",
+  "This variable was removed on another device.": "此變數已在另一台裝置上移除。",
+  "Your organization manages this variable.": "此變數由你的組織管理。",
+  "Its saved settings, including any custom binary path, will be removed. It will also be turned off.": "將移除已儲存的設定，包括自訂的執行檔路徑，並一併停用。",
+  "[\"The selected project has no checkout on \",[\"environment\"],\".\"]": [
+    "所選專案在 ",
+    ["environment"],
+    " 沒有 checkout。"
+  ],
+  "On in some of this project's checkouts, off in others.": "這個專案只有部分 checkout 已開啟。",
+  "Connect this environment to manage who can access it.": "請先連上這個環境，再管理存取權限。",
+  "This connection does not have permission to manage access.": "此連線無權管理存取權限。",
+  "Revoked access for all other devices": "已撤銷其他所有裝置的存取權限",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" session\"],\"other\":[[\"count\"],\" sessions\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個連線階段"]
+      }
+    ]
+  ],
+  "Connected now": "目前已連線",
+  "[\"Last connected \",[\"time\"]]": ["上次連線：", ["time"]],
+  "[\"Revoke on \",[\"count\"]]": ["撤銷 ", ["count"], " 個"],
+  "[[\"name\"],\" may still have access\"]": [["name"], " 可能仍有存取權限"],
+  "[\"Revoked on: \",[\"environments\"]]": ["已在以下環境撤銷：", ["environments"]],
+  "[\"Revoke this session on \",[\"environment\"],\"?\"]": [
+    "要撤銷 ",
+    ["environment"],
+    " 上這個連線階段的存取權限嗎？"
+  ],
+  "[[\"name\"],\", paired \",[\"date\"],\".\"]": [["name"], "，配對於 ", ["date"], "。"],
+  "[[\"name\"],\" at \",[\"address\"],\", paired \",[\"date\"],\".\"]": [
+    ["name"],
+    "（",
+    ["address"],
+    "），配對於 ",
+    ["date"],
+    "。"
+  ],
+  "Now": "現在",
+  "Can connect": "可以連線",
+  "[\"Paired \",[\"date\"]]": ["配對於 ", ["date"]],
+  "They look the same, but may be different devices.": "這些裝置看起來一樣，實際上可能是不同的裝置。",
+  "No access": "無存取權限",
+  "Wants access": "請求存取",
+  "[\"Wants access to \",[\"environment\"]]": ["請求存取 ", ["environment"]],
+  "[\"Revoke \",[\"name\"],\" on \",[\"environment\"],\"?\"]": [
+    "要撤銷 ",
+    ["name"],
+    " 在 ",
+    ["environment"],
+    " 的存取權限嗎？"
+  ],
+  "[\"Revoke \",[\"name\"],\" on \",[\"count\"],\" environments?\"]": [
+    "要撤銷 ",
+    ["name"],
+    " 在 ",
+    ["count"],
+    " 個環境的存取權限嗎？"
+  ],
+  "[[\"environment\"],\" didn't answer.\"]": [["environment"], " 沒有回應。"],
+  "[[\"environment\"],\" gave an unexpected answer.\"]": [["environment"], " 傳回非預期的回應。"],
+  "This environment no longer asks for approval, so a waiting device gets in the next time it connects.": "此環境不再要求核准，因此等待中的裝置下次連線時即可獲得存取權限。",
+  "Only a device that can manage access to this environment can approve it.": "只有能夠管理此環境存取權限的裝置才能核准。",
+  "Clients": "用戶端",
+  "Every device and browser that can connect, and when each environment last saw it.": "所有可以連線的裝置和瀏覽器，以及它們上次連線各環境的時間。",
+  "Couldn't check who has access": "無法檢查誰有存取權限",
+  "No connected environments.": "沒有已連線的環境。",
+  "No authorized clients.": "沒有已授權的用戶端。",
+  "Other clients": "其他用戶端",
+  "Clients on every environment": "所有環境的用戶端",
+  "Client": "用戶端",
+  "This client isn't listed by any connected environment.": "所有已連線的環境都沒有列出這個用戶端。",
+  "Separate sessions with the same name": "同名的不同連線階段",
+  "What each environment says about this client": "各環境提供的用戶端資訊",
+  "[\"Revoke on \",[\"environment\"]]": ["在 ", ["environment"], " 上撤銷"],
+  "[\"Revoke on \",[\"count\"],\" environments\"]": ["在 ", ["count"], " 個環境中撤銷"],
+  "devices browsers sessions access revoke last connected everywhere": "裝置 瀏覽器 連線階段 存取 撤銷 上次連線 所有環境",
+  "[\"Not shown while offline: \",[\"environments\"]]": ["離線，暫不顯示：", ["environments"]],
+  "Start with every session": "每次對話開始時啟動",
+  "Agents otherwise start it when they first use one of its tools. Turn this on for a server that watches files or opens a port.": "預設會等到代理程式第一次使用工具才啟動伺服器。若伺服器需要監看檔案或開啟連接埠，請開啟此選項。",
+  "This pairing link has been used, revoked, or has expired.": "此配對連結已被使用、撤銷或已過期。",
+  "Can read and change files": "可讀取和變更檔案",
+  "Can let other devices in": "可允許其他裝置連線",
+  "<1m left": "剩餘不到 1 分鐘",
+  "[[\"count\"],\"m left\"]": ["剩餘 ", ["count"], " 分鐘"],
+  "[[\"count\"],\"h left\"]": ["剩餘 ", ["count"], " 小時"],
+  "[[\"count\"],\"d left\"]": ["剩餘 ", ["count"], " 天"],
+  "[\"May still have access to \",[\"environments\"],\".\"]": [
+    "可能仍可存取 ",
+    ["environments"],
+    "。"
+  ],
+  "This may be the device you're using.": "這可能是你正在使用的裝置。",
+  "You can't revoke the device you're using.": "無法撤銷目前使用中裝置的存取權限。",
+  "[\"You can't revoke clients on \",[\"environments\"],\".\"]": [
+    "你無法撤銷 ",
+    ["environments"],
+    " 上的用戶端。"
+  ],
+  "Pairing link open": "配對連結有效",
+  "[\"Can't see clients on \",[\"environments\"],\".\"]": [
+    "無法檢視 ",
+    ["environments"],
+    " 上的用戶端。"
+  ],
+  "[\"Pairing links are off by policy on \",[\"environments\"],\".\"]": [
+    ["environments"],
+    " 的原則禁止使用配對連結。"
+  ],
+  "Pairing links": "配對連結",
+  "[[\"environment\"],\" isn't connected.\"]": [["environment"], " 未連線。"],
+  "[\"You can't manage access to \",[\"environment\"],\".\"]": [
+    "你無法管理對 ",
+    ["environment"],
+    " 的存取。"
+  ],
+  "[\"This signs every other client out of \",[\"environments\"],\" and ends unused pairing links.\"]": [
+    "這會將其他所有用戶端登出 ",
+    ["environments"],
+    "，並讓尚未使用的配對連結失效。"
+  ],
+  "[\"On \",[\"environments\"],\" they can sign back in through T3 Connect, because approval is off.\"]": [
+    "在 ",
+    ["environments"],
+    " 上，由於不需要核准，它們可以透過 T3 Connect 重新登入。"
+  ],
+  "The session you're using now stays.": "目前的連線會保留。",
+  "Its other sessions here end too.": "此用戶端在這裡的其他連線也會結束。",
+  "Its other sessions here can end too.": "此用戶端在這裡的其他連線也可能結束。",
+  "It needs a new pairing link to connect again.": "它需要新的配對連結才能再次連線。",
+  "It needs approval to connect again.": "它需要核准才能再次連線。",
+  "It can sign back in through T3 Connect, because approval is off.": "由於不需要核准，它可以透過 T3 Connect 重新登入。",
+  "[\"This signs this client out of \",[\"environments\"],\".\"]": [
+    "這會將此用戶端登出 ",
+    ["environments"],
+    "。"
+  ],
+  "[\"If the other \",[\"name\"],\" is the same device, revoke that one too.\"]": [
+    "如果另一個 ",
+    ["name"],
+    " 是同一台裝置，請一併撤銷。"
+  ],
+  "[\"It may keep its access to \",[\"environments\"],\".\"]": [
+    "它可能仍保留對 ",
+    ["environments"],
+    " 的存取權限。"
+  ],
+  "[\"On \",[\"environments\"],\" it can sign back in through T3 Connect, because approval is off.\"]": [
+    "在 ",
+    ["environments"],
+    " 上，由於不需要核准，它可以透過 T3 Connect 重新登入。"
+  ],
+  "[\"Can't change \",[\"environment\"]]": ["無法變更 ", ["environment"]],
+  "[\"Can't change \",[\"count\"],\" environments\"]": [["count"], " 個環境無法變更"],
+  "[\"Mixed · off on \",[\"environment\"]]": ["混合 · ", ["environment"], " 已關閉"],
+  "[\"Mixed · on for \",[\"environment\"]]": ["混合 · ", ["environment"], " 已開啟"],
+  "[\"Mixed · on for \",[\"count\"],\" of \",[\"total\"]]": [
+    "混合 · ",
+    ["total"],
+    " 個中 ",
+    ["count"],
+    " 個已開啟"
+  ],
+  "Turn the tunnel on once on that computer, so it can install what it needs.": "請先在那台電腦上開啟一次通道，以便安裝所需元件。",
+  "You don't have permission": "你沒有權限",
+  "Turn it on at the computer": "請在該電腦上開啟",
+  "Turn off Agent activity first": "請先關閉代理程式活動",
+  "Turn off the managed tunnel?": "要關閉代管通道嗎？",
+  "[\"This device loses its connection to \",[\"environments\"],\".\"]": [
+    "這台裝置將中斷與 ",
+    ["environments"],
+    " 的連線。"
+  ],
+  "[\"You can't turn it back on from here for \",[\"environments\"],\".\"]": [
+    "你無法從這裡為 ",
+    ["environments"],
+    " 重新開啟它。"
+  ],
+  "Connect from any network": "從任何網路連線",
+  "Require approval": "需要核准",
+  "New T3 Connect devices wait": "新的 T3 Connect 裝置須等待核准",
+  "Devices that sign in to your T3 Connect account wait until someone already connected approves them.": "新裝置登入你的 T3 Connect 帳號後，要等已連線的裝置核准才能連線。",
+  "Makes environments available to your other devices through T3 Connect.": "透過 T3 Connect 讓你的其他裝置可以使用這些環境。",
+  "Lets other devices open an environment's local servers. Off: browser tabs stream from it instead.": "允許其他裝置開啟環境的本機伺服器。關閉時，瀏覽器分頁改為從該環境串流。",
+  "Sends activity to mobile notifications and Live Activities. Works without T3 Connect.": "將活動傳到手機通知和即時動態。未使用 T3 Connect 也能收到。",
+  "Keeps webhook requests for up to 24 hours while an environment is offline, then delivers them.": "環境離線時，Webhook 請求最多保留 24 小時，等恢復連線後再傳送。",
+  "A change applies to every environment that is connected and allows it.": "變更會套用到每個已連線且允許變更的環境。",
+  "Tunnel not working": "通道無法正常運作",
+  "Couldn't check T3 Connect": "無法檢查 T3 Connect",
+  "What this client may do on each environment.": "此用戶端在每個環境中可執行的操作。",
+  "Open local servers elsewhere": "在別處開啟本機伺服器",
+  "Send it to your phones": "傳送到你的手機",
+  "Hold webhooks": "保留 Webhook",
+  "Deliver them when it's back": "恢復連線後傳送",
+  "Linked machine": "已連結的電腦",
+  "Sign out all other clients": "登出其他所有用戶端",
+  "[\"On \",[\"count\"],\" environments\"]": ["在 ", ["count"], " 個環境上"],
+  "[\"Sign out all other clients on \",[\"environment\"],\"?\"]": [
+    "要登出 ",
+    ["environment"],
+    " 的其他所有用戶端嗎？"
+  ],
+  "[\"Sign out all other clients on \",[\"count\"],\" environments?\"]": [
+    "要登出 ",
+    ["count"],
+    " 個環境的其他所有用戶端嗎？"
+  ],
+  "[\"Links from other machines stop working: \",[\"machines\"],\".\"]": [
+    "下列電腦的連結將失效。",
+    ["machines"]
+  ],
+  "Rate T3 Code": "為 T3 Code 評分",
+  "Other agents": "其他代理程式",
+  "Where to add it": "新增到哪裡",
+  "Search to see more agents.": "搜尋更多代理程式。",
+  "None of these environments is connected. What you entered is kept.": "這些環境均未連線。你輸入的內容會保留。",
+  "Every agent on the environments you choose gets it.": "所選環境中的所有代理程式都能使用。",
+  "Secrets stay on the environment that has them, so enter them again for this one.": "secret 只會保留在原環境，請為這個環境重新輸入。",
+  "Could not read the installation state.": "無法讀取安裝狀態。",
+  "Signed out": "已登出",
+  "[\"Sign in outside \",[\"product\"]]": ["在 ", ["product"], " 之外登入"],
+  "Installation failed": "安裝失敗",
+  "Sign-in failed": "登入失敗",
+  "You can also sign in later from the provider's page.": "你也可以稍後在供應商頁面登入。",
+  "Copy options": "複製選項",
+  "Replaces the options this model has now.": "會取代這個模型目前的選項。",
+  "[\"Show all \",[\"count\"],\" models\"]": ["顯示全部 ", ["count"], " 個模型"],
+  "Custom model": "自訂模型",
+  "Text generator": "文字生成器",
+  "Usage source": "用量來源",
+  "Add usage source": "新增用量來源",
+  "MCP server": "MCP 伺服器",
+  "Write titles and commit messages without starting an agent.": "不必啟動代理程式就能撰寫標題和 commit 訊息。",
+  "Add text generator": "新增文字生成器",
+  "Edit text generator": "編輯文字生成器",
+  "[\"Reclaim \",[\"amount\"],\" on \",[\"environment\"],\"?\"]": [
+    "要在 ",
+    ["environment"],
+    " 回收 ",
+    ["amount"],
+    " 嗎？"
+  ],
+  "[\"T3 Code on \",[\"environment\"],\" stops, rebuilds its database, and starts again. It will be offline for about \",[\"minutes\"],\" min. Running agents stop when it restarts.\"]": [
+    ["environment"],
+    " 上的 T3 Code 會停止，重建資料庫後再啟動。預計離線約 ",
+    ["minutes"],
+    " 分鐘，執行中的代理程式也會停止。"
+  ],
+  "[\"Reclaim space on \",[\"environment\"]]": ["回收 ", ["environment"], " 上的空間"],
+  "The environment's settings haven't loaded yet.": "該環境的設定尚未載入。",
+  "Testing…": "正在測試…",
+  "Test failed": "測試失敗",
+  "Asks a model for a few words": "讓模型寫幾個字",
+  "Works": "可以使用",
+  "Remove text generator": "移除文字生成器",
+  "[\"Install \",[\"provider\"],\" on \",[\"environment\"]]": [
+    "在 ",
+    ["environment"],
+    " 上安裝 ",
+    ["provider"]
+  ],
+  "[\"Installing \",[\"provider\"]]": ["正在安裝 ", ["provider"]],
+  "This account is no longer set up on a connected environment.": "已連線的環境都沒有設定這個帳號。",
+  "Remove server": "移除伺服器",
+  "Reads an endpoint the environment can reach.": "讀取該環境可以存取的端點。",
+  "Shows every account the hub pools.": "顯示中繼站彙整的所有帳號。",
+  "CLIProxyAPI hub": "CLIProxyAPI 中繼站",
+  "Stored on the environment and never returned to the app.": "只儲存在該環境，絕不會傳回應用程式。",
+  "[\"Remove \",[\"label\"],\"?\"]": ["移除 ", ["label"], "？"],
+  "[\"This deletes its API key on \",[\"environments\"],\". What it writes goes back to the text generation model.\"]": [
+    "這會刪除其在 ",
+    ["environments"],
+    " 上的 API 金鑰。它負責的內容將改由文字生成模型編寫。"
+  ],
+  "[\"The saved connection and its credentials are removed from \",[\"environments\"],\".\"]": [
+    "將從 ",
+    ["environments"],
+    " 移除已儲存的連線及登入資訊。"
+  ],
+  "This usage source no longer exists.": "此用量來源已不存在。",
+  "Remove usage source": "移除用量來源",
+  "Connect an environment that has this text generator turned on.": "請連上已啟用這個文字生成器的環境。",
+  "Your environments run this server differently.": "你的各個環境以不同方式執行此伺服器。",
+  "[\"Add to all \",[\"count\"],\" connected\"]": ["新增到全部 ", ["count"], " 個已連線的環境"],
+  "Its own server": "自己的伺服器",
+  "Close models": "關閉模型清單",
+  "No models": "沒有模型",
+  "[[\"name\"],\", copy model ID \",[\"id\"]]": [["name"], "，複製模型 ID ", ["id"]],
+  "The service lists none.": "該服務未列出任何模型。",
+  "Couldn't load the models": "無法載入模型",
+  "Pick the agents whose usage T3 Code may read.": "選擇 T3 Code 可以讀取哪些代理程式的用量。",
+  "You can change this in Settings → Providers.": "你可以在「設定 → 供應商」變更這項設定。",
+  "The environment is not connected. Reconnect it and try again.": "環境未連線。請重新連線後再試。",
+  "Reference": "引用",
+  "This provider no longer has this setting.": "此供應商不再有此設定。",
+  "[\"Remove the downloaded \",[\"provider\"],\" runtime from \",[\"environment\"],\"?\"]": [
+    "要從 ",
+    ["environment"],
+    " 移除已下載的 ",
+    ["provider"],
+    " 執行環境嗎？"
+  ],
+  "Your sign-in and thread history are kept.": "將保留登入資訊和對話紀錄。",
+  "Sensitive": "敏感",
+  "Delete this session?": "刪除此對話？",
+  "[\"“\",[\"name\"],\"” is permanently deleted from \",[\"environment\"],\".\"]": [
+    "「",
+    ["name"],
+    "」將從 ",
+    ["environment"],
+    " 中永久刪除。"
+  ],
+  "No sessions in this project.": "此專案中沒有對話。",
+  "For Claude threads over 200,000 tokens. “Before cache expires” is in beta.": "適用於超過 200,000 個 token 的 Claude 對話。「快取過期前」為測試版。",
+  "Automatic updates": "自動更新",
+  "While no agent is working": "在沒有代理程式工作時",
+  "Status checks": "狀態檢查",
+  "The settings below apply to the whole environment. Select All projects to change them.": "以下設定適用於整個環境。選擇「所有專案」即可變更。",
+  "ID": "ID",
+  "Remove option": "移除選項",
+  "Choice": "選項",
+  "Hex color": "十六進位色碼",
+  "[\"We do not recommend managing multiple \",[\"provider\"],\" accounts in T3 Code.\"]": [
+    "我們不建議在 T3 Code 中管理多個 ",
+    ["provider"],
+    " 帳號。"
+  ],
+  "environment variables": "環境變數",
+  "binary path": "執行檔路徑",
+  "models": "模型",
+  "Another change is still being saved. Try again.": "另一項變更還在儲存，請再試一次。",
+  "[\"Remove \",[\"name\"],\"?\"]": ["移除 ", ["name"], "？"],
+  "[\"It is removed from \",[\"environment\"],\".\"]": ["將從 ", ["environment"], " 移除。"],
+  "After signing in, paste the address of the page your browser ends on.": "登入後，貼上瀏覽器最終停留頁面的位址。",
+  "Remove this incomplete connection?": "移除此未完成的連線？",
+  "[[\"connection\"],\" is removed from \",[\"environment\"],\". You can sign in with that account again.\"]": [
+    "將從 ",
+    ["environment"],
+    " 移除 ",
+    ["connection"],
+    "。你可以用該帳號重新登入。"
+  ],
+  "[\"Cancel installing \",[\"provider\"]]": ["取消安裝 ", ["provider"]],
+  "Enter a value.": "請輸入值。",
+  "Something went wrong": "出現問題",
+  "[\"This instance uses \",[\"driver\"],\", which is not available in this build. Its configuration is preserved.\"]": [
+    "此執行個體使用 ",
+    ["driver"],
+    "，目前版本不支援。其設定會保留。"
+  ],
+  "Reset to defaults": "恢復預設設定",
+  "Delete provider": "刪除供應商",
+  "[\"Changes apply only to \",[\"project\"],\".\"]": ["變更只會套用到 ", ["project"], "。"],
+  "[\"Enter a color as six hex digits, such as \",[\"example\"],\".\"]": [
+    "請輸入六位十六進位色碼，例如 ",
+    ["example"],
+    "。"
+  ],
+  "To use an account that is already signed in, enter its config folder below.": "要使用已登入的帳號，請在下方輸入其設定資料夾。",
+  "[\"Adding it downloads the agent onto \",[\"environment\"],\", which can take a few minutes.\"]": [
+    "新增時會將代理程式下載到 ",
+    ["environment"],
+    "，可能需要幾分鐘。"
+  ],
+  "Adding it downloads the agent onto each environment you chose, which can take a few minutes.": "新增時會將代理程式下載到你選擇的每個環境，可能需要幾分鐘。",
+  "Use the existing CLI to set its path and home folder yourself.": "使用現有的 CLI，自行設定執行檔路徑和個人資料夾。",
+  "Nobody can pair with this link anymore.": "之後任何人都無法再使用此連結配對。",
+  "That link was used, revoked or has expired.": "該連結已被使用、撤銷或已過期。",
+  "New pairing link": "新增配對連結",
+  "pairing link": "配對連結",
+  "QR code": "QR Code",
+  "authorized clients": "已授權的用戶端",
+  "devices": "裝置",
+  "revoke": "撤銷",
+  "permissions": "權限",
+  "Sessions": "連線階段",
+  "Has access to": "有權存取",
+  "[\"Code \",[\"code\"]]": ["配對碼 ", ["code"]],
+  "[[\"device\"],\" connected through \",[\"product\"],\". If this was not you, revoke it in Settings → Sharing & access.\"]": [
+    ["device"],
+    " 已透過 ",
+    ["product"],
+    " 連線。若不是你操作的，請到「設定 → 共用與存取」撤銷存取權限。"
+  ],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" device\"],\"other\":[[\"count\"],\" devices\"]}],\" connected through \",[\"product\"],\". If this was not you, revoke them in Settings → Sharing & access.\"]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 台裝置"]
+      }
+    ],
+    "已透過 ",
+    ["product"],
+    " 連線。若不是你操作的，請到「設定 → 共用與存取」撤銷存取權限。"
+  ],
+  "Clients and pairing links": "用戶端和配對連結",
+  "Works once, for one device.": "僅可使用一次，限一台裝置。",
+  "It may have been used already. This connection can't tell.": "這個連結可能已用過，無法透過目前的連線判斷。",
+  "[\"Details for \",[\"setting\"]]": [["setting"], " 的詳細資料"],
+  "Filter settings environments": "篩選設定的環境",
+  "Revoke this pairing link?": "撤銷此配對連結？",
+  "No address to share. Enter this code instead.": "沒有可分享的位址。請改用這組配對碼。",
+  "The code is only shown on the device that made it.": "只有建立配對碼的裝置會顯示這組配對碼。",
+  "Revoke link": "撤銷連結",
+  "wslpath timed out waiting for WSL to respond.": "wslpath 等待 WSL 回應逾時。"
 }

@@ -4,7 +4,7 @@
  * and has no title model, T3 MCP or OMP memory; an overlay keeps every model
  * call on this machine.
  */
-import { isLoopbackBaseUrl } from "@t3tools/contracts";
+import { isLoopbackBaseUrl } from "@t3tools/contracts/ephemeralThread";
 import * as Effect from "effect/Effect";
 import * as FileSystem from "effect/FileSystem";
 import * as Stream from "effect/Stream";

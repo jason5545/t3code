@@ -1,4 +1,4 @@
-import type { OrchestrationV2PendingBackgroundTask } from "@t3tools/contracts";
+import type { OrchestrationV2PendingBackgroundTask } from "@t3tools/contracts/orchestrationV2";
 
 /** zh-TW nouns for the server's background work notifications, parsed below. */
 type Kind = OrchestrationV2PendingBackgroundTask["kind"];

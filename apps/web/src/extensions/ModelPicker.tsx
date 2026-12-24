@@ -1,11 +1,8 @@
 import { useAtomValue } from "@effect/atom-react";
-import {
-  EnvironmentId,
-  ProjectId,
-  ProviderInstanceId,
-  type ProviderOptionSelection,
-  type RuntimeMode,
-} from "@t3tools/contracts";
+import { EnvironmentId, ProjectId } from "@t3tools/contracts/baseSchemas";
+import { ProviderInstanceId } from "@t3tools/contracts/providerInstance";
+import { type ProviderOptionSelection } from "@t3tools/contracts/model";
+import { type RuntimeMode } from "@t3tools/contracts/providerPolicy";
 import { withImplicitFastModeDefault } from "@t3tools/shared/model";
 
 import {

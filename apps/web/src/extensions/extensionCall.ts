@@ -1,4 +1,4 @@
-import type { ExtensionCallRequest, ExtensionCallResult } from "@t3tools/contracts";
+import type { ExtensionCallRequest, ExtensionCallResult } from "@t3tools/contracts/extensions";
 
 /** Sends a call to the primary environment; null while it is not connected. */
 export type ExtensionCallSender = (

@@ -3,7 +3,8 @@
  * subagents, unless still working; children take the parent's archive time, so unarchive can
  * restore exactly those. Each child's own archive queues the next level.
  */
-import { CommandId, type OrchestrationV2RunStatus, ThreadId } from "@t3tools/contracts";
+import { CommandId, ThreadId } from "@t3tools/contracts/baseSchemas";
+import { type OrchestrationV2RunStatus } from "@t3tools/contracts/orchestrationV2";
 import * as Context from "effect/Context";
 import * as DateTime from "effect/DateTime";
 import * as Effect from "effect/Effect";

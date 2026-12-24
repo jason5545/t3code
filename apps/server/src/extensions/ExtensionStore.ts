@@ -8,7 +8,7 @@ import type {
   ExtensionsRequest,
   ExtensionsSnapshot,
   ExtensionWebModule,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/extensions";
 import { writeFileStringAtomically } from "@t3tools/shared/atomicWrite";
 import { BUILT_IN_EXTENSIONS } from "@t3tools/shared/builtInExtensions";
 import * as Config from "effect/Config";
@@ -23,7 +23,7 @@ import * as Schema from "effect/Schema";
 import * as Semaphore from "effect/Semaphore";
 import * as Stream from "effect/Stream";
 import * as SubscriptionRef from "effect/SubscriptionRef";
-import { HttpClient } from "effect/http";
+import * as HttpClient from "effect/http/HttpClient";
 
 import * as ServerConfig from "../config.ts";
 

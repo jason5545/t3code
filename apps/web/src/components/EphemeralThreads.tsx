@@ -3,7 +3,10 @@
  * memory, the window title marks one in the foreground without naming it, and
  * a purge (delete, an idle hour, its OMP process gone) is announced and left.
  */
-import { EPHEMERAL_THREAD_PLACEHOLDER_TEXT, isEphemeralThreadShell } from "@t3tools/contracts";
+import {
+  EPHEMERAL_THREAD_PLACEHOLDER_TEXT,
+  isEphemeralThreadShell,
+} from "@t3tools/contracts/ephemeralThread";
 import { scopedThreadKey, scopeThreadRef } from "@t3tools/client-runtime/environment";
 import { useRouter, useRouterState } from "@tanstack/react-router";
 import { useEffect, useRef } from "react";

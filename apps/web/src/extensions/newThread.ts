@@ -2,28 +2,26 @@ import { useAtomValue } from "@effect/atom-react";
 import { runAtomCommand, squashAtomCommandFailure } from "@t3tools/client-runtime/state/runtime";
 import { deriveThreadTitleSeed } from "@t3tools/client-runtime/operations";
 import { scopeProjectRef } from "@t3tools/client-runtime/environment";
+import { DEFAULT_SERVER_SETTINGS, type ServerSettings } from "@t3tools/contracts/settings";
 import {
-  DEFAULT_SERVER_SETTINGS,
   EnvironmentId,
   ProjectId,
-  ProviderInstanceId,
-  RuntimeMode,
-  type ModelSelection,
-  type ProviderOptionSelection,
-  type ServerProvider,
-  type ServerConfig,
-  type ServerSettings,
-  type T3ProjectFile,
   type EnvironmentId as EnvironmentIdType,
-  type ProjectReadFileResult,
-  T3_PROJECT_FILE_NAME,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/baseSchemas";
+import { ProviderInstanceId } from "@t3tools/contracts/providerInstance";
+import { RuntimeMode } from "@t3tools/contracts/providerPolicy";
+import { type ModelSelection } from "@t3tools/contracts/modelSelection";
+import { type ProviderOptionSelection } from "@t3tools/contracts/model";
+import { type ServerProvider, type ServerConfig } from "@t3tools/contracts/server";
+import { type T3ProjectFile, T3_PROJECT_FILE_NAME } from "@t3tools/contracts/t3ProjectFile";
+import { type ProjectReadFileResult } from "@t3tools/contracts/project";
 import { getProviderOptionDescriptors } from "@t3tools/shared/model";
 import { resolveNewThreadEnvMode, resolveProjectSettings } from "@t3tools/shared/projectSettings";
 import { resolveModelPreferences } from "@t3tools/shared/serverSettings";
 import { resolveNewThreadModelSelection } from "@t3tools/shared/usageLimits";
 import * as Schema from "effect/Schema";
-import { AsyncResult, Atom } from "effect/reactivity";
+import * as AsyncResult from "effect/reactivity/AsyncResult";
+import * as Atom from "effect/reactivity/Atom";
 import { parseT3ProjectFile } from "@t3tools/shared/t3ProjectFile";
 import type { EnvironmentProject } from "@t3tools/client-runtime/state/shell";
 

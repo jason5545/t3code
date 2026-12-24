@@ -1,4 +1,5 @@
-import { OMP_PROVIDER_INSTANCE, ProviderDriverKind } from "@t3tools/contracts";
+import { OMP_PROVIDER_INSTANCE } from "@t3tools/contracts/ompProvider";
+import { ProviderDriverKind } from "@t3tools/contracts/providerInstance";
 
 import { providerClients } from "./providerDriverMeta";
 

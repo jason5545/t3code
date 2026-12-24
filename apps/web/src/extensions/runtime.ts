@@ -1,4 +1,4 @@
-import type { ExtensionsSnapshot, ExtensionWebModule } from "@t3tools/contracts";
+import type { ExtensionsSnapshot, ExtensionWebModule } from "@t3tools/contracts/extensions";
 import type { ExtensionContribution } from "@t3tools/shared/extensions";
 import * as React from "react";
 import type { ComponentType } from "react";

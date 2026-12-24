@@ -1,4 +1,5 @@
-import type { EnvironmentId, TailnetServer } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { TailnetServer } from "@t3tools/contracts/environmentHttp";
 import * as Clock from "effect/Clock";
 import * as Duration from "effect/Duration";
 import * as Effect from "effect/Effect";

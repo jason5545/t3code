@@ -1,11 +1,14 @@
-import { describe, expect, it } from "vite-plus/test";
-import { ProviderDriverKind, ProviderInstanceId, type ServerProvider } from "@t3tools/contracts";
-
 import {
   canOneClickUpdateProviderCandidate,
+  type ProviderUpdateCandidate,
+} from "@t3tools/client-runtime/provider-update-all";
+import { describe, expect, it } from "vite-plus/test";
+import { ProviderDriverKind, ProviderInstanceId } from "@t3tools/contracts/providerInstance";
+import { type ServerProvider } from "@t3tools/contracts/server";
+
+import {
   getProviderUpdateSidebarPillView,
   reuseProviderUpdateCandidates,
-  type ProviderUpdateCandidate,
 } from "./ProviderUpdateLaunchNotification.logic";
 
 const checkedAt = "2026-04-23T10:00:00.000Z";
