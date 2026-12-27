@@ -1,7 +1,7 @@
 # Fork patches
 
 Repository: https://github.com/jason5545/t3code
-Upstream baseline: `2d5a5625c12` (merged 2026-12-24).
+Upstream baseline: `3d592c3f640` (merged 2026-12-28).
 
 ## 1. OMP provider
 
@@ -235,6 +235,10 @@ When several side chats qualify, the tool returns an ambiguity error with their 
 
 - Web 和桌面版在對話標題列顯示小右，可在「設定 → 擴充功能」關閉。兩個行動版在輸入區上方預留位置，開關放在各裝置的「設定 → 外觀」。Nitro 的原生模組要和用戶端一起建置，才能讀取系統的減少動態效果偏好。
 - 安裝式擴充 API 8 無法確認對話是否已同步，也無法區分核准與拒絕。內建擴充功能沿用目前對話的結構與同步狀態，由 `packages/client-runtime/src/state/rightSeat.ts` 判斷動作。每個畫面只記住自己看到的狀態變化，切換對話或重新連線不補播起飛和完成。每次最多播一輪，背景不播放。原圖 `packages/shared/assets/right-seat.webp` 由三個客戶端共用。
+
+## 39. Command output after upstream #65161
+
+Carry the source changes of #67072 for wide characters on a redrawn line (#67064) and #67102 for the scroll padding sent by older servers (#67061). Drop each when it lands upstream. The two upstream test files ran with the proposed cases once, 5 failures before and 34 passes after. Their edits are not carried.
 
 ## Extension system
 

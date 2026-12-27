@@ -37703,5 +37703,1589 @@
   "No address to share. Enter this code instead.": "沒有可分享的位址。請改用這組配對碼。",
   "The code is only shown on the device that made it.": "只有建立配對碼的裝置會顯示這組配對碼。",
   "Revoke link": "撤銷連結",
-  "wslpath timed out waiting for WSL to respond.": "wslpath 等待 WSL 回應逾時。"
+  "wslpath timed out waiting for WSL to respond.": "wslpath 等待 WSL 回應逾時。",
+  "Checkpoint skipped: over 256 MB of new data in a project folder. Its changes in this turn can't be shown as a diff, and a rewind may not restore it. To save checkpoints again, add large build or cache folders to .gitignore.": "已略過檢查點。專案資料夾新增的資料超過 256 MB，這一輪無法顯示該資料夾的差異，倒轉時也可能無法還原。請將大型建置或快取資料夾加入 .gitignore，才能繼續儲存檢查點。",
+  "[[\"changeRequest\"],\" #\",[\"number\"],\" already merged\"]": [
+    ["changeRequest"],
+    " #",
+    ["number"],
+    " 已合併"
+  ],
+  "[[\"changeRequest\"],\" #\",[\"number\"],\" already closed\"]": [
+    ["changeRequest"],
+    " #",
+    ["number"],
+    " 已關閉"
+  ],
+  "[[\"watching\",\"plural\",{\"one\":[\"Watching \",[\"watching\"],\" pull request, \",[\"unwatched\"],\" not watched\"],\"other\":[\"Watching \",[\"watching\"],\" pull requests, \",[\"unwatched\"],\" not watched\"]}]]": [
+    [
+      "watching",
+      "plural",
+      {
+        "other": ["正在關注 ", ["watching"], " 個 pull request，", ["unwatched"], " 個未關注"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Did not watch \",[\"count\"],\" pull request\"],\"other\":[\"Did not watch \",[\"count\"],\" pull requests\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["未關注 ", ["count"], " 個 pull request "]
+      }
+    ]
+  ],
+  "Turning it off for an environment stops Claude, Codex and GitHub Copilot from loading it there. Other agents still do.": "在某個環境中停用後，Claude、Codex 和 GitHub Copilot 就不會在該環境載入這項功能。其他代理程式仍會載入。",
+  "Account usage from Grok Build": "來自 Grok Build 的帳號用量",
+  "Counts its session history, and uses its sign-in to check limits.": "統計其對話記錄，並使用其登入資訊查詢限額。",
+  "Counts its usage history, and uses its Go key to check limits.": "統計其使用記錄，並使用其 Go 金鑰查詢限額。",
+  "Gets your usage and limits from Grok Build.": "從 Grok Build 取得你的用量和限額。",
+  "Counts its session history on your Usage page.": "在「用量」頁面統計其對話記錄。",
+  "[\"Waiting \",[\"delay\"],\"ms before retry.\"]": ["重試前等待 ", ["delay"], " 毫秒。"],
+  "[\"Waiting \",[\"delay\"],\"s before retry.\"]": ["重試前等待 ", ["delay"], " 秒。"],
+  "This secret was saved for the old URL. Pick another one, or remove this generator and add it again.": "這個 secret 是為舊網址儲存的。請改選其他 secret，或移除此產生器後重新新增。",
+  "The saved key isn't sent to a new URL. Enter it again if the new URL needs it.": "已儲存的金鑰不會傳送到新的 URL。如果新 URL 需要金鑰，請重新輸入。",
+  "Open Wrapped 2026": "開啟 Wrapped 2026",
+  "[\"Sign in to use it on \",[\"environment\"],\".\"]": [
+    "登入後即可在 ",
+    ["environment"],
+    " 上使用。"
+  ],
+  "Resolve all threads before merging": "合併前請解決所有討論",
+  "[[\"count\",\"plural\",{\"one\":[\"Tried to change \",[\"count\"],\" file\"],\"other\":[\"Tried to change \",[\"count\"],\" files\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["嘗試變更 ", ["count"], " 個檔案"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Tried to run \",[\"count\"],\" command\"],\"other\":[\"Tried to run \",[\"count\"],\" commands\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["嘗試執行 ", ["count"], " 個指令"]
+      }
+    ]
+  ],
+  "Open your T3 Code Wrapped 2026": "開啟你的 T3 Code Wrapped 2026",
+  "This provider's command-line tool wasn't found.": "找不到此供應商的指令列工具。",
+  "[\"Not signed in · \",[\"method\"]]": ["未登入 · ", ["method"]],
+  "Sign-in not checked": "未檢查登入狀態",
+  "[[\"count\",\"plural\",{\"one\":[\"Download \",[\"count\"],\" file\"],\"other\":[\"Download \",[\"count\"],\" files\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["下載 ", ["count"], " 個檔案"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Save \",[\"count\"],\" file\"],\"other\":[\"Save \",[\"count\"],\" files\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["儲存 ", ["count"], " 個檔案"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Downloading \",[\"count\"],\" file…\"],\"other\":[\"Downloading \",[\"count\"],\" files…\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["正在下載 ", ["count"], " 個檔案…"]
+      }
+    ]
+  ],
+  "Files don't move": "檔案不會移動",
+  "Save your sign-in": "儲存登入資訊",
+  "[\"Could not rewrite this guide. Check the review guide model in\",\" \",{\"t\":\"Link\",\"i\":1,\"c\":\"Settings → Source control & issues\"},\".\"]": [
+    "無法重寫此導覽。請在「",
+    {
+      "t": "Link",
+      "i": 1,
+      "c": "設定 → 版本控制與 issue"
+    },
+    "」中檢查審查導覽模型。"
+  ],
+  "[\"Check the review guide model in\",\" \",{\"t\":\"Link\",\"i\":1,\"c\":\"Settings → Source control & issues\"},\".\"]": [
+    "請在「",
+    {
+      "t": "Link",
+      "i": 1,
+      "c": "設定 → 版本控制與 issue"
+    },
+    "」中檢查審查導覽模型。"
+  ],
+  "Preparing…": "正在準備…",
+  "[\"Choose \",[\"name\"]]": ["選擇 ", ["name"]],
+  "Choose": "選擇",
+  "More agents": "更多代理程式",
+  "Agents from the ACP Registry, an open list of coding agents.": "ACP Registry 是公開的程式設計代理程式清單。",
+  "Set up manually": "手動設定",
+  "Run a local command": "執行本機指令",
+  "Enter a registry ID": "輸入ACP Registry ID",
+  "Enter an ID.": "請輸入 ID。",
+  "Use 64 characters or fewer for the ID.": "ID 不能超過 64 個字元。",
+  "Start the ID with a letter, then use only letters, digits, '-', or '_'.": "ID 必須以字母開頭，只能包含字母、數字、「-」或「_」。",
+  "[\"Another provider already uses the ID \",[\"id\"],\". Choose a different one.\"]": [
+    "另一個供應商已在使用 ID ",
+    ["id"],
+    "。請換一個。"
+  ],
+  "T3 Code installs its own copy of Codex, then signs in with your browser.": "T3 Code 會安裝自己的 Codex 副本，然後透過瀏覽器登入。",
+  "Codex CLI": "Codex CLI",
+  "[\"Uses the Codex CLI on \",[\"environment\"],\" and its sign-in.\"]": [
+    "使用 ",
+    ["environment"],
+    " 上的 Codex CLI 及其登入資訊。"
+  ],
+  "T3 Code installs its own copy of Codex and signs it in with your browser.": "T3 Code 會安裝自己的 Codex 副本，並透過瀏覽器完成登入。",
+  "How to run Codex": "Codex 的執行方式",
+  "Its saved settings, including any custom command, will be removed.": "其已儲存的設定（包括任何自訂指令）將被移除。",
+  "[\"Remove the \",[\"provider\"],\" provider?\"]": ["移除 ", ["provider"], " 供應商？"],
+  "Enter the command that starts the agent.": "請輸入用於啟動代理程式的指令。",
+  "[\"Enter the agent's ID as the ACP Registry lists it, such as \",[\"example\"],\".\"]": [
+    "請輸入 ACP Registry 中列出的代理程式 ID，例如 ",
+    ["example"],
+    "。"
+  ],
+  "[[\"provider\"],\" added\"]": ["已新增 ", ["provider"]],
+  "Registry ID": "ACP Registry ID",
+  "How settings files refer to this provider. It can't be changed later.": "設定檔以這個 ID 指定供應商，日後無法變更。",
+  "[\"Added \",[\"name\"]]": ["已新增 ", ["name"]],
+  "[\"Saved \",[\"name\"]]": ["已儲存 ", ["name"]],
+  "Its limits show in Usage → Limits.": "其限制顯示在「用量 → 限制」中。",
+  "If empty, uses the host name": "留空就使用主機名稱",
+  "Adding": "正在新增",
+  "[\"Shows the limits an endpoint reports. \",{\"i\":1,\"v\":\"v\"},\" reads it and stores the token.\"]": [
+    "顯示端點回報的限制。由 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 讀取該端點並儲存 token。"
+  ],
+  "[\"Shows the limits of every Codex, Claude, and Grok account the hub pools.\",\" \",{\"i\":1,\"v\":\"v\"},\" reads it and stores the key.\"]": [
+    "顯示中轉站彙集的每個 Codex、Claude 和 Grok 帳號的限制。",
+    "由 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 讀取該中轉站並儲存金鑰。"
+  ],
+  "Closing the window keeps T3 Code running in the system tray, so agents and remote connections keep working. Open or quit it from the tray icon. If your desktop has no system tray, closing the window quits T3 Code.": "關閉視窗後，T3 Code 會在系統匣繼續執行，代理程式和遠端連線也會繼續運作。可從系統匣圖示開啟或結束程式。若桌面沒有系統匣，關閉視窗就會結束 T3 Code。",
+  "Switch ChatGPT account": "切換 ChatGPT 帳號",
+  "Google Cloud project": "Google Cloud 專案",
+  "Google Cloud region": "Google Cloud 區域",
+  "Agent source": "代理程式來源",
+  "Agent ID": "代理程式 ID",
+  "Preparing sign-in…": "正在準備登入…",
+  "Codex": "Codex",
+  "[\"Signed in to \",[\"provider\"]]": ["已登入 ", ["provider"]],
+  "Updated Codex": "已更新 Codex",
+  "[\"Sign out of \",[\"provider\"],\"? This stops running threads that share this sign-in. Thread history is kept.\"]": [
+    "要登出 ",
+    ["provider"],
+    " 嗎？共用這組登入資訊的對話會停止執行，對話記錄會保留。"
+  ],
+  "[\"Signed out of \",[\"provider\"]]": ["已登出 ", ["provider"]],
+  "[\"Remove the connection to \",[\"connection\"],\"? You can sign in with that account again.\"]": [
+    "移除與 ",
+    ["connection"],
+    " 的連線？之後仍可使用該帳號重新登入。"
+  ],
+  "Finishing sign-in…": "正在完成登入…",
+  "Waiting for you to finish in your browser…": "等待你在瀏覽器中完成登入…",
+  "Uses the custom command below.": "使用下方的自訂指令。",
+  "ChatGPT usage": "ChatGPT 用量",
+  "Your limits and credits, on ChatGPT's site.": "在 ChatGPT 網站上檢視你的限制和額度。",
+  "Where Codex keeps its settings and sessions.": "Codex 儲存設定和對話記錄的位置。",
+  "Holds this account's sign-in. Everything else is shared with the config folder.": "儲存此帳號的登入資訊。其他內容均與設定資料夾共用。",
+  "[\"Signed in as \",{\"t\":\"AccountEmail\",\"i\":1}]": [
+    "登入帳號為 ",
+    {
+      "t": "AccountEmail",
+      "i": 1
+    }
+  ],
+  "[\"Previously signed in as \",{\"t\":\"AccountEmail\",\"i\":1}]": [
+    "上次登入的帳號為 ",
+    {
+      "t": "AccountEmail",
+      "i": 1
+    }
+  ],
+  "Config folder": "設定資料夾",
+  "Account folder": "帳號資料夾",
+  "Negate condition": "反轉條件",
+  "The copy of Codex that T3 Code installed.": "由 T3 Code 安裝的 Codex 副本。",
+  "Closing the window keeps T3 Code running in the system tray, so agents and remote connections keep working. Open or quit it from the tray icon.": "關閉視窗後，T3 Code 會在系統匣繼續執行，代理程式和遠端連線也會繼續運作。可從系統匣圖示開啟或結束程式。",
+  "Keep running in tray": "在系統匣中繼續執行",
+  "On Windows and Linux, prepares a new thread’s worktree while you type. If you don’t send, it’s deleted after five minutes. On a Mac, clones new worktrees from a cached checkout, which is deleted when you turn this off.": "在 Windows 和 Linux 上，輸入訊息時會先準備新對話的 worktree。若未送出，五分鐘後就會刪除。在 Mac 上，會從快取的 checkout 複製新 worktree。關閉此選項就會刪除快取。",
+  "Turn on notifications": "開啟通知",
+  "Agents here can then launch, message and wait on threads on each machine you pick. Each appears under Clients in that machine's Sharing & access, where it can be revoked.": "這裡的代理程式隨後就能在你選擇的每台機器上啟動對話、傳送訊息並等待結果。每個連線將顯示在對應機器「共用與存取」的「用戶端」中，可在那裡撤銷。",
+  "Agents here can then launch, message and wait on threads there. It appears under Clients in that environment's Sharing & access, where it can be revoked.": "這裡的代理程式隨後就能在該環境中啟動對話、傳送訊息並等待結果。此連線將顯示在該環境「共用與存取」的「用戶端」中，可在那裡撤銷。",
+  "New threads use the current thread’s model or your last pick, then the model shown here. Projects can override this.": "新對話會使用目前對話的模型或你上次選擇的模型。如果兩者都沒有，則使用此處顯示的模型。專案可以覆蓋此設定。",
+  "Choose how to save your sign-in below.": "請在下方選擇如何儲存登入資訊。",
+  "[\"Turn on \",[\"provider\"],\" to sign in.\"]": ["啟用 ", ["provider"], " 後即可登入。"],
+  "[\"Checking \",[\"provider\"],\"…\"]": ["正在檢查 ", ["provider"], "…"],
+  "Checking how to sign in…": "正在查詢登入方式…",
+  "[\"Sign in to \",[\"provider\"],\" outside T3 Code.\"]": [
+    "請在 T3 Code 之外登入 ",
+    ["provider"],
+    "。"
+  ],
+  "[\"If \",[\"provider\"],\" needs an account, sign in outside T3 Code.\"]": [
+    "如果 ",
+    ["provider"],
+    " 需要帳號，請在 T3 Code 之外登入。"
+  ],
+  "[\"Install \",[\"provider\"],\" to sign in.\"]": ["安裝 ", ["provider"], " 後即可登入。"],
+  "T3 Code can't tell whether you're signed in.": "T3 Code 無法判斷你是否已登入。",
+  "Not connected.": "未連線。",
+  "Switch account": "切換帳號",
+  "Manage account": "管理帳號",
+  "Manage": "管理",
+  "Save without encryption": "不加密儲存",
+  "Don't save": "不儲存",
+  "Not saved yet. Enter a name.": "尚未儲存。請輸入名稱。",
+  "Another variable has this name. Only the last one is used.": "另一個變數也使用此名稱。只有最後一個會生效。",
+  "Set each time this provider starts, for example an API key or a base URL.": "每次啟動此供應商時設定，例如 API 金鑰或基礎 URL。",
+  "Changes to the other variables are saved once the marked one is fixed.": "修正標出的變數後，其他變數的變更才會儲存。",
+  "To rename a saved secret or make it plain text, enter its value again.": "如需重新命名已儲存的secret或將其改為明文，請重新輸入其值。",
+  "[[\"provider\"],\" install command copied\"]": ["已複製 ", ["provider"], " 安裝指令"],
+  "Saved as a secret. Enter a new value to make it plain text.": "已儲存為secret。輸入新值可改為明文。",
+  "Secret. Click to make it plain text that stays visible.": "secret。點選可改為明文，內容將始終可見。",
+  "Plain text. Click to make it a secret that is hidden once saved.": "明文。點選可改為secret，儲存後會隱藏。",
+  "Turn this provider on to use it in new threads.": "啟用此供應商後，即可在新對話中使用。",
+  "Run it in a terminal, then refresh.": "在終端機中執行，然後重新整理。",
+  "[\"Could not copy \",[\"provider\"],\" install command\"]": [
+    "無法複製 ",
+    ["provider"],
+    " 安裝指令"
+  ],
+  "Copy install command": "複製安裝指令",
+  "Provider name": "供應商名稱",
+  "Launch settings": "啟動設定",
+  "Not supported": "不支援",
+  "Shown in the model picker and in threads.": "顯示在模型選擇器和對話中。",
+  "Edit command": "編輯指令",
+  "Show in Usage": "在「用量」中顯示",
+  "[\"This provider uses\",\" \",{\"t\":\"code\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\", which this version of T3 Code doesn't include. Its settings are kept.\"]": [
+    "此供應商使用",
+    " ",
+    {
+      "t": "code",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    "，但目前版本的 T3 Code 不包含它。其設定會保留。"
+  ],
+  "[\"Model IDs must be \",[\"max\"],\" characters or fewer.\"]": [
+    "模型 ID 不能超過 ",
+    ["max"],
+    " 個字元。"
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Hide \",[\"count\"],\" model?\"],\"other\":[\"Hide all \",[\"count\"],\" models?\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["隱藏全部 ", ["count"], " 個模型？"]
+      }
+    ]
+  ],
+  "[\"Show all \",[\"count\"],\" matches\"]": ["顯示全部 ", ["count"], " 個符合的模型"],
+  "No models yet. They appear here once this provider is set up.": "還沒有模型。設定好此供應商後，模型會顯示在這裡。",
+  "Turn a model off to hide it from the model picker.": "關閉某個模型後，它將不再顯示在模型選擇器中。",
+  "Needed together with the project.": "需與專案一同填寫。",
+  "From the ACP Registry, such as devin.": "來自 ACP Registry，例如 devin。",
+  "Runs instead of the registry's program.": "改用這個指令執行代理程式，取代 ACP Registry 指定的程式。",
+  "ID of a sign-in method the agent offers.": "代理程式提供的某種登入方式的 ID。",
+  "Leave empty and T3 Code starts one.": "留空則由 T3 Code 啟動。",
+  "Only if that server asks for one.": "僅在該伺服器要求時填寫。",
+  "Extra arguments for pi --mode rpc.": "pi --mode rpc 的額外引數。",
+  "Needs Kiro Pro or higher.": "需要 Kiro Pro 或更高階的方案。",
+  "Use API key": "使用 API 金鑰",
+  "Use GitHub token": "使用 GitHub token",
+  "Sign in, or use an API key.": "登入，或使用 API 金鑰。",
+  "Sign in, or use a GitHub token.": "登入，或使用 GitHub token。",
+  "GitHub token": "GitHub token",
+  "Paste token": "貼上 token",
+  "Program to run, as a name or a full path.": "要執行的程式，可填寫名稱或完整路徑。",
+  "Where Codex keeps its settings, sign-in and sessions. Sets CODEX_HOME.": "Codex 儲存設定、登入資訊和對話的位置。會設定 CODEX_HOME。",
+  "Where Claude keeps its settings, sign-in and sessions. Sets CLAUDE_CONFIG_DIR.": "Claude 儲存設定、登入資訊和對話的位置。會設定 CLAUDE_CONFIG_DIR。",
+  "Separate sign-in for a second account.": "第二個帳號的獨立登入資訊。",
+  "Extra arguments for codex app-server.": "codex app-server 的額外引數。",
+  "Extra arguments for claude.": "claude 的額外引數。",
+  "From 100,000 to 1,000,000 tokens.": "100,000 至 1,000,000 個 token。",
+  "For idle threads over 200,000 tokens.": "適用於超過 200,000 token 的閒置對話。",
+  "API key and Agent Platform charge per use.": "API 金鑰和 Agent Platform 按用量計費。",
+  "Gemini or Vertex AI express key.": "Gemini 金鑰或 Vertex AI 快速模式金鑰。",
+  "The project's ID, not its name.": "專案的 ID，而不是名稱。",
+  "[\"This also signs out Copilot in the terminal and every other GitHub Copilot provider that uses this login on \",[\"environment\"],\".\"]": [
+    "這也會讓 ",
+    ["environment"],
+    " 上終端機中的 Copilot 以及使用此登入的所有其他 GitHub Copilot 供應商登出。"
+  ],
+  "Copilot is using your GitHub CLI login, so you can't sign out here. Use Switch account to give Copilot its own login.": "Copilot 正在使用你的 GitHub CLI 登入，因此無法在這裡登出。使用「切換帳號」為 Copilot 設定獨立的登入資訊。",
+  "[[\"provider\"],\" found no system keychain on \",[\"environment\"],\". It can save your sign-in in a file there without encryption. Anyone who can read your files could use it.\"]": [
+    ["provider"],
+    " 在 ",
+    ["environment"],
+    " 上找不到系統鑰匙圈。它可以將你的登入資訊不加密地儲存到那裡的檔案中。任何能讀取你檔案的人都可能使用它。"
+  ],
+  "One per row, in order. Each is passed exactly as written, so leave out quotes.": "每行一個，按順序排列。引數會原樣傳入，因此請勿加引號。",
+  "Remove argument": "移除引數",
+  "Could not refresh providers": "無法重新整理供應商",
+  "The environment did not answer.": "環境沒有回應。",
+  "Could not save provider settings": "無法儲存供應商設定",
+  "Could not reset provider": "無法重設供應商",
+  "Could not remove provider": "無法移除供應商",
+  "[[\"provider\"],\" reset to its defaults\"]": ["已將 ", ["provider"], " 重設為預設設定"],
+  "[\"Removed \",[\"provider\"]]": ["已移除 ", ["provider"]],
+  "Provider removed, but its installed files remain": "已移除供應商，但其安裝的檔案仍然保留",
+  "This provider is no longer available on this device.": "此供應商在該裝置上已無法使用。",
+  "Its saved settings, including any custom command, will be removed. It will also be turned off.": "其已儲存的設定（包括任何自訂指令）將被移除。它也會被關閉。",
+  "[\"Can't start \",[\"command\"]]": ["無法啟動 ", ["command"]],
+  "[\"Install \",[\"provider\"],\", or enter the full path to it.\"]": [
+    "安裝 ",
+    ["provider"],
+    "，或輸入其完整路徑。"
+  ],
+  "[\"Change the command, or clear it to use \",[\"command\"],\".\"]": [
+    "變更指令，或清空以使用 ",
+    ["command"],
+    "。"
+  ],
+  "[\"Uses the CURSOR_API_KEY set on \",[\"environment\"],\".\"]": [
+    "使用 ",
+    ["environment"],
+    " 上設定的 CURSOR_API_KEY。"
+  ],
+  "[\"Removed \",[\"name\"]]": ["已移除 ", ["name"]],
+  "Removing": "正在移除",
+  "[\"Installed \",[\"name\"]]": ["已安裝 ", ["name"]],
+  "Check the command below.": "請檢查下方的指令。",
+  "T3 Code can't install it here. Install it yourself or set its command below.": "T3 Code 無法在這裡安裝它。請自行安裝，或在下方設定其指令。",
+  "[\"Could not install \",[\"name\"]]": ["無法安裝 ", ["name"]],
+  "Could not remove the downloaded runtime": "無法移除已下載的執行環境",
+  "Removed the downloaded runtime": "已移除下載的執行環境",
+  "Installation": "安裝",
+  "[\"No sign-in needed. \",[\"provider\"],\" is ready.\"]": [
+    "不必登入。",
+    ["provider"],
+    " 已準備好。"
+  ],
+  "This also removes its options, favorite and place in the list.": "其選項、最愛狀態和在清單中的位置也會一併移除。",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" model hidden from the model picker\"],\"other\":[[\"count\"],\" models hidden from the model picker\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已從模型選擇器中隱藏 ", ["count"], " 個模型"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" model shown in the model picker\"],\"other\":[[\"count\"],\" models shown in the model picker\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已在模型選擇器中顯示 ", ["count"], " 個模型"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Hide \",[\"count\"],\" match\"],\"other\":[\"Hide \",[\"count\"],\" matches\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["隱藏 ", ["count"], " 個符合的模型"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":[\"Show \",[\"count\"],\" match\"],\"other\":[\"Show \",[\"count\"],\" matches\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["顯示 ", ["count"], " 個符合的模型"]
+      }
+    ]
+  ],
+  "Saved, type to replace": "已儲存，輸入新值可替換",
+  "Typed in here. Click to read it from a secret provider.": "在這裡輸入。點選可改為從secret 供應商讀取。",
+  "[\"Read from \",[\"source\"],\". Click to change.\"]": [
+    "從 ",
+    ["source"],
+    " 讀取。點選可變更。"
+  ],
+  "The switch applies to this project. Everything below applies to the whole environment.": "這個開關只影響目前的專案。下方設定則適用於整個環境。",
+  "Sign in to continue": "登入以繼續",
+  "This machine could not look up the latest version. A newer one may be out.": "此機器無法查詢最新版本。可能已有更新的版本。",
+  "[[\"size\"],\" freed\"]": ["已釋放 ", ["size"]],
+  "Includes ignored files, except node_modules. Kept worktrees lose only node_modules.": "包括已忽略的檔案，但不含 node_modules。保留的 worktree 只會刪除 node_modules。",
+  "Deletes untracked and ignored files, including .env. Kept worktrees lose only installed packages and build caches.": "刪除未追蹤和已忽略的檔案，包括 .env。保留的 worktree 只會刪除已安裝的套件和建置快取。",
+  "Keeps edits and untracked files. Deletes ignored files, including .env. Kept worktrees lose only installed packages and build caches.": "保留變更和未追蹤的檔案。刪除已忽略的檔案，包括 .env。保留的 worktree 只會刪除已安裝的套件和建置快取。",
+  "Model APIs that write thread titles, commit messages, and other short text without starting a coding agent.": "用來撰寫對話標題、commit 訊息等短文的模型 API，不必啟動程式設計代理程式。",
+  "[[\"provider\"],\" is off for this environment. Turn it on there to install it or sign in.\"]": [
+    ["provider"],
+    " 在此環境中已關閉。請在環境中將其開啟，以便安裝或登入。"
+  ],
+  "[\"Show \",[\"provider\"],\" in Usage\"]": ["在「用量」中顯示 ", ["provider"]],
+  "[\"Anything set to use it falls back to the text generation model. Any key stored on\",\" \",{\"i\":1,\"v\":\"v\"},\" is deleted.\"]": [
+    "原本使用它的功能會改用文字產生模型。儲存在",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 上的金鑰會被刪除。"
+  ],
+  "None of Claude, Codex, Grok Build, GitHub Copilot, Kiro, Antigravity or fx names one in its config.": "Claude、Codex、Grok Build、GitHub Copilot、Kiro、Antigravity 和 fx 的設定中都沒有伺服器。",
+  "Limits of every account a hub pools": "中轉站彙集的每個帳號的限制",
+  "Limits your own endpoint reports as JSON": "你自己的端點以 JSON 回報的限制",
+  "Other places to read subscription limits from. They show in Usage → Limits.": "讀取訂閱限制的其他來源。這些限制顯示在「用量 → 限制」中。",
+  "No usage sources yet": "還沒有用量來源",
+  "[\"Its limits no longer show in Usage. Any key stored on \",{\"i\":1,\"v\":\"v\"},\" is deleted.\"]": [
+    "其限制將不再顯示在「用量」中。儲存在 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 上的金鑰會被刪除。"
+  ],
+  "[[\"name\"],\" already uses this URL.\"]": [["name"], " 已在使用此 URL。"],
+  "This secret was saved for the old URL. Pick another one, or remove this source and add it again.": "這個 secret 是為舊網址儲存的。請改選其他 secret，或移除此來源後重新新增。",
+  "The saved token isn't sent to a new URL. Enter it again if the new URL needs it.": "已儲存的 token不會傳送到新的 URL。如果新 URL 需要 token，請重新輸入。",
+  "The saved key isn't sent to a new URL. Enter it again.": "已儲存的金鑰不會傳送到新的 URL。請重新輸入。",
+  "Couldn't read limits": "無法讀取限制",
+  "[\"We do not recommend managing multiple\",\" \",{\"i\":1,\"v\":\"v\"},\" accounts in T3 Code.\",\" \",{\"t\":\"InlineButton\",\"i\":2,\"c\":[\"More info\",{\"t\":\"ExternalLinkIcon\",\"i\":3}]}]": [
+    "我們不建議在 T3 Code 中管理多個",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 帳號。",
+    " ",
+    {
+      "t": "InlineButton",
+      "i": 2,
+      "c": [
+        "瞭解詳細資料",
+        {
+          "t": "ExternalLinkIcon",
+          "i": 3
+        }
+      ]
+    }
+  ],
+  "Not checked yet": "尚未檢查",
+  "[\"Signed in · \",[\"method\"]]": ["已登入 · ", ["method"]],
+  "Shared threads": "已分享的對話",
+  "guest link stop sharing revoke end access": "訪客連結 停止分享 撤銷 結束存取",
+  "beta system tray background close window minimize hide server agents remote": "測試 系統匣 背景 關閉 視窗 最小化 隱藏 伺服器 代理 遠端",
+  "installed cli versions newer available codex claude cursor grok fx kiro opencode copilot": "已安裝 cli 版本 更新 可用 codex claude cursor grok fx kiro opencode copilot",
+  "agents cli codex claude cursor grok fx kiro opencode github copilot antigravity google sign in sign out install subscription instances authentication api key models configuration binary path config directory codex_home shadow home endpoint arguments environment variables display name accent color custom favorite hidden auto compact native sessions import resume": "代理程式 cli codex claude cursor grok fx kiro opencode github copilot antigravity google 登入 登出 安裝 訂閱 執行個體 身分驗證 api 金鑰 模型 設定 執行檔 路徑 設定目錄 codex_home 影子主目錄 端點 引數 環境變數 顯示名稱 強調色 自訂 最愛 隱藏 自動壓縮 原生 對話 匯入 恢復",
+  "Usage sources": "用量來源",
+  "usage providers CLIProxyAPI CLI proxy hub HTTP quota subscription limits management key bearer token add edit remove": "用量 供應商 CLIProxyAPI CLI 代理 中轉站 hub HTTP 配額 訂閱 限制 管理 金鑰 bearer token 新增 編輯 移除",
+  "Wrapped 2026": "Wrapped 2026",
+  "No providers yet. Add one to start working with an agent.": "還沒有供應商。新增一個即可開始使用代理程式。",
+  "Not saved": "未儲存",
+  "reading…": "讀取中…",
+  "offline": "離線",
+  "update T3 Code there": "請更新該裝置上的 T3 Code",
+  "no access to its history": "無權存取其歷史記錄",
+  "could not be read": "無法讀取",
+  "Not enough prompts.": "提示詞太少。",
+  "Your year in T3 Code.": "你的 T3 Code 年度回顧。",
+  "Connect all": "全部連線",
+  "Start anyway": "仍然開始",
+  "Reading your year…": "正在整理你的年度回顧…",
+  "My main model": "我的主力模型",
+  "[\"for \",[\"count\",\"plural\",{\"one\":[[\"formatted\"],\" day\"],\"other\":[[\"formatted\"],\" days\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["共 ", ["formatted"], " 天"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":\"prompt\",\"other\":\"prompts\"}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": "則提示詞"
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":\"prompt in one thread\",\"other\":\"prompts in one thread\"}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": "則提示詞（單一對話）"
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":\"thread done\",\"other\":\"threads done\"}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": "個對話已完成"
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":\"agent at once\",\"other\":\"agents at once\"}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": "個代理程式同時執行"
+      }
+    ]
+  ],
+  "[\"Top \",[\"percent\"]]": ["前 ", ["percent"]],
+  "[[\"count\",\"plural\",{\"one\":\"active day\",\"other\":\"active days\"}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": "個活躍日"
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"one\":\"agent hour in one day\",\"other\":\"agent hours in one day\"}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": "小時代理程式單日工作量"
+      }
+    ]
+  ],
+  "my busiest hour": "我最忙的時段",
+  "[\"Wrapped \",[\"year\"]]": ["Wrapped ", ["year"]],
+  "See you next year.": "明年見。",
+  "Replay": "重播",
+  "The rest": "其餘",
+  "under an hour": "不到一小時",
+  "Tasks each model handed to another": "各模型轉交給其他模型的工作",
+  "Each dot is 1% of people. The bright ones are your group.": "每個點代表 1% 的人。亮點是你所在的群體。",
+  "[[\"count\",\"plural\",{\"one\":[\"prompt on \",[\"date\"]],\"other\":[\"prompts on \",[\"date\"]]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["則提示詞（", ["date"], "）"]
+      }
+    ]
+  ],
+  "[[\"prompts\"],\" prompts this year.\"]": ["今年共傳送 ", ["prompts"], " 則提示詞。"],
+  "[\"You ran \",[\"n\"],\" agents at once, more than \",[\"beat\"],\" of people.\"]": [
+    "你同時執行了 ",
+    ["n"],
+    " 個代理程式，超過了 ",
+    ["beat"],
+    " 的使用者。"
+  ],
+  "[\"Your agents handed off \",[\"n\"],\" tasks in a month, more than \",[\"beat\"],\" of people.\"]": [
+    "你的代理程式一個月內交接了 ",
+    ["n"],
+    " 項工作，超過了 ",
+    ["beat"],
+    " 的使用者。"
+  ],
+  "[\"Your agents worked \",[\"n\"],\" minutes per prompt, more than \",[\"beat\"],\" of people.\"]": [
+    "每則提示詞讓代理程式工作 ",
+    ["n"],
+    " 分鐘，超過了 ",
+    ["beat"],
+    " 的使用者。"
+  ],
+  "[\"You sent \",[\"n\"],\" prompts on \",[\"date\"],\", more than \",[\"beat\"],\" of people on their busiest day.\"]": [
+    "你在 ",
+    ["date"],
+    " 傳送了 ",
+    ["n"],
+    " 則提示詞，在最忙的一天超過了 ",
+    ["beat"],
+    " 的使用者。"
+  ],
+  "[\"You sent \",[\"n\"],\" prompts in one day, more than \",[\"beat\"],\" of people.\"]": [
+    "你一天傳送了 ",
+    ["n"],
+    " 則提示詞，超過了 ",
+    ["beat"],
+    " 的使用者。"
+  ],
+  "[[\"share\"],\" of your prompts came after midnight, more than \",[\"beat\"],\" of people.\"]": [
+    "你 ",
+    ["share"],
+    " 的提示詞發在午夜之後，超過了 ",
+    ["beat"],
+    " 的使用者。"
+  ],
+  "[[\"share\"],\" of your prompts came from 5 to 9 AM, more than \",[\"beat\"],\" of people.\"]": [
+    "你 ",
+    ["share"],
+    " 的提示詞發在早上 5 點到 9 點，超過了 ",
+    ["beat"],
+    " 的使用者。"
+  ],
+  "[[\"share\"],\" of your prompts came on weekends, more than \",[\"beat\"],\" of people.\"]": [
+    "你 ",
+    ["share"],
+    " 的提示詞發在週末，超過了 ",
+    ["beat"],
+    " 的使用者。"
+  ],
+  "[[\"share\"],\" of your prompts came from a phone, more than \",[\"beat\"],\" of people.\"]": [
+    "你 ",
+    ["share"],
+    " 的提示詞發自手機，超過了 ",
+    ["beat"],
+    " 的使用者。"
+  ],
+  "[\"Top\",\" \",{\"i\":1,\"v\":\"v\"},\".\"]": [
+    "前 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "。"
+  ],
+  "[{\"t\":\"Key\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"v\"},\" \",{\"t\":\"Plural\",\"i\":3,\"d\":{\"b\":{\"one\":\"prompt\",\"other\":\"prompts\"},\"t\":\"p\"}}]},\" \",\"since \",{\"i\":4,\"v\":\"v\"},\".\"]": [
+    "自",
+    {
+      "i": 4,
+      "v": "v"
+    },
+    "以來共 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "v"
+        },
+        " ",
+        {
+          "t": "Plural",
+          "i": 3,
+          "d": {
+            "b": {
+              "other": "則提示詞"
+            },
+            "t": "p"
+          }
+        }
+      ]
+    },
+    "。"
+  ],
+  "[\"You started before\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"of people.\"]": [
+    "你比 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    " 的人更早開始。"
+  ],
+  "[\"You’ve sent\",\" \",{\"t\":\"b\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"prompts since.\"]": [
+    "此後你傳送了 ",
+    {
+      "t": "b",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    " 則提示詞。"
+  ],
+  "How many of today’s people were already here": "如今的使用者中當時已加入的比例",
+  "[\"You stuck with \",{\"i\":1,\"v\":\"v\"},\".\"]": [
+    "你一直在用 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" or \",{\"i\":2,\"v\":\"v\"},\"? You switched once.\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 還是 ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    "？你換了一次。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" or \",{\"i\":2,\"v\":\"v\"},\"? You switched twice.\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 還是 ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    "？你換了兩次。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" or \",{\"i\":2,\"v\":\"v\"},\"? You switched\",\" \",{\"t\":\"Plural\",\"i\":3,\"d\":{\"b\":{\"one\":{\"t\":\"C4\",\"i\":4,\"c\":[{\"i\":5,\"v\":\"n\"},\" time\"]},\"other\":[{\"i\":4,\"v\":\"n\"},\" times\"]},\"t\":\"p\"}},\".\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 還是 ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    "？你換了 ",
+    {
+      "t": "Plural",
+      "i": 3,
+      "d": {
+        "b": {
+          "other": [
+            {
+              "i": 4,
+              "v": "n"
+            },
+            " 次"
+          ]
+        },
+        "t": "p"
+      }
+    },
+    "。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" \",\"was your main model for\",\" \",{\"t\":\"Plural\",\"i\":2,\"d\":{\"b\":{\"one\":{\"t\":\"C3\",\"i\":3,\"c\":[{\"i\":4,\"v\":\"n\"},\" day\"]},\"other\":[{\"i\":3,\"v\":\"v\"},\" \",\"days\"]},\"t\":\"p\"}},\".\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 當了 ",
+    {
+      "t": "Plural",
+      "i": 2,
+      "d": {
+        "b": {
+          "other": [
+            {
+              "i": 3,
+              "v": "v"
+            },
+            " 天"
+          ]
+        },
+        "t": "p"
+      }
+    },
+    "你的主力模型。"
+  ],
+  "[\"So was\",\" \",{\"t\":\"b\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\".\"]": [
+    {
+      "t": "b",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    " 也一樣。"
+  ],
+  "[\"You ran at least\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":{\"t\":\"Count\",\"i\":2}},\" \",\"worth of agents in T3 Code.\"]": [
+    "你在 T3 Code 至少執行了價值",
+    " ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "t": "Count",
+        "i": 2
+      }
+    },
+    " ",
+    "的代理程式。"
+  ],
+  "[\"You prompted \",{\"i\":1,\"v\":\"v\"},\" most, but\",\" \",{\"i\":2,\"v\":\"v\"},\" was\",\" \",{\"i\":3,\"v\":\"v\"},\" of the spend. Peak day:\",\" \",{\"t\":\"b\",\"i\":4,\"c\":{\"i\":5,\"v\":\"v\"}},\" \",\"on \",{\"i\":6,\"v\":\"v\"},\".\"]": [
+    "你最常找 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "，但 ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " 佔了 ",
+    {
+      "i": 3,
+      "v": "v"
+    },
+    " 的費用。單日最高：",
+    " ",
+    {
+      "t": "b",
+      "i": 4,
+      "c": {
+        "i": 5,
+        "v": "v"
+      }
+    },
+    "（",
+    {
+      "i": 6,
+      "v": "v"
+    },
+    "）。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" at API prices. Peak day:\",\" \",{\"t\":\"b\",\"i\":2,\"c\":{\"i\":3,\"v\":\"v\"}},\" \",\"on \",{\"i\":4,\"v\":\"v\"},\".\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 按 API 價格估算。單日最高：",
+    " ",
+    {
+      "t": "b",
+      "i": 2,
+      "c": {
+        "i": 3,
+        "v": "v"
+      }
+    },
+    "（",
+    {
+      "i": 4,
+      "v": "v"
+    },
+    "）。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\", at API prices. Not what you paid.\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "，按 API 價格估算，並非你的實際帳單。"
+  ],
+  "[\"All your tools came to\",\" \",{\"t\":\"span\",\"i\":1,\"c\":[{\"t\":\"Key\",\"i\":2,\"c\":{\"t\":\"Count\",\"i\":3}},\".\"]},\" \",{\"t\":\"Key\",\"i\":4,\"c\":{\"i\":5,\"v\":\"v\"}},\" \",\"was in T3 Code.\"]": [
+    "你的所有工具共計",
+    " ",
+    {
+      "t": "span",
+      "i": 1,
+      "c": [
+        {
+          "t": "Key",
+          "i": 2,
+          "c": {
+            "t": "Count",
+            "i": 3
+          }
+        },
+        "。"
+      ]
+    },
+    "其中",
+    " ",
+    {
+      "t": "Key",
+      "i": 4,
+      "c": {
+        "i": 5,
+        "v": "v"
+      }
+    },
+    " ",
+    "來自 T3 Code。"
+  ],
+  "[\"Your tools came to at least\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":{\"t\":\"Count\",\"i\":2}},\".\"]": [
+    "你的工具至少花費了",
+    " ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "t": "Count",
+        "i": 2
+      }
+    },
+    "。"
+  ],
+  "[\"You outspent\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"of people in T3 Code.\"]": [
+    "你在 T3 Code 的花費超過了",
+    " ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    " ",
+    "的人。"
+  ],
+  "[{\"t\":\"Key\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"spent the most.\"]": [
+    "花費最多的是",
+    " ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    "。"
+  ],
+  "[{\"t\":\"b\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"of your \",{\"i\":3,\"v\":\"v\"},\" in T3 Code.\"]": [
+    "佔你在 T3 Code 中 ",
+    {
+      "i": 3,
+      "v": "v"
+    },
+    " 的",
+    " ",
+    {
+      "t": "b",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    "。"
+  ],
+  "[\"You spent\",\" \",{\"t\":\"b\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"in T3 Code in the last 30 days.\"]": [
+    "過去 30 天你在 T3 Code 花費了",
+    " ",
+    {
+      "t": "b",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    "。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" more machines\"]": [
+    "另外 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 台裝置"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" in T3 Code\"]": [
+    "T3 Code 佔 ",
+    {
+      "i": 1,
+      "v": "v"
+    }
+  ],
+  "T3 Code only": "僅 T3 Code",
+  "[\"At API prices since \",{\"i\":1,\"v\":\"v\"},\", not what you paid.\"]": [
+    "自 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 起按 API 價格估算，並非你的實際帳單。"
+  ],
+  "The ranking only compares what people spent in T3 Code.": "排名只比較在 T3 Code 中的花費。",
+  "[\"You tried \",{\"i\":1,\"v\":\"v\"},\" \",{\"t\":\"Key\",\"i\":2,\"c\":\"within the hour\"},\".\"]": [
+    "你",
+    {
+      "t": "Key",
+      "i": 2,
+      "c": "不到一小時"
+    },
+    "就試用了 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "。"
+  ],
+  "[\"It took you\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"to try \",{\"i\":3,\"v\":\"v\"},\".\"]": [
+    "你用了 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    "就試用了 ",
+    {
+      "i": 3,
+      "v": "v"
+    },
+    "。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" works for\",\" \",{\"i\":2,\"v\":\"v\"},\".\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 給 ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " 打工。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" gave \",{\"i\":2,\"v\":\"v\"},\" \",{\"t\":\"b\",\"i\":3,\"c\":{\"i\":4,\"v\":\"n\"}},\" \",{\"t\":\"Plural\",\"i\":5,\"d\":{\"b\":{\"one\":\"task\",\"other\":\"tasks\"},\"t\":\"p\"}},\".\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 交給 ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " ",
+    {
+      "t": "b",
+      "i": 3,
+      "c": {
+        "i": 4,
+        "v": "n"
+      }
+    },
+    " ",
+    {
+      "t": "Plural",
+      "i": 5,
+      "d": {
+        "b": {
+          "other": "項工作"
+        },
+        "t": "p"
+      }
+    },
+    "。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" gave it\",\" \",{\"t\":\"b\",\"i\":2,\"c\":{\"i\":3,\"v\":\"v\"}},\" \",\"tasks.\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 交給它 ",
+    {
+      "t": "b",
+      "i": 2,
+      "c": {
+        "i": 3,
+        "v": "v"
+      }
+    },
+    " 項工作。"
+  ],
+  "[\"You barely prompt from\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"v\"},\" to \",{\"i\":3,\"v\":\"v\"}]},\".\"]": [
+    {
+      "t": "Key",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "v"
+        },
+        "到",
+        {
+          "i": 3,
+          "v": "v"
+        }
+      ]
+    },
+    "你幾乎不發提示詞。"
+  ],
+  "[{\"t\":\"Key\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"is your hour.\"]": [
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    "是你的黃金時段。"
+  ],
+  "[\"You’re busiest at\",\" \",{\"t\":\"b\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\".\"]": [
+    "你在",
+    {
+      "t": "b",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    "最忙。"
+  ],
+  "There’s no time of day you don’t prompt.": "每個時段你都送過提示詞。",
+  "Each block is one prompt on an average day.": "每個方塊代表平均一天中的 1 則提示詞。",
+  "[\"Each block is \",{\"i\":1,\"v\":\"n\"},\" prompts on an average day.\"]": [
+    "每個方塊代表平均一天中的 ",
+    {
+      "i": 1,
+      "v": "n"
+    },
+    " 則提示詞。"
+  ],
+  "[\"At your peak you sent\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"n\"},\" prompts\"]},\" \",\"a day.\"]": [
+    "高峰期你每天傳送 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "n"
+        },
+        " 則提示詞"
+      ]
+    },
+    "。"
+  ],
+  "[\"You went from\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"n\"},\" to\",\" \",{\"i\":3,\"v\":\"v\"}]},\" \",\"prompts a day.\"]": [
+    "你每天的提示詞從 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "n"
+        },
+        " 則變成 ",
+        {
+          "i": 3,
+          "v": "v"
+        },
+        " 則"
+      ]
+    },
+    "。"
+  ],
+  "[\"That was\",\" \",{\"t\":\"b\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\".\"]": [
+    "那是在",
+    {
+      "t": "b",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    "。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" to\",\" \",{\"i\":2,\"v\":\"v\"},\".\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "到",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    "。"
+  ],
+  "[\"Your agents handed off\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"v\"},\" \",\"tasks\"]},\".\"]": [
+    "你的代理程式轉交了 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "v"
+        },
+        " 項工作"
+      ]
+    },
+    "。"
+  ],
+  "[\"One prompt gets you\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"v\"},\" \",\"minutes\"]},\" \",\"of agent work.\"]": [
+    "一則提示詞換來 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "v"
+        },
+        " 分鐘"
+      ]
+    },
+    "的代理程式工作。"
+  ],
+  "[\"You sent\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"v\"},\" \",\"prompts\"]},\" \",\"in one day.\"]": [
+    "你一天傳送了 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "v"
+        },
+        " 則提示詞"
+      ]
+    },
+    "。"
+  ],
+  "[{\"t\":\"Key\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"of your prompts come after midnight.\"]": [
+    "你有 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    " 的提示詞是在午夜後傳送的。"
+  ],
+  "[{\"t\":\"Key\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"of your prompts come between 5 and 9 AM.\"]": [
+    "你有 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    " 的提示詞是在早上 5 點到 9 點傳送的。"
+  ],
+  "[{\"t\":\"Key\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"of your prompts come on weekends.\"]": [
+    "你有 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    " 的提示詞是在週末傳送的。"
+  ],
+  "[{\"t\":\"Key\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\" \",\"of your prompts come from your phone.\"]": [
+    "你有 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    " 的提示詞來自手機。"
+  ],
+  "[\"Typical is\",\" \",{\"t\":\"b\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}},\".\"]": [
+    "一般為 ",
+    {
+      "t": "b",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    "。"
+  ],
+  "Everyone in T3 Code": "T3 Code 的所有人",
+  "[{\"i\":1,\"v\":\"v\"},\" to\",\" \",{\"i\":2,\"v\":\"v\"}]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "至",
+    {
+      "i": 2,
+      "v": "v"
+    }
+  ],
+  "[\"You had\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"v\"},\" \",\"agents\"]},\" \",\"running at once.\"]": [
+    "你曾同時執行 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "v"
+        },
+        " 個代理程式"
+      ]
+    },
+    "。"
+  ],
+  "[\"Typical is\",\" \",{\"t\":\"b\",\"i\":1,\"c\":{\"i\":2,\"v\":\"n\"}},\".\"]": [
+    "一般為 ",
+    {
+      "t": "b",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "n"
+      }
+    },
+    "。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\" to \",{\"i\":2,\"v\":\"v\"},\",\",\" \",{\"i\":3,\"v\":\"n\"},\" min\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "至",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    "，",
+    {
+      "i": 3,
+      "v": "n"
+    },
+    " 分鐘"
+  ],
+  "[\"Your agents did\",\" \",{\"t\":\"Key\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"v\"},\" hours\"]},\" \",\"of work without you.\"]": [
+    "你不在時，代理程式工作了 ",
+    {
+      "t": "Key",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "v"
+        },
+        " 小時"
+      ]
+    },
+    "。"
+  ],
+  "[\"You sent no prompts for \",{\"i\":1,\"v\":\"v\"},\" hours. Up to\",\" \",{\"i\":2,\"v\":\"n\"},\" agents kept working.\"]": [
+    "你有 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 小時沒有傳送提示詞。最多 ",
+    {
+      "i": 2,
+      "v": "n"
+    },
+    " 個代理程式仍在繼續工作。"
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\",\",\" \",{\"t\":\"Plural\",\"i\":2,\"d\":{\"b\":{\"one\":{\"t\":\"C3\",\"i\":3,\"c\":[{\"i\":4,\"v\":\"n\"},\" agent\"]},\"other\":[{\"i\":3,\"v\":\"n\"},\" agents\"]},\"t\":\"p\"}}]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ", ",
+    {
+      "t": "Plural",
+      "i": 2,
+      "d": {
+        "b": {
+          "other": [
+            {
+              "i": 3,
+              "v": "n"
+            },
+            " 個代理程式"
+          ]
+        },
+        "t": "p"
+      }
+    }
+  ],
+  "[{\"t\":\"span\",\"i\":1,\"c\":\"One thread.\"},\" \",{\"t\":\"span\",\"i\":2,\"c\":[{\"t\":\"Key\",\"i\":3,\"c\":[{\"i\":4,\"v\":\"v\"},\" \",\"prompts\"]},\".\"]}]": [
+    {
+      "t": "span",
+      "i": 1,
+      "c": "一個對話。"
+    },
+    " ",
+    {
+      "t": "span",
+      "i": 2,
+      "c": [
+        {
+          "t": "Key",
+          "i": 3,
+          "c": [
+            {
+              "i": 4,
+              "v": "v"
+            },
+            " 則提示詞"
+          ]
+        },
+        "。"
+      ]
+    }
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\",\",\" \",{\"t\":\"Plural\",\"i\":2,\"d\":{\"b\":{\"one\":{\"t\":\"C3\",\"i\":3,\"c\":[{\"i\":4,\"v\":\"n\"},\" active day\"]},\"other\":[{\"i\":3,\"v\":\"n\"},\" active days\"]},\"t\":\"p\"}}]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ", ",
+    {
+      "t": "Plural",
+      "i": 2,
+      "d": {
+        "b": {
+          "other": [
+            {
+              "i": 3,
+              "v": "n"
+            },
+            " 個活躍日"
+          ]
+        },
+        "t": "p"
+      }
+    }
+  ],
+  "[\"Your agents worked\",\" \",{\"t\":\"span\",\"i\":1,\"c\":[{\"i\":2,\"v\":\"v\"},\" \",\"hours\"]},\"in one day.\"]": [
+    "你的代理程式一天工作了 ",
+    {
+      "t": "span",
+      "i": 1,
+      "c": [
+        {
+          "i": 2,
+          "v": "v"
+        },
+        " 小時"
+      ]
+    }
+  ],
+  "[{\"i\":1,\"v\":\"v\"},\",\",\" \",{\"t\":\"Plural\",\"i\":2,\"d\":{\"b\":{\"one\":{\"t\":\"C3\",\"i\":3,\"c\":[{\"i\":4,\"v\":\"n\"},\" thread\"]},\"other\":[{\"i\":3,\"v\":\"n\"},\" threads\"]},\"t\":\"p\"}}]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ", ",
+    {
+      "t": "Plural",
+      "i": 2,
+      "d": {
+        "b": {
+          "other": [
+            {
+              "i": 3,
+              "v": "n"
+            },
+            " 個對話"
+          ]
+        },
+        "t": "p"
+      }
+    }
+  ],
+  "[\"You’re the\",\" \",{\"t\":\"span\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}}]": [
+    "你的角色是 ",
+    {
+      "t": "span",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    }
+  ],
+  "Air Traffic Controller": "航管員",
+  "Middle Manager": "中階主管",
+  "Absentee Boss": "甩手掌櫃",
+  "Sprinter": "短跑選手",
+  "Night Shift": "夜班",
+  "Opening Shift": "早班",
+  "Weekend Shift": "週末班",
+  "Remote Worker": "遠端工作者",
+  "Free Agent": "自由球員",
+  "Regular": "常客",
+  "Save PNG": "儲存 PNG",
+  "Card frame": "卡片邊框",
+  "[\"T3 Code Wrapped \",[\"year\"],\" share card\"]": ["T3 Code Wrapped ", ["year"], " 分享卡片"],
+  "Fold short subagent and pull request updates once a newer reply replaces them. Expand the work duration to see them again.": "當較新的回覆取代子代理程式和 pull request 的簡短更新時，將其收合。展開工作時間即可再次檢視。",
+  "Fold background updates": "收合背景更新",
+  "beta collapse hide subagent review pull request watch status replies chat": "測試版 收合 隱藏 子代理程式 審查 pull request 監視 狀態 回覆 聊天",
+  "Create a link on a machine: Settings → Sharing & access → Clients → Create link, then paste its code here.": "在某台機器上建立連結：設定 → 共用與存取 → 用戶端 → 建立連結，然後在這裡貼上配對碼。",
+  "[\"Create a link on \",{\"i\":1,\"v\":\"v\"},\": Settings → Sharing & access → Clients → Create link, then paste its code here.\"]": [
+    "在 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 上建立連結：設定 → 共用與存取 → 用戶端 → 建立連結，然後在這裡貼上配對碼。"
+  ],
+  "[\"Cached: \",[\"tokens\"]]": ["已快取：", ["tokens"]],
+  "[\"Compacts at \",[\"tokens\"]]": ["自動壓縮門檻：", ["tokens"]],
+  "[\"Could not check for provider updates: \",[\"machines\"]]": [
+    "無法檢查供應商更新：",
+    ["machines"]
+  ],
+  "The agent could not be downloaded. Try again.": "無法下載代理程式。請重試。",
+  "Resolve all threads before merging.": "合併前請解決所有討論。",
+  "[\"Signed in as \",[\"email\"]]": ["登入帳號為 ", ["email"]],
+  "Agents here can then launch, message and wait on threads there. It appears under Clients in that machine's Sharing & access, where it can be revoked.": "這裡的代理程式就能在該電腦開啟對話、傳送訊息並等待結果。可到該電腦的「共用與存取 → 用戶端」撤銷連線。",
+  "Signed out.": "已登出。",
+  "Edit usage source": "編輯用量來源",
+  "See your year across connected machines": "檢視所有已連線電腦的年度回顧",
+  "[\"Connect \",[\"machine\"]]": ["連線 ", ["machine"]],
+  "Opens the draft in the new task composer.": "在新工作輸入框中開啟草稿。",
+  "Sends when the environment reconnects. Opens the task for editing.": "環境重新連線後傳送。開啟工作進行編輯。",
+  "[\"Create a link on \",[\"targetName\"],\": Settings → Sharing & access → Clients → Create link, then paste its code here.\"]": [
+    "在 ",
+    ["targetName"],
+    " 上建立連結：設定 → 共用與存取 → 用戶端 → 建立連結，再把配對碼貼到這裡。"
+  ],
+  "Can't sign out": "無法登出",
+  "[\"This provider uses \",[\"driver\"],\", which this version of T3 Code doesn't include. Its settings are kept.\"]": [
+    "此供應商使用 ",
+    ["driver"],
+    "，但目前版本的 T3 Code 不包含它。其設定會保留。"
+  ],
+  "The background service is already running, so T3 Code can't start its own server. The service keeps running, and you can connect to it in Settings → Environments.": "背景服務已在執行，因此 T3 Code 無法啟動自己的伺服器。服務會繼續執行，你可以在「設定 → 環境」中連線到它。",
+  "Turn off and open": "停用服務並開啟",
+  "[\"Open \",[\"appName\"]]": ["開啟 ", ["appName"]]
 }

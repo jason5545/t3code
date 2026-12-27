@@ -21,6 +21,7 @@ import * as EnvironmentSupervisor from "../connection/supervisor.ts";
 import * as Persistence from "../platform/persistence.ts";
 import * as RpcSession from "../rpc/session.ts";
 import type { WsRpcProtocolClient } from "../rpc/protocol.ts";
+import { EnvironmentThreads } from "./environmentThreads.ts";
 import { makeEnvironmentShellState } from "./environmentShells.ts";
 import * as ShellSnapshotLoader from "./shellSnapshotHttp.ts";
 import { v2ShellSnapshot, v2ThreadShell } from "./orchestrationV2TestFixtures.ts";
@@ -106,6 +107,16 @@ describe("ephemeral threads in the shell cache (fork patch 11)", () => {
         clear: () => Effect.void,
       });
       const shellState = yield* makeEnvironmentShellState().pipe(
+        Effect.provideService(
+          EnvironmentThreads,
+          EnvironmentThreads.of({
+            changes: () => Stream.empty,
+            loadEarlier: () => Effect.succeed({ _tag: "noop" as const }),
+            reconcilePendingWork: () => Effect.void,
+            saveLatestPage: () => Effect.void,
+            forget: () => Effect.void,
+          }),
+        ),
         Effect.provideService(EnvironmentSupervisor.EnvironmentSupervisor, supervisor),
         Effect.provideService(Persistence.EnvironmentCacheStore, cache),
         Effect.provideService(

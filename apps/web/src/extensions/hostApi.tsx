@@ -18,7 +18,7 @@ import * as Option from "effect/Option";
 import * as Atom from "effect/reactivity/Atom";
 
 import { AppSidebarLayout } from "../components/AppSidebarLayout";
-import { CommandPalette } from "../components/CommandPalette";
+import { CommandPalette } from "../components/CommandPaletteHost";
 import { readPullRequestListPreferences } from "../components/pullRequest/pullRequestListPreferences";
 import { environmentCatalog } from "../connection/catalog";
 import { useThreadActions } from "../hooks/useThreadActions";

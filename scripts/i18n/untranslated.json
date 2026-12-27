@@ -1,5 +1,10 @@
 {
   "everywhere": [
+    "outline",
+    "opacity-0 group-hover/model:opacity-100 group-has-[:focus-visible]/model:opacity-100 pointer-coarse:opacity-100",
+    "GitHub Copilot",
+    "Unknown request tag",
+
     "CLI Proxy",
     "Esc",
     "Bing",
