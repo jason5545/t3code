@@ -4136,7 +4136,7 @@ const make = Effect.gen(function* () {
             await releaseViewerInput(viewer, session);
             viewer.requestedSize = null;
             // Without an agent, a returning viewer controls the tab at once and would resize it back.
-            if (!tab.desktop && tab.control.agentId !== null) await dropViewerSize(tab);
+            if (!inPanel(tab) && tab.control.agentId !== null) await dropViewerSize(tab);
           });
           // This cleanup waits for the answer, so the viewers who can give it hear first.
           if (tab.dialog) {
@@ -4311,7 +4311,7 @@ const make = Effect.gen(function* () {
               const releasing = tab.control.release(viewer.id, async () => {
                 await releaseViewerInput(viewer, session);
                 viewer.requestedSize = null;
-                if (inPanel(tab)) await dropViewerSize(tab);
+                await dropViewerSize(tab);
               });
               broadcastControl(tab);
               await releasing;
