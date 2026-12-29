@@ -1,7 +1,7 @@
 # Fork patches
 
 Repository: https://github.com/jason5545/t3code
-Upstream baseline: `3d592c3f640` (merged 2026-12-28).
+Upstream baseline: `baf86b35378` (merged 2026-12-29).
 
 ## 1. OMP provider
 
@@ -238,7 +238,7 @@ When several side chats qualify, the tool returns an ambiguity error with their 
 
 ## 39. Command output after upstream #65161
 
-Carry the source changes of #67072 for wide characters on a redrawn line (#67064) and #67102 for the scroll padding sent by older servers (#67061). Drop each when it lands upstream. The two upstream test files ran with the proposed cases once, 5 failures before and 34 passes after. Their edits are not carried.
+Carry #67072 for wide characters on a redrawn line (#67064) alongside upstream’s tab stops (#67150). Drop the wide-character change when #67072 lands. The 2026-12-29 sync retired the older-server scroll padding fix (#67102), now upstream. The two upstream test files ran with the proposed cases once, 5 failures before and 34 passes after. Their edits are not carried.
 
 ## Extension system
 
@@ -278,7 +278,7 @@ Carry the source changes of #67072 for wide characters on a redrawn line (#67064
 - Fork test cases live in `*.fork.test.ts` beside the file they cover, each with a copy of the small harness it needs, so upstream can rewrite or delete its own tests without conflicts. Upstream test files carry no fork edits.
 - The two Pi adapter cases (OMP todo list, usage kept on Stop) are in `packages/provider-pi/src/server/adapter.fork.test.ts` since the 2026-12-15 sync, when upstream moved its fake Pi into `fakePi.testkit.ts` and its harness into `@t3tools/provider-testing/adapterHarness`; until then they sat in upstream's `adapter.test.ts`.
 - Upstream's `t3code/no-mock-soup-in-tests` rule (2026-12-15 sync) flags `Layer.mock` and `vi.mock`. The fork's tests written before it carry a file-level `oxlint-disable` with a reason instead of being rewritten onto `Story.make`.
-- Exception: `agentContextBudget.json` holds the fork's sizes: its MCP tool list is 68,062 bytes against upstream's 65,348 (2026-12-24 sync), from the fork's extra tools. When a merge touches either file, run the test and copy the measured values it prints.
+- Exception: `agentContextBudget.json` holds the fork's sizes: its MCP tool list is 68,195 bytes against upstream's 65,481 (2026-12-29 sync), from the fork's extra tools. When a merge touches either file, run the test and copy the measured values it prints.
 - Exception: upstream's `DesktopBrowserHost.test.ts` expects `background: false` on every `attached` event (patch 24), and `claudeUsageLimits.test.ts` expects the `model` the fork adds to a model-scoped window; the fork's own usage cases are in `claudeUsageLimits.fork.test.ts`. Upstream #49319 (2026-12-10 sync) deleted most of the cases the fork had edited, so those edits went with them.
 - Exception: upstream's mobile `ConnectionsNewRouteScreen.test.tsx` mocks `./TailnetServerSection` (one line), because patch 7's add-screen section loads the connection runtime, which needs Expo's `__DEV__`.
 - A copied harness does not follow upstream. When upstream changes the code under test, the fork file fails to compile or its test fails; fix it there.

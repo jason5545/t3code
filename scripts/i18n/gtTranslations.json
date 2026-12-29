@@ -39287,5 +39287,114 @@
   ],
   "The background service is already running, so T3 Code can't start its own server. The service keeps running, and you can connect to it in Settings → Environments.": "背景服務已在執行，因此 T3 Code 無法啟動自己的伺服器。服務會繼續執行，你可以在「設定 → 環境」中連線到它。",
   "Turn off and open": "停用服務並開啟",
-  "[\"Open \",[\"appName\"]]": ["開啟 ", ["appName"]]
+  "[\"Open \",[\"appName\"]]": ["開啟 ", ["appName"]],
+  "Last known host version": "上次連線時的主機版本",
+  "T3 Connect may be slow right now, or your network may be blocking it. Try again in a few minutes, or try another network.": "T3 Connect 目前可能比較慢，或是網路擋住了連線。請稍候幾分鐘再試，或換個網路試試。",
+  "[\"Snoozed, \",[\"minutes\",\"plural\",{\"other\":[[\"remaining\"],\" left\"]}]]": [
+    [
+      "minutes",
+      "plural",
+      {
+        "other": ["已延後，還剩 ", ["remaining"]]
+      }
+    ]
+  ],
+  "[\"Snoozed, \",[\"hours\",\"plural\",{\"other\":[[\"remaining\"],\" left\"]}]]": [
+    [
+      "hours",
+      "plural",
+      {
+        "other": ["已延後，還剩 ", ["remaining"]]
+      }
+    ]
+  ],
+  "[\"Snoozed, \",[\"days\",\"plural\",{\"other\":[[\"remaining\"],\" left\"]}]]": [
+    [
+      "days",
+      "plural",
+      {
+        "other": ["已延後，還剩 ", ["remaining"]]
+      }
+    ]
+  ],
+  "[\"Last known host version \",[\"version\"]]": ["上次連線時的主機版本為 ", ["version"]],
+  "[[\"shortcut\"],\" to add to review\"]": ["按 ", ["shortcut"], " 加入審查"],
+  "[[\"shortcut\"],\" to add to draft\"]": ["按 ", ["shortcut"], " 加入草稿"],
+  "Use Codex CLI instead": "改用 Codex CLI",
+  "With a ChatGPT account, T3 Code installs its own copy of Codex and signs it in with your browser.": "使用 ChatGPT 帳號時，T3 Code 會另外安裝一份 Codex，並透過瀏覽器登入。",
+  "Use the Codex CLI": "使用 Codex CLI",
+  "[\"Network access is off, so this link has no QR code. To pair over your local network, turn on Network access in Sharing & access. After \",{\"i\":1,\"v\":\"v\"},\" \",\"restarts, create a new link.\"]": [
+    "網路存取已關閉，因此這個連結沒有 QR Code。若要透過區域網路配對，請到「共用與存取」開啟「網路存取」。等 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 重新啟動後，再建立新連結。"
+  ],
+  "[[\"failed\",\"plural\",{\"other\":[[\"failed\"],\" of \",[\"total\"],\" failed\"]}]]": [
+    [
+      "failed",
+      "plural",
+      {
+        "other": [["total"], " 個環境中有 ", ["failed"], " 個失敗"]
+      }
+    ]
+  ],
+  "Turning it on or off applies to this project. Everything below applies to the whole environment.": "這個開關只影響本專案。下方的設定適用於整個環境。",
+  "[\"Navigation entries: \",[\"views\"]]": ["導覽項目包含 ", ["views"]],
+  "[[\"enabled\"],\" of \",[\"total\"],\" on\"]": ["已開啟 ", ["enabled"], "/", ["total"], " 項"],
+  "[[\"removed\",\"plural\",{\"one\":[[\"removed\"],\" removed\"],\"other\":[[\"removed\"],\" removed\"]}],\", \",[\"kept\",\"plural\",{\"one\":[[\"kept\"],\" kept\"],\"other\":[[\"kept\"],\" kept\"]}],\", \",[\"failed\",\"plural\",{\"one\":[[\"failed\"],\" failed\"],\"other\":[[\"failed\"],\" failed\"]}]]": [
+    "已移除 ",
+    ["removed"],
+    " 項，保留 ",
+    ["kept"],
+    " 項，失敗 ",
+    ["failed"],
+    " 項"
+  ],
+  "[[\"removed\",\"plural\",{\"one\":[[\"removed\"],\" removed\"],\"other\":[[\"removed\"],\" removed\"]}],\", \",[\"kept\",\"plural\",{\"one\":[[\"kept\"],\" kept\"],\"other\":[[\"kept\"],\" kept\"]}]]": [
+    "已移除 ",
+    ["removed"],
+    " 項，保留 ",
+    ["kept"],
+    " 項"
+  ],
+  "[[\"reviewed\",\"plural\",{\"one\":[[\"reviewed\"],\" of \",[\"total\"],\" read\"],\"other\":[[\"reviewed\"],\" of \",[\"total\"],\" read\"]}]]": [
+    [
+      "reviewed",
+      "plural",
+      {
+        "other": ["已讀 ", ["reviewed"], "/", ["total"]]
+      }
+    ]
+  ],
+  "It was already removed or linked again. Check the updated list and try again.": "這台電腦已移除或已重新連結。請先核對更新後的清單，再試一次。",
+  "Dismiss Codex CLI notice": "關閉 Codex CLI 提示",
+  "Switch to Codex CLI": "改用 Codex CLI",
+  "Switch in a few clicks, use your same account.": "只要點幾下就能切換，帳號可以沿用。",
+  "Update T3 Code on this environment to switch to the Codex CLI.": "請先更新這個環境的 T3 Code，再改用 Codex CLI。",
+  "ChatGPT connection": "ChatGPT 連線",
+  "Switch back if Codex CLI sign-in fails or uses the wrong account.": "如果 Codex CLI 登入失敗或用錯帳號，請切換回來。",
+  "Switch back": "切換回來",
+  "Threads running now stop. Thread history is kept, and Codex continues each thread from a summary.": "執行中的對話會停止，對話紀錄會保留。Codex 會依照各段對話的摘要接著工作。",
+  "[\"Switch \",[\"provider\"],\" to the CLI?\"]": ["要將 ", ["provider"], " 切換到 CLI 嗎？"],
+  "[\"Codex will use the Codex CLI sign-in on \",[\"environment\"],\", which may not be \",[\"email\"],\" or may be an API key. Check the account after switching and sign in if needed.\"]": [
+    "Codex 會沿用 ",
+    ["environment"],
+    " 上 Codex CLI 的登入資訊。登入帳號可能與 ",
+    ["email"],
+    " 不同，也可能使用 API 金鑰。切換後請核對帳號，必要時再登入。"
+  ],
+  "[\"Codex will use the Codex CLI sign-in on \",[\"environment\"],\", which may be a different account or an API key. Check the account after switching and sign in if needed.\"]": [
+    "Codex 會沿用 ",
+    ["environment"],
+    " 上 Codex CLI 的登入資訊，可能使用其他帳號或 API 金鑰。切換後請核對帳號，必要時再登入。"
+  ],
+  "You can switch back from this page.": "你可以在這一頁切換回來。",
+  "Switch": "切換",
+  "[\"Switch \",[\"provider\"],\" back to the ChatGPT connection?\"]": [
+    "要將 ",
+    ["provider"],
+    " 切換回 ChatGPT 連線嗎？"
+  ]
 }
