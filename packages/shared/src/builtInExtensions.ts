@@ -45,6 +45,12 @@ const BUILT_IN = {
       "Sends a one-line hint of a saved memory whose triggers match the message or a tool call, and the memory_trigger_test tool that checks triggers against past conversations.",
     patch: 35,
   },
+  "thinking-rules": {
+    title: "Thinking levels",
+    description:
+      "Apply changes to thinking-levels.json immediately. Limit Pi and OMP choices to supported levels and set the default shown in the picker.",
+    patch: 40,
+  },
   "extension-manager": {
     title: "Extension manager",
     description: "This list, and loading the extensions you install.",

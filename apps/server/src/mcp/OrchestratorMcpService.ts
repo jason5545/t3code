@@ -2451,7 +2451,11 @@ const make = Effect.gen(function* () {
       options = [...selections.values()];
     }
     return {
-      modelSelection: { instanceId, model, ...(options === undefined ? {} : { options }) },
+      modelSelection: ProviderRegistry.resolveTurnSelection(provider, {
+        instanceId,
+        model,
+        ...(options === undefined ? {} : { options }),
+      }),
       supportedRuntimeModes: provider.supportedRuntimeModes,
     };
   });
@@ -3575,7 +3579,13 @@ const make = Effect.gen(function* () {
         toScan.length > 0 ? yield* loadProviders : machineProviders,
         cwd,
       );
-      const inherited = parent?.thread.modelSelection;
+      const saved = parent?.thread.modelSelection;
+      const inherited =
+        saved &&
+        ProviderRegistry.resolveTurnSelection(
+          providers.find((provider) => provider.instanceId === saved.instanceId),
+          saved,
+        );
       const searchTerms = foldSearchText(input.search ?? "")
         .split(/\s+/)
         .filter(Boolean);

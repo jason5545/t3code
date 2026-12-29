@@ -1,5 +1,6 @@
 import * as NodeServices from "@effect/platform-node/NodeServices";
 import { assert, describe, it } from "@effect/vitest";
+import { getProviderOptionCurrentValue, getProviderOptionDescriptors } from "@t3tools/shared/model";
 import * as Cause from "effect/Cause";
 import * as Effect from "effect/Effect";
 import * as Queue from "effect/Queue";
@@ -59,7 +60,7 @@ function ompProbeSpawner(version: string) {
 }
 
 // Status starts one RPC process for chat and one with --no-extensions, so each gets its own pipes.
-const ompRpcProcess = (inventory: unknown) =>
+const ompRpcProcess = (inventory: unknown, state: unknown) =>
   Effect.gen(function* () {
     const stdout = yield* Queue.unbounded<Uint8Array, Cause.Done>();
     let stdinBuffer = "";
@@ -76,9 +77,11 @@ const ompRpcProcess = (inventory: unknown) =>
           const data =
             request.type === "get_available_models"
               ? inventory
-              : request.type === "get_commands"
-                ? { commands: [] }
-                : {};
+              : request.type === "get_state"
+                ? state
+                : request.type === "get_commands"
+                  ? { commands: [] }
+                  : {};
           yield* Queue.offer(
             stdout,
             encoder.encode(
@@ -97,13 +100,13 @@ const ompRpcProcess = (inventory: unknown) =>
     });
   });
 
-const ompDiscoverySpawner = (inventory: unknown) =>
+const ompDiscoverySpawner = (inventory: unknown, state: unknown = {}) =>
   Effect.succeed(
     ChildProcessSpawner.make((command) => {
       const args = ChildProcess.isStandardCommand(command) ? command.args : [];
       return args.includes("--version")
         ? Effect.succeed(processHandle({ stdout: `${OMP_VERSION_PREFIX}0.84.3\n` }))
-        : ompRpcProcess(inventory);
+        : ompRpcProcess(inventory, state);
     }),
   );
 
@@ -138,6 +141,62 @@ describe("PiProvider running OMP", () => {
       assert.equal(snapshot.auth.status, "authenticated");
       assert.equal(snapshot.auth.label, "OMP");
       assert.isTrue(snapshot.models.some((model) => model.slug === "anthropic/claude-opus"));
+    }).pipe(Effect.provide(NodeServices.layer)),
+  );
+
+  it.effect("uses OMP effort lists, preserving a supported selection and the model default", () =>
+    Effect.gen(function* () {
+      const model = { provider: "local", reasoning: true, contextWindow: 1048576 };
+      const single = {
+        mode: "effort",
+        efforts: ["high"],
+        defaultLevel: "high",
+        requiresEffort: false,
+      };
+      const multi = { ...single, efforts: ["low", "high", "xhigh"], defaultLevel: "low" };
+      const models = [
+        { ...model, id: "single", thinking: single },
+        { ...model, id: "multi", thinking: multi },
+        { ...model, id: "active", thinking: multi },
+        {
+          ...model,
+          id: "required",
+          thinking: { ...multi, requiresEffort: true, efforts: ["low", "high", "high", "future"] },
+        },
+        {
+          ...model,
+          id: "adaptive",
+          thinking: { mode: "anthropic-adaptive", efforts: ["low", "high", "max"] },
+        },
+        { ...model, id: "none", reasoning: false, thinking: multi },
+        { ...model, id: "legacy", thinkingLevelMap: { minimal: null, xhigh: "extra" } },
+      ];
+      const spawner = yield* ompDiscoverySpawner(
+        { models },
+        { model: models[2], thinkingLevel: "xhigh" },
+      );
+      const snapshot = yield* checkPiProviderStatus(settings).pipe(
+        Effect.provideService(ChildProcessSpawner.ChildProcessSpawner, spawner),
+      );
+      const choices = (id: string, selected?: string) => {
+        const caps = snapshot.models.find((m) => m.slug === "local/" + id)?.capabilities;
+        assert.isOk(caps);
+        const [option] = getProviderOptionDescriptors({
+          caps,
+          selections: selected ? [{ id: "thinking", value: selected }] : [],
+        });
+        return option?.type === "select"
+          ? [option.options.map((choice) => choice.id), getProviderOptionCurrentValue(option)]
+          : [];
+      };
+      assert.deepEqual(choices("single"), [["off", "high"], "high"]);
+      assert.deepEqual(choices("multi"), [["off", "low", "high", "xhigh"], "low"]);
+      assert.deepEqual(choices("multi", "off"), [["off", "low", "high", "xhigh"], "off"]);
+      assert.deepEqual(choices("active"), [["off", "low", "high", "xhigh"], "xhigh"]);
+      assert.deepEqual(choices("required", "off"), [["low", "high"], "low"]);
+      assert.deepEqual(choices("adaptive"), [["off", "low", "high", "max"], undefined]);
+      assert.deepEqual(choices("none"), []);
+      assert.deepEqual(choices("legacy"), [["off", "low", "medium", "high", "xhigh"], undefined]);
     }).pipe(Effect.provide(NodeServices.layer)),
   );
 });

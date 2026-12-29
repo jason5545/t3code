@@ -103,6 +103,7 @@ function piModelsFromSettings(
 function parseDiscoveredModels(
   data: unknown,
   state: unknown,
+  isOmp = false,
 ): Result.Result<ReadonlyArray<ServerProviderModel>, PiRpcError> {
   const models = recordField(data, "models");
   if (!Array.isArray(models)) {
@@ -138,6 +139,7 @@ function parseDiscoveredModels(
         provider === activeProvider && id === activeModelId
           ? recordString(state, "thinkingLevel")
           : undefined,
+        isOmp ? recordField(model, "thinking") : undefined,
       ),
     });
   }
@@ -231,6 +233,7 @@ const discoverPiViaRpc = Effect.fn("PiProviderStatus.discoverPiViaRpc")(function
   piSettings: PiSettings,
   environment: NodeJS.ProcessEnv,
   launchArgs: ReadonlyArray<string>,
+  isOmp: boolean,
   cwd?: string,
 ) {
   const timeoutMs = resolveProviderProbeTimeoutMs("pi", PI_RPC_DISCOVERY_TIMEOUT_MS, environment);
@@ -274,7 +277,9 @@ const discoverPiViaRpc = Effect.fn("PiProviderStatus.discoverPiViaRpc")(function
         readPiInventory(piSettings, environment, [...launchArgs, "--no-approve"], timeoutMs, cwd),
     ),
   );
-  const discoveredModels = yield* Effect.fromResult(parseDiscoveredModels(modelsData, stateData));
+  const discoveredModels = yield* Effect.fromResult(
+    parseDiscoveredModels(modelsData, stateData, isOmp),
+  );
   const { slashCommands, skills } = parsePiDiscoveredCommands(commandsData);
   const textGenerationModelSlugs = yield* Fiber.join(textGenerationModelSlugsFiber);
   // Pi lists only models of providers it holds credentials for, including extension, virtual and
@@ -600,6 +605,7 @@ export const checkPiProviderStatus = Effect.fn("checkPiProviderStatus")(function
     piSettings,
     probeEnvironment,
     resolvedLaunchArgs.args,
+    isOmp,
     cwd,
   ).pipe(
     Effect.timeoutOption(

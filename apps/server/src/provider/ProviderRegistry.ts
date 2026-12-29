@@ -3,6 +3,8 @@ import {
   ProviderDriverKind,
   type ProviderInstanceId,
 } from "@t3tools/contracts/providerInstance";
+import type { ModelSelection } from "@t3tools/contracts/modelSelection";
+import { getProviderOptionCurrentValue } from "@t3tools/shared/model";
 import type { SecretReference } from "@t3tools/contracts/secretReference";
 import {
   isProviderWorkspaceSnapshotCurrent,
@@ -196,6 +198,31 @@ const makeManualProviderMaintenanceCapabilities = (provider: ProviderDriverKind)
     packageName: null,
   });
 
+// A queued message can predate the latest OMP probe or a change to a Pi thinking rule.
+export function resolveTurnSelection(
+  provider: ServerProvider | undefined,
+  selection: ModelSelection,
+): ModelSelection {
+  if (provider?.driver !== "pi" || provider.instanceId !== selection.instanceId) return selection;
+  const model = provider.models.find((candidate) => candidate.slug === selection.model);
+  if (!model?.capabilities) return selection;
+  const descriptor = model.capabilities.optionDescriptors?.find(
+    (option) => option.id === "thinking",
+  );
+  if (provider.auth.label !== "OMP" && descriptor?.currentValue === undefined) return selection;
+  const requested = selection.options?.find((option) => option.id === "thinking");
+  if (
+    descriptor?.type === "select" &&
+    descriptor.options.some((choice) => choice.id === requested?.value)
+  )
+    return selection;
+  const value = getProviderOptionCurrentValue(descriptor);
+  if (value === undefined && !requested) return selection;
+  const options = (selection.options ?? []).filter((option) => option.id !== "thinking");
+  if (typeof value === "string") options.push({ id: "thinking", value });
+  return { ...selection, options };
+}
+
 const hasModelCapabilities = (model: ServerProvider["models"][number]): boolean =>
   (model.capabilities?.optionDescriptors?.length ?? 0) > 0;
 
@@ -359,9 +386,13 @@ const mergeProviderModels = (
   }
 
   const previousBySlug = new Map(previousModels.map((model) => [model.slug, model] as const));
-  // Copilot loads models and their options together, so a ready model without options has none.
+  // Copilot and OMP discover options with the inventory. A model can lose reasoning support.
   const optionsAreComplete =
-    provider.driver === ProviderDriverKind.make("githubCopilot") && provider.status === "ready";
+    provider.status === "ready" &&
+    (provider.driver === ProviderDriverKind.make("githubCopilot") ||
+      (provider.driver === ProviderDriverKind.make("pi") &&
+        provider.auth.label === "OMP" &&
+        provider.auth.status === "authenticated"));
   const preserveDefault =
     nextModels.length > 0 && !nextModels.some((model) => model.isDefault === true);
   const mergedModels = nextModels.map((model) => {

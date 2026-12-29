@@ -4023,7 +4023,15 @@ export const layer: Layer.Layer<
             ? {}
             : { senderThreadId: message.senderThreadId }),
         },
-        modelSelection: run.modelSelection,
+        modelSelection:
+          session.driver === "pi" && Option.isSome(providerRegistry)
+            ? ProviderRegistry.resolveTurnSelection(
+                (yield* providerRegistry.value.getProviders).find(
+                  (provider) => provider.instanceId === run.providerInstanceId,
+                ),
+                run.modelSelection,
+              )
+            : run.modelSelection,
         runtimePolicy: resolvedRuntimePolicy,
       });
       return launch.pipe(

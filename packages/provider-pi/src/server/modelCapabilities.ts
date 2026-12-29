@@ -36,9 +36,10 @@ export const PI_STANDARD_SERVICE_TIER = "default";
 export function piModelCapabilities(
   model: unknown,
   defaultThinkingLevel: unknown,
+  ompThinking?: unknown,
 ): ModelCapabilities {
   const optionDescriptors = [
-    thinkingDescriptor(model, defaultThinkingLevel),
+    thinkingDescriptor(model, defaultThinkingLevel, ompThinking),
     serviceTierDescriptor(model),
   ].filter(Predicate.isNotUndefined);
   return optionDescriptors.length === 0
@@ -49,10 +50,23 @@ export function piModelCapabilities(
 function thinkingDescriptor(
   model: unknown,
   defaultThinkingLevel: unknown,
+  ompThinking?: unknown,
 ): ProviderOptionDescriptor | undefined {
-  const levels = supportedPiThinkingLevelsFromModel(model);
+  if (recordField(model, "reasoning") !== true) return undefined;
+  const efforts = recordField(ompThinking, "efforts");
+  const levels = Array.isArray(efforts)
+    ? PI_THINKING_LEVELS.filter((level) =>
+        level === "off"
+          ? recordField(ompThinking, "requiresEffort") !== true
+          : efforts.includes(level),
+      )
+    : supportedPiThinkingLevelsFromModel(model);
   if (levels.length === 0) return undefined;
-  const defaultLevel = clampPiThinkingLevel(defaultThinkingLevel, levels);
+  const defaultLevel = Array.isArray(efforts)
+    ? (levels.find((level) => level === defaultThinkingLevel) ??
+      levels.find((level) => level === recordField(ompThinking, "defaultLevel")) ??
+      (recordField(ompThinking, "requiresEffort") === true ? levels[0] : undefined))
+    : clampPiThinkingLevel(defaultThinkingLevel, levels);
   return {
     id: "thinking",
     label: "Thinking",
@@ -120,7 +134,6 @@ function clampPiThinkingLevel(
 }
 
 function supportedPiThinkingLevelsFromModel(model: unknown): ReadonlyArray<PiThinkingLevel> {
-  if (recordField(model, "reasoning") !== true) return [];
   const thinkingLevelMap = thinkingLevelMapFromModel(model);
   return PI_THINKING_LEVELS.filter((level) => {
     const mapped = thinkingLevelMap?.[level];

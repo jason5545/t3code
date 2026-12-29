@@ -24,6 +24,9 @@ const EXACT: Readonly<Record<string, string>> = {
   "Memory triggers": "記憶觸發",
   "Sends a one-line hint of a saved memory whose triggers match the message or a tool call, and the memory_trigger_test tool that checks triggers against past conversations.":
     "訊息或工具呼叫符合已存記憶的觸發條件時，送出那則記憶的一行提示；另附 memory_trigger_test 工具，用過去的對話檢查觸發條件。",
+  "Thinking levels": "推理強度",
+  "Apply changes to thinking-levels.json immediately. Limit Pi and OMP choices to supported levels and set the default shown in the picker.":
+    "儲存 thinking-levels.json 後立即套用。可從 Pi 和 OMP 支援的推理強度中挑選要顯示的選項，並指定選單的預設值。",
   "Extension manager": "擴充功能管理",
   "This list, and loading the extensions you install.": "這份清單，以及載入你安裝的擴充功能。",
   "The server could not be reached.": "無法連到伺服器。",

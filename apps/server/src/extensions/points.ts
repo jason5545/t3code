@@ -1,3 +1,6 @@
+import type { ServerProvider } from "@t3tools/contracts/server";
+import type * as Scope from "effect/Scope";
+import type * as Stream from "effect/Stream";
 import type { Extension } from "@t3tools/shared/extensions";
 import type * as Effect from "effect/Effect";
 import type * as FileSystem from "effect/FileSystem";
@@ -6,6 +9,7 @@ import type * as Path from "effect/Path";
 
 import type * as ServerConfig from "../config.ts";
 import type * as McpHttpServer from "../mcp/McpHttpServer.ts";
+import type * as ProviderRegistry from "../provider/ProviderRegistry.ts";
 import type * as ProjectionStore from "../orchestration-v2/ProjectionStore.ts";
 
 /**
@@ -27,6 +31,19 @@ export interface BuiltInExtensionCall {
 
 /** Where fork extensions add to the server. Services stay optional layers in `server.ts`. */
 export interface ServerExtensionPoints {
+  /** Project the discovered catalog without changing the driver's cache or running sessions. */
+  readonly providerCatalog: Effect.Effect<
+    {
+      readonly apply: (providers: ReadonlyArray<ServerProvider>) => ReadonlyArray<ServerProvider>;
+      readonly changes: Stream.Stream<unknown>;
+    },
+    never,
+    | FileSystem.FileSystem
+    | Path.Path
+    | ServerConfig.ServerConfig
+    | ProviderRegistry.ProviderRegistry
+    | Scope.Scope
+  >;
   /**
    * MCP toolkits advertised beside the built-in ones. Each takes `toolkitRegistration` as an
    * argument, because `McpHttpServer.ts` is still loading when it reads this point.

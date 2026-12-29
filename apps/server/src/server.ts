@@ -215,6 +215,7 @@ import * as RemoteOpenTargets from "./environment/RemoteOpenTargets.ts";
 import * as AuthHttp from "./auth/http.ts";
 import * as TailscalePairing from "./auth/TailscalePairing.ts";
 import * as ExtensionCalls from "./extensions/ExtensionCalls.ts";
+import * as ProviderCatalogExtensions from "./extensions/providerCatalog.ts";
 import * as ExtensionStore from "./extensions/ExtensionStore.ts";
 import * as ReplayMarkers from "./auth/replayMarkers.ts";
 import * as ServerSecretStore from "./auth/ServerSecretStore.ts";
@@ -934,7 +935,12 @@ const layerRuntimeCoreDependenciesBase = Layer.mergeAll(
   Layer.provideMerge(
     Layer.mergeAll(Keybindings.layer, UsageLimitSources.layer, ProviderUsage.layer),
   ),
-  Layer.provideMerge(ProviderRegistry.layer),
+  Layer.provideMerge(
+    ProviderCatalogExtensions.layer.pipe(
+      Layer.provide(ProviderRegistry.layer),
+      Layer.provide(ExtensionStore.layer),
+    ),
+  ),
   Layer.provideMerge(
     ProviderInstanceRegistryHydration.layer.pipe(
       Layer.provide(SqlitePersistence.layerConfig),
