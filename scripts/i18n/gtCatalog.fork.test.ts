@@ -1,7 +1,7 @@
 // oxlint-disable effecttsgo/node-builtin-import -- Compares the generator's output with the committed files.
 import * as NodeFS from "node:fs";
 
-import { expect, it } from "vite-plus/test";
+import { assert, expect, it } from "vite-plus/test";
 
 import { catalogFile } from "./extract.ts";
 import { buildGtCatalogs, collectStrings, gtPendingFile } from "./gtCatalog.ts";
@@ -32,6 +32,27 @@ it("mobile Settings shows the system language when none is saved", () => {
     "utf8",
   );
   expect(provider).toContain("preferences.value.language ?? SYSTEM_LANGUAGE");
+});
+
+it("the mobile link warning identifies the pairing code and its destination", () => {
+  const directory = new URL("../../apps/mobile/src/i18n/translations/", import.meta.url);
+  const read = (locale: string) =>
+    JSON.parse(NodeFS.readFileSync(new URL(`${locale}.json`, directory), "utf8")) as Record<
+      string,
+      unknown
+    >;
+  const english = JSON.stringify([
+    "The code is sent to ",
+    ["destination"],
+    ". Check that it's your machine.",
+  ]);
+  const warning = Object.entries(read("en")).find(([, entry]) => JSON.stringify(entry) === english);
+  assert.isDefined(warning);
+  const translated = read("zh-TW")[warning[0]];
+  expect(translated).toContainEqual(["destination"]);
+  const text: string[] = [];
+  collectStrings(translated, text);
+  expect(text.join("")).toContain("配對碼");
 });
 
 // Until 2026-11-23 the desktop main process had no zh-TW catalog, so its dialogs and menus

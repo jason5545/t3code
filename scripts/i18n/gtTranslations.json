@@ -39476,8 +39476,8 @@
   "T3 Code ignores these entries in keybindings.json until they are fixed or removed.": "在修正或移除之前，T3 Code 會忽略 keybindings.json 中的這些條目。",
   "Group related threads together in the sidebar.": "在側邊欄中將相關對話分組。",
   "Mask emails, IP addresses, and API keys on screen.": "在螢幕上遮蓋信箱、IP 位址和 API 金鑰。",
-  "Keep T3 Code in the system tray when closed. Quits normally if no tray exists.": "關閉時留在系統托盤；沒有系統托盤時正常結束。",
-  "Keep T3 Code in the system tray when closed so agents stay active.": "關閉時讓 T3 Code 留在系統托盤，以保持代理程式作用中。",
+  "Keep T3 Code in the system tray when closed. Quits normally if no tray exists.": "關閉視窗後，T3 Code 會留在系統匣。若桌面沒有系統匣，T3 Code 會正常結束。",
+  "Keep T3 Code in the system tray when closed so agents stay active.": "關閉視窗後，T3 Code 會留在系統匣，讓代理程式繼續執行。",
   "boring sidebar folder rows multiline branch pull request details": "簡潔側邊欄 資料夾 行 多行 分支 pull request 詳細資料",
   "Run workflows from this server's workflows folder via the command palette.": "透過指令面板執行此伺服器 workflows 資料夾中的工作流程。",
   "Permanently delete outdated tool calls from old threads.": "永久刪除舊對話中過期的工具呼叫。",
@@ -39683,9 +39683,9 @@
     "。請輸入其他位址。"
   ],
   "[\"The code is sent to \",[\"destination\"],\". Check that it's your machine.\"]": [
-    "程式碼將傳送到 ",
+    "配對碼會傳送到 ",
     ["destination"],
-    "。請確認這是你的機器。"
+    "。請確認這是你電腦的位址。"
   ],
   "[\"Agents on \",[\"environment\"],\" can then work with threads there.\"]": [
     "之後 ",

@@ -39,6 +39,7 @@ export const MAINLAND_WORDING: ReadonlyArray<readonly [RegExp, string]> = [
   [/回合併/g, "回合並"],
   [/概覽/g, "總覽"],
   [/滾動/g, "捲動"],
+  [/系統托盤/g, "系統匣"],
   [/對話框/g, "對話方塊"],
   [/點擊/g, "按一下"],
   [/輕點/g, "點一下"],
