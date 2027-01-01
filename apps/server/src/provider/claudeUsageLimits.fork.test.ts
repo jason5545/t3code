@@ -86,7 +86,6 @@ describe("claudeRateLimitEventToUpdate (fork)", () => {
           kind: "session",
           label: "Session",
           usedPercent: 50,
-          windowDurationMins: 300,
         },
       ],
     });
