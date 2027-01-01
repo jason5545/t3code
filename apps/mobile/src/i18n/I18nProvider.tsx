@@ -1,3 +1,4 @@
+import { SYSTEM_LANGUAGE } from "@t3tools/client-runtime/locales";
 import { useAtomValue } from "@effect/atom-react";
 import * as AsyncResult from "effect/reactivity/AsyncResult";
 import { getLocale, GTProvider, setLocale } from "gt-react-native";
@@ -12,8 +13,8 @@ import { savedLanguageLocales } from "./savedLanguage";
 export function useLanguagePreference(): string {
   const preferences = useAtomValue(mobilePreferencesAtom);
   return AsyncResult.isSuccess(preferences)
-    ? (preferences.value.language ?? DEFAULT_LOCALE)
-    : DEFAULT_LOCALE;
+    ? (preferences.value.language ?? SYSTEM_LANGUAGE)
+    : SYSTEM_LANGUAGE;
 }
 
 /** Translates the app into the saved language; "system" follows the device. Mounted once in App. */

@@ -1,13 +1,15 @@
-import { resolveLocaleSelection } from "@t3tools/client-runtime/locales";
+import { resolveLocaleSelection, SYSTEM_LANGUAGE } from "@t3tools/client-runtime/locales";
 import { getNativeLocales } from "gt-react-native";
 
 import { DEFAULT_LOCALE, SUPPORTED_LOCALES } from "./locales";
 
-/** The catalog and number format for the saved `language`; unset means English. */
-export const savedLanguageLocales = (language: string | undefined) =>
+export const savedLanguageLocales = (
+  language: string | undefined,
+  systemLocales: ReadonlyArray<string> = getNativeLocales(),
+) =>
   resolveLocaleSelection(
-    language ?? DEFAULT_LOCALE,
-    getNativeLocales(),
+    language ?? SYSTEM_LANGUAGE,
+    systemLocales,
     SUPPORTED_LOCALES,
     DEFAULT_LOCALE,
   );
