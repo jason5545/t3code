@@ -191,7 +191,7 @@ export function shouldFinalizeBackgroundReply(reply: { readonly text: string }):
   return reply.text.trim().length >= TURN_FOLD_CLASSIFICATION_TEXT_MAX_CHARS;
 }
 
-function isSubstantiveReply(reply: { readonly text: string }): boolean {
+export function isSubstantiveReply(reply: { readonly text: string }): boolean {
   const text = reply.text.trim();
   return text.length >= 120 && !isShortInterimNarration(text);
 }

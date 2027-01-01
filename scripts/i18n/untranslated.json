@@ -781,6 +781,20 @@
     ],
     "apps/mobile/src/features/settings/McpServerSheet.tsx": ["npx", "Authorization", "my-server"],
     "apps/web/src/state/linkedThreadView.ts": ["linked thread open"],
-    "packages/client-runtime/src/threadJumpHints.ts": ["Ctrl+{0}"]
+    "packages/client-runtime/src/threadJumpHints.ts": ["Ctrl+{0}"],
+    "apps/web/src/components/chat/TimelineWorkEntryRow.tsx": [
+      "Space Shift+Space",
+      "font-medium text-warning-foreground",
+      "font-medium text-destructive-foreground"
+    ],
+    "apps/mobile/src/features/settings/SettingsServerControlsRouteScreen.tsx": [
+      "squash",
+      "rebase",
+      "agentFeedback update"
+    ],
+    "packages/client-runtime/src/relay/managedRelayState.ts": [
+      "credentials-loaded",
+      "credentials-changed"
+    ]
   }
 }

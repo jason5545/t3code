@@ -9093,5 +9093,7 @@
   "The standard interface is back.": "已切回標準介面。",
   "Could not confirm fork": "無法確認 fork 是否建立",
   "Reconnect and check the thread list before trying again.": "請重新連線，確認對話清單後再試一次。",
-  "{option.mergedCount} {0} loaded": "已載入 {option.mergedCount} 次合併"
+  "{option.mergedCount} {0} loaded": "已載入 {option.mergedCount} 次合併",
+  "Could not prove the account sign-in.": "無法驗證帳號登入。",
+  "promote queued message": "將佇列訊息提前"
 }

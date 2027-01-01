@@ -39396,5 +39396,427 @@
     "要將 ",
     ["provider"],
     " 切換回 ChatGPT 連線嗎？"
-  ]
+  ],
+  "[\"Compact threads in the background to avoid pauses (\",[\"providers\"],\").\"]": [
+    "在背景壓縮對話以減少停頓（",
+    ["providers"],
+    "）。"
+  ],
+  "REALLY EARLY BE WARNED": "非常早期，請注意",
+  "Save or cancel the current edit to edit another message": "請先儲存或取消目前編輯，再編輯其他訊息",
+  "Not on this device": "不在此裝置上",
+  "File too large. Try a smaller file.": "檔案過大。請嘗試使用較小的檔案。",
+  "Not enough disk space. Free up space on the server and retry.": "磁碟空間不足。請清理伺服器上的磁碟空間後重試。",
+  "Skill cannot be steered without a new turn": "無法在目前輪次中呼叫技能，需開啟新一輪",
+  "This provider doesn't allow sending skills in a steer.": "此供應商不允許在引導訊息中傳送技能。",
+  "Stop turn and send": "停止目前輪次並傳送",
+  "Keep queued": "保留在佇列中",
+  "Draft not saved": "草稿未儲存",
+  "Storage may be full. Copy your text before you reload or close T3 Code.": "儲存空間可能已滿。請先複製你的文字，再重新載入或關閉 T3 Code。",
+  "[[\"term\",\"select\",{\"cr\":\"Change requests in stack\",\"mr\":\"Merge requests in stack\",\"other\":\"Pull requests in stack\"}],\": \",[\"count\"]]": [
+    [
+      "term",
+      "select",
+      {
+        "cr": "堆疊中的變更要求",
+        "mr": "堆疊中的合併請求",
+        "other": "堆疊中的 PR"
+      }
+    ],
+    "：",
+    ["count"]
+  ],
+  "[[\"term\",\"select\",{\"cr\":\"Change requests\",\"mr\":\"Merge requests\",\"other\":\"Pull requests\"}],\": \",[\"count\"]]": [
+    [
+      "term",
+      "select",
+      {
+        "cr": "變更要求",
+        "mr": "合併請求",
+        "other": "PR"
+      }
+    ],
+    "：",
+    ["count"]
+  ],
+  "The file is not a valid JSON list, so the default shortcuts are in use.": "該檔案不是有效的 JSON 清單，因此正在使用預設快速鍵。",
+  "This version of T3 Code has no command with this name.": "此版本的 T3 Code 沒有這個名稱的指令。",
+  "This is not a valid key combination.": "這不是有效的按鍵組合。",
+  "The “when” condition is not valid.": "「when」條件無效。",
+  "This entry is not a valid keybinding.": "此條目不是有效的快速鍵。",
+  "A keybinding needs both a key and a command.": "快速鍵需要同時包含按鍵和指令。",
+  "[\"Entry \",[\"position\"]]": ["條目 ", ["position"]],
+  "[[\"count\"],\" more\"]": ["還有 ", ["count"], " 個"],
+  "Show in Settings": "在設定中顯示",
+  "Couldn’t read your keybindings": "無法讀取你的快速鍵",
+  "Some keybindings were ignored": "部分快速鍵已被忽略",
+  "Reconnect it, or choose another place to transcribe in Voice settings.": "請重新連線，或在語音設定中選擇其他轉錄位置。",
+  "Connected on this device": "已在此裝置上連線",
+  "[\"Connected through \",[\"route\"]]": ["已透過 ", ["route"], " 連線"],
+  "[\"Can't connect · trying again in \",[\"seconds\"],\" s\"]": [
+    "無法連線 · ",
+    ["seconds"],
+    " 秒後重試"
+  ],
+  "[\"Managed by \",[\"organization\"]]": ["由 ", ["organization"], " 管理"],
+  "Can't be updated from here": "無法從此處更新",
+  "Copy video frame": "複製影片影格",
+  "Could not copy video frame": "無法複製影片影格",
+  "[\"Organize threads into project folders, similar to \",[\"claudeCode\"],\" and \",[\"codex\"],\".\"]": [
+    "將對話整理到專案資料夾中，類似 ",
+    ["claudeCode"],
+    " 和 ",
+    ["codex"],
+    "。"
+  ],
+  "Show folder threads on two lines: title on top, Appearance details below.": "用兩行顯示資料夾中的對話：上方為標題，下方為外觀詳細資料。",
+  "The last try failed": "上次嘗試失敗",
+  "Restarts T3 Code. Running threads may be interrupted.": "將重新啟動 T3 Code，執行中的對話可能會中斷。",
+  "No answer": "無回應",
+  "T3 Code ignores these entries in keybindings.json until they are fixed or removed.": "在修正或移除之前，T3 Code 會忽略 keybindings.json 中的這些條目。",
+  "Group related threads together in the sidebar.": "在側邊欄中將相關對話分組。",
+  "Mask emails, IP addresses, and API keys on screen.": "在螢幕上遮蓋信箱、IP 位址和 API 金鑰。",
+  "Keep T3 Code in the system tray when closed. Quits normally if no tray exists.": "關閉時留在系統托盤；沒有系統托盤時正常結束。",
+  "Keep T3 Code in the system tray when closed so agents stay active.": "關閉時讓 T3 Code 留在系統托盤，以保持代理程式作用中。",
+  "boring sidebar folder rows multiline branch pull request details": "簡潔側邊欄 資料夾 行 多行 分支 pull request 詳細資料",
+  "Run workflows from this server's workflows folder via the command palette.": "透過指令面板執行此伺服器 workflows 資料夾中的工作流程。",
+  "Permanently delete outdated tool calls from old threads.": "永久刪除舊對話中過期的工具呼叫。",
+  "Hide again": "重新隱藏",
+  "[{\"i\":1,\"v\":\"v\"},\" \",{\"t\":\"Plural\",\"i\":2,\"d\":{\"b\":{\"one\":\"more\",\"other\":\"more\"},\"t\":\"p\"}},\". Keep typing to narrow the list.\"]": [
+    "還有 ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 個。繼續輸入以縮小清單範圍。"
+  ],
+  "Managed": "受管理",
+  "Fold working and monitoring threads into a Working section. They return to the top of the inbox when they need you. The boring sidebar has no Working section.": "將進行中和監看中的對話收進「進行中」區塊。需要你處理時，它們會回到收件匣頂端。簡潔側邊欄沒有「進行中」區塊。",
+  "Use 48 characters or fewer.": "請使用不超過 48 個字元。",
+  "Another theme has this name.": "已有其他主題使用此名稱。",
+  "[\"Enter a color such as \",[\"example\"],\".\"]": ["請輸入顏色，例如 ", ["example"], "。"],
+  "This file is too large to be a theme.": "此檔案太大，無法當作主題。",
+  "Speed up new worktrees by caching on macOS or preparing them while you type.": "透過 macOS 快取或在輸入時預先準備來加快新增 worktree。",
+  "folders project tree classic sidebar": "資料夾 專案 樹狀 經典側邊欄",
+  "fast worktree checkout clone apfs copy-on-write cache macos speed": "快速 worktree checkout 複製 apfs 寫入時複製 快取 macos 速度",
+  "This app needs a newer T3 Code there.": "此 App 需要那邊有更新的 T3 Code。",
+  "A newer build of this version": "此版本的較新組建",
+  "[\"Now on \",[\"version\"]]": ["目前為 ", ["version"]],
+  "[\"Version \",[\"version\"],\" is available\"]": ["版本 ", ["version"], " 可用"],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" machine can update\"],\"other\":[[\"count\"],\" machines can update\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 台機器可以更新"]
+      }
+    ]
+  ],
+  "[\"To \",[\"version\"]]": ["更新到 ", ["version"]],
+  "Collapse short subagent and PR updates once a newer reply arrives.": "有新回覆到達後自動摺疊簡短的子代理程式和 PR 更新。",
+  "This thread is waiting on an approval or question. Answer it before settling.": "此對話正在等待核准或回答問題。請先處理後再將其結案。",
+  "This thread is still running. Stop it before settling.": "此對話仍在執行。請先停止後再將其結案。",
+  "This thread has a queued message. Send it or remove it from the queue before settling.": "此對話有佇列中的訊息。請先傳送或將其移出佇列，再將對話結案。",
+  "This thread is still running background agents or commands, and settling would end them. Wait for them to finish, open the thread to stop them, or snooze it instead.": "此對話仍在執行背景代理程式或指令，結案會終止它們。請等待其完成、開啟對話將其停止，或改為延後。",
+  "[[\"count\",\"plural\",{\"one\":[\"Updated \",[\"count\"],\" server.\"],\"other\":[\"Updated \",[\"count\"],\" servers.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["已更新 ", ["count"], " 台伺服器。"]
+      }
+    ]
+  ],
+  "Connected servers are up to date.": "已連線的伺服器均為最新版本。",
+  "[[\"environment\"],\" was not updated\"]": [["environment"], " 未更新"],
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" server was not updated\"],\"other\":[[\"count\"],\" servers were not updated\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 台伺服器未更新"]
+      }
+    ]
+  ],
+  "Can't connect · trying again": "無法連線 · 正在重試",
+  "Linked environments are not available on this environment.": "此環境不支援關聯環境。",
+  "[[\"count\"],\" on\"]": [["count"], " 個已開啟"],
+  "Open any thread in its own window from the header or right-click menu.": "從標題欄或右鍵選單在獨立視窗中開啟任意對話。",
+  "Let guests watch and suggest messages. Sign in to T3 Connect to enable.": "允許訪客即時觀看並提交訊息建議。登入 T3 Connect 即可啟用。",
+  "Let guests watch and suggest messages.": "允許訪客即時觀看並提交訊息建議。",
+  "Base folder": "基礎資料夾",
+  "[\"Add project starts in this folder. Leave empty to use \",[\"path\"],\".\"]": [
+    "「新增專案」從此資料夾開始。留空則使用 ",
+    ["path"],
+    "。"
+  ],
+  "Title instructions": "標題說明",
+  "Right away": "立即",
+  "[[\"count\",\"plural\",{\"one\":[\"After \",[\"count\"],\" day\"],\"other\":[\"After \",[\"count\"],\" days\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 天後"]
+      }
+    ]
+  ],
+  "Select All projects to change": "選擇「所有專案」即可更改",
+  "[\"Model unavailable on \",[\"environments\"],\".\"]": [
+    "模型在 ",
+    ["environments"],
+    " 上無法使用。"
+  ],
+  "[[\"variable\"],\" is set on the server and overrides this choice.\"]": [
+    ["variable"],
+    " 已在伺服器上設定，會覆寫此選擇。"
+  ],
+  "[\"The chosen login is signed out, so the active \",[\"cli\"],\" login is used.\"]": [
+    "已登出所選帳號，因此改用 ",
+    ["cli"],
+    " 目前的登入。"
+  ],
+  "Coming soon": "即將推出",
+  "[\"Connected as \",[\"account\"]]": ["已連線為 ", ["account"]],
+  "[\"Mixed · connected on \",[\"environment\"]]": ["混合 · ", ["environment"], " 已連線"],
+  "[\"Mixed · not connected on \",[\"environment\"]]": ["混合 · ", ["environment"], " 未連線"],
+  "[\"Mixed · credential rejected on \",[\"environment\"]]": [
+    "混合 · ",
+    ["environment"],
+    " 憑證被拒絕"
+  ],
+  "Couldn't verify": "無法驗證",
+  "[\"Signed in as \",[\"account\"]]": ["已登入為 ", ["account"]],
+  "[\"Mixed · signed in on \",[\"environment\"]]": ["混合 · ", ["environment"], " 已登入"],
+  "[\"Mixed · not signed in on \",[\"environment\"]]": ["混合 · ", ["environment"], " 未登入"],
+  "[\"Mixed · turned off on \",[\"environment\"]]": ["混合 · ", ["environment"], " 已關閉"],
+  "[\"Mixed · couldn't verify \",[\"environment\"]]": ["混合 · ", ["environment"], " 無法驗證"],
+  "[\"Mixed · not available on \",[\"environment\"]]": ["混合 · ", ["environment"], " 無法使用"],
+  "[\"Checking \",[\"environment\"],\"…\"]": ["正在檢查 ", ["environment"], "…"],
+  "[\"Mixed · couldn't check \",[\"environment\"]]": ["混合 · ", ["environment"], " 無法檢查"],
+  "[\"Mixed · connected on \",[\"count\"],\" of \",[\"total\"]]": [
+    "混合 · ",
+    ["total"],
+    " 個中 ",
+    ["count"],
+    " 個已連線"
+  ],
+  "[\"Mixed · signed in on \",[\"count\"],\" of \",[\"total\"]]": [
+    "混合 · ",
+    ["total"],
+    " 個中 ",
+    ["count"],
+    " 個已登入"
+  ],
+  "No permission to change it": "無權更改",
+  "Storage may be full. Copy your text before you close T3 Code.": "儲存空間可能已滿。請先複製你的文字，再關閉 T3 Code。",
+  "The task had already been sent.": "此工作已送出。",
+  "Try now": "立即重試",
+  "Change icon": "更改圖示",
+  "[\"Rename \",[\"environment\"]]": ["重新命名 ", ["environment"]],
+  "Tried from top to bottom. Hold and drag to reorder.": "從上到下依序嘗試。按住並拖曳可重新排序。",
+  "Environment actions": "環境操作",
+  "[\"On your \",[\"product\"],\" account\"]": ["你的 ", ["product"], " 帳號中"],
+  "Looking for machines…": "正在查詢機器…",
+  "Could not load this list": "無法載入此清單",
+  "Couldn't load shared threads": "無法載入已分享的對話",
+  "Its threads are hidden on this device. Nothing changes on the machine.": "其對話在此裝置上隱藏。機器上沒有任何變化。",
+  "Use on this device": "在此裝置上使用",
+  "Pin to top": "釘選",
+  "Could not add template": "無法新增範本",
+  "This template would make the message too long to send. Shorten the draft.": "新增此範本會使訊息過長，無法傳送。請縮短草稿。",
+  "No machines yet": "還沒有機器",
+  "Add the computer where your agents run.": "新增執行代理程式的電腦。",
+  "Could not remove the route": "無法移除線路",
+  "Route order": "路由順序",
+  "This route is no longer saved on this device.": "此路由已不再儲存在此裝置上。",
+  "Nothing is wrong with this connection now.": "此連線現在沒有問題。",
+  "Address not saved": "位址未儲存",
+  "Group related threads together by long-pressing any thread.": "長按任意對話即可將相關對話分組。",
+  "By pairing": "透過配對",
+  "Pair directly to keep working on this route when T3 Connect is down.": "直接配對後，T3 Connect 無法使用時仍可使用此路由。",
+  "[\"By \",[\"product\"]]": ["透過 ", ["product"]],
+  "Automatically": "自動",
+  "[\"Could not rename \",[\"environment\"]]": ["無法重新命名 ", ["environment"]],
+  "Could not change the icon": "無法更改圖示",
+  "Not updated": "未更新",
+  "What went wrong": "出了什麼問題",
+  "The update was interrupted.": "更新已中斷。",
+  "Updating servers…": "正在更新伺服器…",
+  "[[\"count\",\"plural\",{\"one\":[\"Update \",[\"count\"],\" server?\"],\"other\":[\"Update \",[\"count\"],\" servers?\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["更新 ", ["count"], " 台伺服器？"]
+      }
+    ]
+  ],
+  "[\"This restarts \",[\"product\"],\" on \",[\"names\"],\". Running threads may be interrupted.\"]": [
+    "這會在 ",
+    ["names"],
+    " 上重新啟動 ",
+    ["product"],
+    "。正在執行的對話可能會被中斷。"
+  ],
+  "Enter an address and a pairing code.": "請輸入位址和配對碼。",
+  "[\"Forget \",[\"label\"],\"?\"]": ["移除 ", ["label"], "？"],
+  "[\"Agents on \",[\"environment\"],\" stop working there.\"]": [
+    ["environment"],
+    " 上的代理程式將無法再在那裡工作。"
+  ],
+  "Link again": "重新關聯",
+  "Only turn on environments you trust: they share PRs and source control access.": "只開啟你信任的環境：它們會共用 PR 和原始碼管理權限。",
+  "Create a pairing link there: Settings → Sharing & access.": "在那裡建立配對連結：設定 → 共用與存取。",
+  "[\"Create a pairing link on \",[\"label\"],\": Settings → Sharing & access.\"]": [
+    "在 ",
+    ["label"],
+    " 上建立配對連結：設定 → 共用與存取。"
+  ],
+  "[\"Agents on \",[\"environment\"],\" can work with threads there.\"]": [
+    ["environment"],
+    " 上的代理程式可以操作那裡的對話。"
+  ],
+  "[\"Other machines can't reach \",[\"label\"],\" at its saved address. Enter another.\"]": [
+    "其他機器無法透過已儲存的位址存取 ",
+    ["label"],
+    "。請輸入其他位址。"
+  ],
+  "[\"The code is sent to \",[\"destination\"],\". Check that it's your machine.\"]": [
+    "程式碼將傳送到 ",
+    ["destination"],
+    "。請確認這是你的機器。"
+  ],
+  "[\"Agents on \",[\"environment\"],\" can then work with threads there.\"]": [
+    "之後 ",
+    ["environment"],
+    " 上的代理程式可以操作那裡的對話。"
+  ],
+  "Your messages": "你的訊息",
+  "guest link": "訪客連結",
+  "stop sharing": "停止分享",
+  "[\"Add \",[\"environment\"]]": ["新增 ", ["environment"]],
+  "The fallback is used when the model's provider is out of usage.": "模型的供應商額度耗盡時，將使用備用模型。",
+  "Each suggested prompt costs an extra request on your plan.": "每條建議的提示詞都會額外消耗你方案中的一次請求。",
+  "After each turn": "每輪結束後",
+  "Let agents use the browser": "允許代理程式使用瀏覽器",
+  "Snoozed threads continue only if resuming is on. You can cancel a resume in its thread.": "已延後的對話只有在開啟恢復時才會繼續。你可以在該對話中取消恢復。",
+  "Resume threads": "恢復對話",
+  "When their limits reset": "當其限額重設時",
+  "Snooze threads": "延後對話",
+  "Until their limits reset": "直到其限額重設",
+  "Merged threads": "已合併的對話",
+  "When the pull request merges": "pull request 合併後",
+  "Inactive threads": "閒置的對話",
+  "After days without activity": "數天無活動後",
+  "Until it merges or closes": "直到合併或關閉",
+  "thread titles": "對話標題",
+  "new projects": "新專案",
+  "This connection can no longer change settings.": "此連線已無法更改設定。",
+  "Branch names": "分支名稱",
+  "Uses your local branch if the remote one is missing.": "如果遠端分支不存在，則使用本機分支。",
+  "Use the latest remote commit": "使用最新的遠端提交",
+  "A new location does not move existing worktrees.": "更改位置不會移動現有 worktree。",
+  "Naming": "命名方式",
+  "worktree cleanup": "worktree 清理",
+  "delete worktrees": "刪除 worktree",
+  "Delete worktrees": "刪除 worktree",
+  "Cleanup rules": "清理規則",
+  "Needs an update": "需要更新",
+  "Days before deleting": "刪除前的天數",
+  "Enter a number of days": "請輸入天數",
+  "Other…": "其他…",
+  "Branches and thread history are kept.": "分支和對話歷史會保留。",
+  "With deleted threads": "隨對話一起刪除",
+  "After merging": "合併後",
+  "Without changes": "無變更",
+  "Thread inactive": "對話閒置",
+  "Thread settled": "對話已結案",
+  "Keep if it has": "保留條件",
+  "Enter a host.": "請輸入主機。",
+  "[\"Remove \",[\"credential\"],\" from \",[\"environment\"],\"?\"]": [
+    "從 ",
+    ["environment"],
+    " 移除 ",
+    ["credential"],
+    "？"
+  ],
+  "To use it again, you have to enter it again.": "若要再次使用，需要重新輸入。",
+  "[\"Give it \",[\"access\"],\".\"]": ["授予 ", ["access"], " 權限。"],
+  "Only without local changes": "僅在沒有本機更改時",
+  "[\"Like \",[\"path\"]]": ["例如 ", ["path"]],
+  "Merging": "合併",
+  "Human co-authors stay. Merge queues and stack merges keep the credits.": "人類共同作者會保留。合併佇列和堆疊合併會保留署名。",
+  "Method": "方式",
+  "Remove agent credits": "移除代理署名",
+  "When merging pull requests": "合併 pull request 時",
+  "PR templates": "PR 範本",
+  "Writing model": "撰寫模型",
+  "merge method": "合併方式",
+  "Style": "風格",
+  "An agent explains each pull request and points out what needs review.": "代理程式會說明每個 pull request，並指出需要審查的內容。",
+  "Guide tab": "指南分頁",
+  "Choose a model…": "選擇模型…",
+  "Guide instructions": "指南說明",
+  "Writing instructions": "撰寫說明",
+  "Accounts": "帳號",
+  "[\"Sign in with \",[\"command\"],\" on the server host, then scan again.\"]": [
+    "在伺服器主機上使用 ",
+    ["command"],
+    " 登入，然後重新掃描。"
+  ],
+  "[\"Active \",[\"cli\"],\" login (\",[\"account\"],\")\"]": [
+    "目前 ",
+    ["cli"],
+    " 登入 (",
+    ["account"],
+    ")"
+  ],
+  "[\"Active \",[\"cli\"],\" login\"]": ["目前 ", ["cli"], " 登入"],
+  "Use this host": "使用此主機",
+  "Can't be used": "無法使用",
+  "[[\"cli\"],\" reports this login as invalid.\"]": [["cli"], " 報告此登入無效。"],
+  "[\"Overrides · \",[\"host\"]]": ["覆寫 · ", ["host"]],
+  "Use another login for one owner or repository.": "為特定擁有者或存放庫使用其他登入。",
+  "Signed out. Uses the default.": "已登出，使用預設帳號。",
+  "Remove override": "移除覆寫",
+  "[\"Pull requests in \",[\"repository\"],\" use this login.\"]": [
+    ["repository"],
+    " 中的 pull request 使用此登入。"
+  ],
+  "[\"Default (\",[\"account\"],\")\"]": ["預設 (", ["account"], ")"],
+  "[\"Used before \",[\"envVar\"],\" and the \",[\"cliName\"],\" login.\"]": [
+    "優先於 ",
+    ["envVar"],
+    " 和 ",
+    ["cliName"],
+    " 登入使用。"
+  ],
+  "Add token": "新增 token",
+  "Version control": "版本控制",
+  "Scan again after you install a tool or sign in on the server.": "在伺服器上安裝工具或登入後重新掃描。",
+  "Offer for projects": "在專案中提供",
+  "When you add or publish one": "新增或發布專案時",
+  "[\"Disconnect \",[\"tracker\"],\"?\"]": ["斷開 ", ["tracker"], " 的連線？"],
+  "[\"This removes the credential and its project links from \",[\"environment\"],\".\"]": [
+    "這會從 ",
+    ["environment"],
+    " 中移除該憑證及其專案關聯。"
+  ],
+  "[\"Connects it on \",[\"environments\"]]": ["將連線到：", ["environments"]],
+  "Other accounts": "其他帳號",
+  "Ignore whitespace": "忽略空白字元",
+  "Collapse files": "摺疊檔案",
+  "whitespace": "空白字元",
+  "collapse files": "摺疊檔案",
+  "colorblind": "色盲",
+  "review": "審查",
+  "Its colors are deleted from this device.": "其顏色會從此裝置中刪除。",
+  "[\"Options for \",[\"label\"]]": [["label"], " 的選項"],
+  "[\"“\",[\"label\"],\"” is already installed\"]": ["「", ["label"], "」已安裝"],
+  "Nothing to paste": "沒有可貼上的內容",
+  "Copy a theme’s JSON first.": "請先複製主題的 JSON。",
+  "Couldn’t add this theme": "無法新增此主題",
+  "Edit every color": "編輯每種顏色",
+  "Paste JSON": "貼上 JSON"
 }

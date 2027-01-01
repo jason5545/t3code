@@ -175,7 +175,8 @@ describe("a saved bearer environment whose credential is rejected", () => {
         ),
       );
       const prepared = yield* broker.prepare(catalogEntry(target, Option.some(profile)));
-      expect(prepared.httpAuthorization).toEqual({ _tag: "Bearer", token: "tailscale-bearer" });
+      const socket = yield* ConnectionResolver.withTicket(prepared);
+      expect(socket.httpAuthorization).toEqual({ _tag: "Bearer", token: "tailscale-bearer" });
       expect(credentialMap.get("saved-1")).toEqual(
         new BearerConnectionCredential({ token: "tailscale-bearer" }),
       );
