@@ -1,4 +1,4 @@
-const { execFile } = require("node:child_process");
+const { execFile, execFileSync } = require("node:child_process");
 const fs = require("node:fs");
 const path = require("node:path");
 const { pathToFileURL } = require("node:url");
@@ -6,6 +6,30 @@ const { promisify } = require("node:util");
 const config = require("./metro.base.js");
 
 const workspaceRoot = path.resolve(__dirname, "../..");
+
+// Fork patch 2. A complete catalog can still ship in English if a merge resets the default.
+if (
+  process.env.APP_VARIANT === "preview" &&
+  !process.env.EAS_BUILD &&
+  process.argv.includes("export:embed") &&
+  process.argv.includes("android")
+) {
+  execFileSync(
+    path.join(workspaceRoot, "node_modules/.bin/vp"),
+    [
+      "test",
+      "run",
+      "apps/mobile/src/i18n/savedLanguage.fork.test.ts",
+      "scripts/i18n/gtCatalog.fork.test.ts",
+    ],
+    {
+      cwd: workspaceRoot,
+      env: { ...process.env, NODE_ENV: "test", T3_MOBILE_TEST_PLATFORM: "android" },
+      stdio: "inherit",
+    },
+  );
+}
+
 const generatedLicenseModuleRoot =
   config.resolver.extraNodeModules["@t3tools/mobile-third-party-licenses"];
 const licenseGeneratorSource = path.join(
