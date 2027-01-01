@@ -40,7 +40,7 @@ import * as ServerSettings from "../serverSettings.ts";
 import * as ManagedLimits from "../policy/managedLimits.ts";
 import * as ManagedPolicy from "../policy/ManagedPolicy.ts";
 import * as McpHttpServer from "../mcp/McpHttpServer.ts";
-import type * as McpInvocationContext from "../mcp/McpInvocationContext.ts";
+import * as McpInvocationContext from "../mcp/McpInvocationContext.ts";
 import * as PayloadSigner from "./PayloadSigner.ts";
 import * as EnvironmentAuth from "./EnvironmentAuth.ts";
 import type { McpClientSessionOptions } from "./mcpClientSubject.ts";
@@ -734,7 +734,9 @@ export const layerMcpClientAuthenticator = Layer.effect(
     return McpHttpServer.McpClientAuthenticator.of({
       authenticate: Effect.fn("McpHttpServer.McpClientAuthenticator.authenticate")(
         function (request) {
-          return environmentAuth.authenticateMcpClient(request).pipe(
+          const keepLinkExpiry =
+            request.headers[McpInvocationContext.KEEP_LINK_EXPIRY_HEADER] !== undefined;
+          return environmentAuth.authenticateMcpClient(request, { keepLinkExpiry }).pipe(
             Effect.catchTags({
               ServerAuthMissingCredentialError: (missing) => ownerMachineClient(request, missing),
             }),

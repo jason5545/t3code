@@ -1,5 +1,5 @@
-import { enabledEnvironmentIds } from "@t3tools/client-runtime/state/connections";
 import {
+  createEnvironmentCachesReadAtom,
   createEnvironmentShellAtoms,
   createLocalizedEnvironmentSnapshotAtom,
   createShellEnvironmentAtoms,
@@ -14,9 +14,13 @@ import * as Atom from "effect/reactivity/Atom";
 import { environmentCatalog } from "../connection/catalog";
 import { connectionAtomRuntime } from "../connection/runtime";
 import { __t3_t } from "../locale/autoTranslateRuntime";
+import { startupShellsAtom } from "./startup-shells";
 
 export const shellEnvironment = createShellEnvironmentAtoms(connectionAtomRuntime);
-export const environmentShell = createEnvironmentShellAtoms(connectionAtomRuntime);
+export const environmentShell = createEnvironmentShellAtoms(connectionAtomRuntime, {
+  placeholders: startupShellsAtom,
+  hostAnsweredAtom: environmentCatalog.hostAnsweredAtom,
+});
 /** Shown for untitled threads; the English title stays in stored and sent data. */
 export const newThreadDisplayTitle = __t3_t("New thread", "新對話");
 // The server stores the Scratch project's and untitled threads' titles in English.
@@ -45,16 +49,10 @@ const shellCacheReadAtom = Atom.family((environmentId: EnvironmentId) =>
  * True once every enabled environment has read its cached shell. A list that paints before
  * then gets the cached rows of one environment at a time.
  */
-export const shellCachesReadAtom = Atom.make((get) => {
-  const catalog = get(environmentCatalog.catalogValueAtom);
-  if (!catalog.isReady) return false;
-  // Reads every environment, so each one loads its cache now and not after the one before it.
-  let allRead = true;
-  for (const environmentId of enabledEnvironmentIds(catalog)) {
-    if (!get(shellCacheReadAtom(environmentId))) allRead = false;
-  }
-  return allRead;
-}).pipe(Atom.withLabel("mobile-shell-caches-read"));
+export const shellCachesReadAtom = createEnvironmentCachesReadAtom({
+  catalogValueAtom: environmentCatalog.catalogValueAtom,
+  readAtom: shellCacheReadAtom,
+});
 
 /** Whether the shell applied this thread's removal (archived or deleted) in this session. */
 export function useShellRemovedThread(

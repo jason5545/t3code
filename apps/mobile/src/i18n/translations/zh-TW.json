@@ -1432,6 +1432,7 @@
   "8ccd49089de176a5": "無法載入此清單",
   "2dfb700529bc5ad4": "新增",
   "df0efc81cb7bcfa1": ["版本 ", ["version"]],
+  "08ee131f304c3cfa": "提交",
   "004b2b37fbbf025e": ["由 ", ["organization"], " 管理。"],
   "8970e5abf453eb43": "這台電腦上的桌面 App 會關閉並重新啟動以完成更新。",
   "8333c0f3842c63a9": "將重新啟動 T3 Code，執行中的對話可能會中斷。",
@@ -3100,6 +3101,8 @@
   "6b5c7ae770d1cd1c": ["無法新增 ", ["provider"]],
   "d9fa5c9ce5143da4": ["T3 Code 已用 ", ["name"], " 代表供應商本身。請為這個帳號另取名稱。"],
   "964bf1f1730cb384": ["未安裝 ", ["provider"]],
+  "3ec291a05872d6fc": "使用電腦時暫停手機提醒",
+  "cfeaffbcbdad649a": "已完成的回合最多延後兩分鐘，先讀過就不會再提醒。核准、提問和失敗會立即提醒。",
   "a4656c0da1840e7b": ["使用 ", ["names"], " 需要 ", ["providerName"], " ", ["version"], " 或更高版本，但 Homebrew 的 claude-code cask 只有 ", ["latestVersion"], "。請切換到 claude-code@latest cask：", ["command"]],
   "20538d70a2b66a9f": [
     [
@@ -7004,7 +7007,6 @@
   "984d1a8ef47aef2a": "沒有符合的模型。",
   "0bbd6d5274c50a2d": ["顯示全部 ", ["count"], " 個模型"],
   "344b046f45cf423f": "收合背景更新",
-  "4bbbaafe1ee73673": "重新隱藏",
   "602dbc9e83d974ac": "自訂模型",
   "7949e3e9b0d3ddc1": "文字生成器",
   "b7ed9428405781b8": "用量來源",

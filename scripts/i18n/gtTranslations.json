@@ -39818,5 +39818,9 @@
   "Copy a theme’s JSON first.": "請先複製主題的 JSON。",
   "Couldn’t add this theme": "無法新增此主題",
   "Edit every color": "編輯每種顏色",
-  "Paste JSON": "貼上 JSON"
+  "Paste JSON": "貼上 JSON",
+  "Hold phone alerts while you're at your computer": "使用電腦時暫停手機提醒",
+  "A finished turn waits up to two minutes, and reading it first skips the alert. Approvals, questions and failures alert right away.": "已完成的回合最多延後兩分鐘，先讀過就不會再提醒。核准、提問和失敗會立即提醒。",
+  "Must be a coding agent: it reads the pull request over many steps. Off uses the writer model, or Codex, Claude or Grok Build if that model is a text generator.": "必須是程式代理程式：它要分好幾步讀 pull request。關閉時使用撰寫模型；如果那個模型是文字產生器，則改用 Codex、Claude 或 Grok Build。",
+  "mobile push notification delay quiet mute read active desk away": "行動 推播通知 延遲 安靜 靜音 已讀 作用中 桌前 離開"
 }
