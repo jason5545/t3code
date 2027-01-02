@@ -258,6 +258,7 @@ export function useStartOptions(
   const envMode = project.isScratch
     ? "local"
     : resolveNewThreadEnvMode({
+        projectId: project.id,
         projectSettings: target.projectSettings,
         workspaceRoot: project.workspaceRoot,
         newProjectsRoot: target.newProjectsRoot,
