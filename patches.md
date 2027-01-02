@@ -1,7 +1,7 @@
 # Fork patches
 
 Repository: https://github.com/jason5545/t3code
-Upstream baseline: `113670341c5` (merged 2027-01-01).
+Upstream baseline: `8088d543c05` (merged 2027-01-02).
 
 ## 1. OMP provider
 
@@ -260,10 +260,11 @@ The filter narrows choices and sets the default for new turns. A supported expli
 
 The `providerCatalog` point projects the same view for WebSocket subscriptions, immediate refresh replies and MCP. Keep the raw inventory in the registry so removing a rule can restore choices without restarting a driver or persisting the filter. Directory events cover atomic saves, with a 30-second fallback. Adapter code, new extension points, and changes to the wire format still require a build and deployment.
 
-## 41. Carried upstream fixes for open regressions (2027-01-01 sync)
+## 41. Carried upstream fixes for open regressions (2027-01-01 sync; dropped 2027-01-02)
 
-- #70472 (most-commented open issue since the baseline): a plain `t3 thread send` failed during Claude background shell work with `ClaudeBackgroundWorkBlocksQueryReplacementError` when a command MCP server or skill changed. Carried the source of open PR #64463 in `ClaudeAdapter.ts`: the background-work policy key keeps only T3's own MCP entry, allowed tools and the environment key, and a lost stdio route outranks background work only when no background work holds the process. The PR's two new cases in `ClaudeAdapter.test.ts` failed before (3 failures together with #70464's case) and passed after; upstream's test files are untouched. Drop the carried source when #64463 merges.
-- #70461: removing a waiting message after a failed worktree setup and one failed database read started the next run in the project checkout instead of waiting for **Retry**. Carried the source of open PR #70464 in `Orchestrator.ts`: `worktreeMissing` uses `worktreeSetupBlocksQueue(projection)` rather than only checking whether the just-ended run was the failed setup run. The PR's new case in `runtimeLayer.test.ts` failed before and passed after. Drop when #70464 merges.
+- #70472 (most-commented open issue since the baseline): a plain `t3 thread send` failed during Claude background shell work with `ClaudeBackgroundWorkBlocksQueryReplacementError` when a command MCP server or skill changed. Carried the source of open PR #64463 in `ClaudeAdapter.ts`: the background-work policy key keeps only T3's own MCP entry, allowed tools and the environment key, and a lost stdio route outranks background work only when no background work holds the process. The PR's two new cases in `ClaudeAdapter.test.ts` failed before (3 failures together with #70464's case) and passed after; upstream's test files are untouched.
+- #70461: removing a waiting message after a failed worktree setup and one failed database read started the next run in the project checkout instead of waiting for **Retry**. Carried the source of open PR #70464 in `Orchestrator.ts`: `worktreeMissing` uses `worktreeSetupBlocksQueue(projection)` rather than only checking whether the just-ended run was the failed setup run. The PR's new case in `runtimeLayer.test.ts` failed before and passed after.
+- Both PRs merged upstream (#64463 at 2027-01-02 00:54 UTC, #70464 at 2027-01-01 12:21 UTC) and the 2027-01-02 sync's merge brought the original commits in, so the carried source came out with the merge. Upstream's later cron/schedule work extended the same `holdsBackgroundWork` region (`defersToolsForSchedule`), which the fork now rides.
 - #70471 (missing running time for a subagent's background command and in Details) has no open fix PR yet and spans the adapter, pending-task contract and web presentation, so it was left for the owner before merging. #70472's separate diagnostic patch for the misleading error text was not carried, only #64463's delivery fix.
 
 ## Extension system

@@ -39822,5 +39822,232 @@
   "Hold phone alerts while you're at your computer": "使用電腦時暫停手機提醒",
   "A finished turn waits up to two minutes, and reading it first skips the alert. Approvals, questions and failures alert right away.": "已完成的回合最多延後兩分鐘，先讀過就不會再提醒。核准、提問和失敗會立即提醒。",
   "Must be a coding agent: it reads the pull request over many steps. Off uses the writer model, or Codex, Claude or Grok Build if that model is a text generator.": "必須是程式代理程式：它要分好幾步讀 pull request。關閉時使用撰寫模型；如果那個模型是文字產生器，則改用 Codex、Claude 或 Grok Build。",
-  "mobile push notification delay quiet mute read active desk away": "行動 推播通知 延遲 安靜 靜音 已讀 作用中 桌前 離開"
+  "mobile push notification delay quiet mute read active desk away": "行動 推播通知 延遲 安靜 靜音 已讀 作用中 桌前 離開",
+  "Connection lost. Your recording is saved; retry once reconnected.": "連線已斷開。錄音已儲存，請在重新連線後重試。",
+  "Move the rest of the group too?": "也移交分組中的其餘對話？",
+  "[[\"count\",\"plural\",{\"one\":[\"This thread becomes a captain. The other thread in \\\"\",[\"group\"],\"\\\" can move to it.\"],\"other\":[\"This thread becomes a captain. The other \",[\"count\"],\" threads in \\\"\",[\"group\"],\"\\\" can move to it.\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          "此對話將成為隊長。「",
+          ["group"],
+          "」中的其餘 ",
+          ["count"],
+          " 個對話可以移交給它。"
+        ]
+      }
+    ]
+  ],
+  "Move threads": "移交對話",
+  "Only this thread": "僅此對話",
+  "[[\"provider\"],\" is available once the thread's worktree is set up.\"]": [
+    "對話的 worktree 設定完成後即可使用 ",
+    ["provider"],
+    "。"
+  ],
+  "Not in this font": "此字型中沒有",
+  "Sample text": "示例文字",
+  "Type your own text": "輸入你自己的文字",
+  "Variable font": "可變字型",
+  "[\"Paused. Turns back on when Tailscale is on \",[\"tailnet\"],\".\"]": [
+    "已暫停。Tailscale 切換回 ",
+    ["tailnet"],
+    " 後會重新開啟。"
+  ],
+  "Let one thread run your other threads for you.": "讓一個對話替你管理其他對話。",
+  "[\"Inspired by\",\" \",{\"t\":\"a\",\"i\":1,\"c\":\"Captains in Capy\"},\".\"]": [
+    "靈感來自 ",
+    {
+      "t": "a",
+      "i": 1,
+      "c": "Capy 的 Captains"
+    },
+    "。"
+  ],
+  "Reset projects folder to default": "重設專案資料夾為預設值",
+  "[{\"i\":1,\"v\":\"v\"},\" is not connected.\"]": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 未連線。"
+  ],
+  "Characters": "字元",
+  "Projects folder": "專案資料夾",
+  "New projects and clones go in this folder, and Add project opens it. Choose a folder that exists.": "新專案和複製會放在此資料夾中，「新增專案」也會開啟它。請選擇一個已存在的資料夾。",
+  "The machines are not linked.": "這兩台機器尚未關聯。",
+  "Updated its status": "已更新狀態",
+  "Tried to update its status": "嘗試更新狀態",
+  "Move to captain": "移交給隊長",
+  "Starting a thread": "正在啟動對話",
+  "Messaging a thread": "正在給對話發訊息",
+  "Checking on a thread": "正在檢視對話",
+  "Stopping a thread": "正在停止對話",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" thread working\"],\"other\":[[\"count\"],\" threads working\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個對話進行中"]
+      }
+    ]
+  ],
+  "[\"Link \",[\"source\"],\" to \",[\"target\"],\"?\"]": [
+    "將 ",
+    ["source"],
+    " 關聯到 ",
+    ["target"],
+    "？"
+  ],
+  "[\"This captain runs on \",[\"source\"],\" and the thread is on \",[\"target\"],\". To run threads there, \",[\"source\"],\" needs a link with full access: every agent on \",[\"source\"],\" can then work on \",[\"target\"],\" as you. You can revoke it in Settings on \",[\"target\"],\".\"]": [
+    "此隊長在 ",
+    ["source"],
+    " 上執行，而對話在 ",
+    ["target"],
+    " 上。要在那裡執行對話，",
+    ["source"],
+    " 需要具有完全存取權限的關聯：",
+    ["source"],
+    " 上的每個代理程式都能以你的身分在 ",
+    ["target"],
+    " 上工作。你可以在 ",
+    ["target"],
+    " 的設定中撤銷。"
+  ],
+  "Link another way": "用其他方式關聯",
+  "[\"This app has no address for \",[\"target\"],\" that another machine can reach.\"]": [
+    "此 App 沒有其他機器可以存取的 ",
+    ["target"],
+    " 位址。"
+  ],
+  "Could not link the machines": "無法關聯這兩台機器",
+  "The captain stopped without answering.": "隊長未回覆就停止了。",
+  "[\"New captain in \",[\"project\"]]": ["在 ", ["project"], " 中新增隊長"],
+  "[\"New captain in\",\" \",{\"t\":\"bdi\",\"i\":1,\"c\":{\"i\":2,\"v\":\"v\"}}]": [
+    "在 ",
+    {
+      "t": "bdi",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    " 中新增隊長"
+  ],
+  "[\"Move to \",[\"captain\"]]": ["移交給 ", ["captain"]],
+  "Remove from captain": "從隊長處收回",
+  "Stop being captain": "不再擔任隊長",
+  "Make captain": "設為隊長",
+  "[\"Moved \",[\"count\",\"plural\",{\"one\":[[\"count\"],\" thread\"],\"other\":[[\"count\"],\" threads\"]}],\" to the captain\"]": [
+    "已將 ",
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個對話"]
+      }
+    ],
+    "移交給隊長"
+  ],
+  "[\"Removed \",[\"count\",\"plural\",{\"one\":[[\"count\"],\" thread\"],\"other\":[[\"count\"],\" threads\"]}],\" from the captain\"]": [
+    "已從隊長處收回 ",
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個對話"]
+      }
+    ]
+  ],
+  "Could not make this thread a captain": "無法將此對話設為隊長",
+  "Could not turn this captain back into a thread": "無法將此隊長恢復為普通對話",
+  "Your own answer": "你自己的回答",
+  "This thread starts as a captain": "此對話將作為隊長啟動",
+  "It runs other threads for you and messages you when it matters.": "它會替你管理其他對話，並在重要時給你發訊息。",
+  "Start an ordinary thread": "啟動普通對話",
+  "Captain": "隊長",
+  "[[\"title\"],\" needs you\"]": [["title"], "需要你處理"],
+  "Previous request": "上一個請求",
+  "Next request": "下一個請求",
+  "Show the request": "顯示請求",
+  "Hide the request": "隱藏請求",
+  "Send answer": "傳送回答",
+  "[\"Its session ended before you answered.\",\" \",{\"t\":\"InlineButton\",\"i\":1,\"c\":\"Ask the captain to pick it up again\"}]": [
+    "對話在你回答前已結束。",
+    " ",
+    {
+      "t": "InlineButton",
+      "i": 1,
+      "c": "請隊長重新接手"
+    }
+  ],
+  "Writing a reply": "正在撰寫回復",
+  "It waits for something you do outside T3 Code. Open the thread for details.": "正在等待你在 T3 Code 之外完成操作。開啟對話檢視詳細資料。",
+  "Needs your answer": "等待你的回答",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" thread needs you\"],\"other\":[[\"count\"],\" threads need you\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " 個對話需要你處理"],
+        "other": [["count"], " 個對話需要你處理"]
+      }
+    ]
+  ],
+  "Show its activity": "檢視其活動",
+  "Could not stop the threads": "無法停止這些對話",
+  "[[\"count\",\"plural\",{\"one\":[[\"count\"],\" thread\"],\"other\":[[\"count\"],\" threads\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 個對話"]
+      }
+    ]
+  ],
+  "Find a thread": "尋找對話",
+  "Hide captain activity": "隱藏隊長活動",
+  "Show captain activity": "顯示隊長活動",
+  "Stop all threads": "停止所有對話",
+  "Stop the captain and all its threads": "停止隊長及其所有對話",
+  "No thread matches.": "沒有符合的對話。",
+  "Ask the captain": "詢問隊長",
+  "Runs this thread": "負責此對話",
+  "Make this thread a captain that runs other threads": "將此對話設為管理其他對話的隊長",
+  "Or type another answer": "或輸入其他回答",
+  "T3 Captains": "T3 Captains",
+  "beta captain coordinator orchestrator manager agents delegate threads message user": "測試版 隊長 協調 協調 管理 代理 委派 對話 訊息 使用者",
+  "Could not load threads. Retry": "無法載入對話。重試",
+  "Threads the captain starts show up here. To hand it one of yours, drag the thread onto the captain in the sidebar.": "隊長啟動的對話會顯示在這裡。要把你的對話交給隊長，請在側邊欄中將其拖到隊長上。",
+  "[[\"count\",\"plural\",{\"=1\":\"Moved,\",\"other\":[\"Moved \",[\"count\"],\",\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "=1": "已移交，",
+        "other": ["已移交 ", ["count"], " 個，"]
+      }
+    ]
+  ],
+  "[[\"count\",\"plural\",{\"=1\":\"Removed,\",\"other\":[\"Removed \",[\"count\"],\",\"]}]]": [
+    [
+      "count",
+      "plural",
+      {
+        "=1": "已收回，",
+        "other": ["已收回 ", ["count"], " 個，"]
+      }
+    ]
+  ],
+  "Could not remove the thread from the captain": "無法從隊長處收回對話",
+  "Could not move the thread to the captain": "無法將對話移交給隊長",
+  "Switch providers once the worktree is set up.": "worktree 設定完成後即可切換供應商。",
+  "Moved to captain": "已移交給隊長",
+  "Removed from captain": "已從隊長處收回",
+  "Its session ended before you answered. Ask the captain to pick it up again.": "對話在你回答前已結束。請讓隊長重新接手。",
+  "This thread starts as a captain. It runs other threads for you and messages you when it matters.": "此對話將作為隊長啟動。它會替你管理其他對話，並在重要時給你發訊息。",
+  "Shows its request in the captain's chat": "在隊長的聊天中顯示其請求"
 }

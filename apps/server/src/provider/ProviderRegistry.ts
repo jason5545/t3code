@@ -386,13 +386,10 @@ const mergeProviderModels = (
   }
 
   const previousBySlug = new Map(previousModels.map((model) => [model.slug, model] as const));
-  // Copilot and OMP discover options with the inventory. A model can lose reasoning support.
+  // A complete Pi or Copilot inventory reports all options, including none on a new default.
   const optionsAreComplete =
-    provider.status === "ready" &&
-    (provider.driver === ProviderDriverKind.make("githubCopilot") ||
-      (provider.driver === ProviderDriverKind.make("pi") &&
-        provider.auth.label === "OMP" &&
-        provider.auth.status === "authenticated"));
+    (provider.driver === ProviderDriverKind.make("githubCopilot") && provider.status === "ready") ||
+    (provider.driver === ProviderDriverKind.make("pi") && !shouldRetainMissingModels);
   const preserveDefault =
     nextModels.length > 0 && !nextModels.some((model) => model.isDefault === true);
   const mergedModels = nextModels.map((model) => {

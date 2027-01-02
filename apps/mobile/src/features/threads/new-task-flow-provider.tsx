@@ -879,6 +879,9 @@ export function NewTaskFlowProvider(
           : {}),
         ...(draft.ephemeral === true ? { ephemeral: true } : {}),
         ...(mode === "worktree" ? worktreeCreation(workspaceSelection.repositories) : {}),
+        ...(draft.captain && selectedEnvironmentServerConfig?.settings.captainsEnabled
+          ? { captain: true }
+          : {}),
         ...(draft.group ? { group: draft.group } : {}),
       },
       sourceDraftKey: selectedProjectDraftKey,
